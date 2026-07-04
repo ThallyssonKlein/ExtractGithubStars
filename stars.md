@@ -1,0 +1,1512 @@
+# GitHub Stars
+
+Total: 1416 repositories
+
+Organized by purpose/theme. Each repo appears once, in its best-fit category.
+
+## Contents
+
+- [AI, LLM & Agents](#ai-llm--agents) (26)
+- [Machine Learning, Data Science & CV](#machine-learning-data-science--cv) (53)
+- [Mobile & React Native](#mobile--react-native) (141)
+- [Blockchain, Web3 & Crypto](#blockchain-web3--crypto) (52)
+- [Security, Auth, Privacy & Pentest](#security-auth-privacy--pentest) (94)
+- [Home Automation, IoT & Hardware](#home-automation-iot--hardware) (19)
+- [Business, Finance, Investing & Commerce](#business-finance-investing--commerce) (60)
+- [Geospatial & GIS](#geospatial--gis) (17)
+- [Databases & Storage](#databases--storage) (47)
+- [Data Pipelines, Messaging & Queues](#data-pipelines-messaging--queues) (43)
+- [DevOps, Infra, Cloud & Kubernetes](#devops-infra-cloud--kubernetes) (74)
+- [CI/CD, GitHub & Repo Tools](#cicd-github--repo-tools) (50)
+- [Dev Tools, Editors & Build](#dev-tools-editors--build) (87)
+- [CLI & Terminal Tools](#cli--terminal-tools) (52)
+- [Browser Extensions & Userscripts](#browser-extensions--userscripts) (30)
+- [Scraping, Search, Bots & Automation](#scraping-search-bots--automation) (105)
+- [Web Frontend & UI](#web-frontend--ui) (57)
+- [Backend, Frameworks & Languages](#backend-frameworks--languages) (117)
+- [Networking, OS & System](#networking-os--system) (47)
+- [Desktop, Games, Media & AR/VR](#desktop-games-media--arvr) (50)
+- [Learning, Awesome Lists & Resources](#learning-awesome-lists--resources) (55)
+- [Miscellaneous](#miscellaneous) (140)
+
+## AI, LLM & Agents
+
+- [jacob-bd/notebooklm-mcp-cli](https://github.com/jacob-bd/notebooklm-mcp-cli) — Programmatic access to Google NotebookLM — via command-line interface (CLI), Model Context Protocol (MCP) server, and AI agent skills.
+- [sammyjdev/claude-usage-bar](https://github.com/sammyjdev/claude-usage-bar) — Cross-platform menu bar / system tray app for Claude plan usage
+- [Gitlawb/openclaude](https://github.com/Gitlawb/openclaude) — runs anywhere. uses anything
+- [eduardo-sl/go-agent-skills](https://github.com/eduardo-sl/go-agent-skills) — Curated AI agent skills for Go projects.
+- [ollama/ollama](https://github.com/ollama/ollama) — Get up and running with Kimi-K2.6, GLM-5.1, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
+- [open-webui/open-webui](https://github.com/open-webui/open-webui) — User-friendly AI Interface (Supports Ollama, OpenAI API, ...)
+- [pingcap/tidb](https://github.com/pingcap/tidb) — TiDB is built for agentic workloads that grow unpredictably, with ACID guarantees and native support for transactions, analytics, and vector search. No data silos. No noisy neighbors. No infrastructure ceiling.
+- [infracost/infracost](https://github.com/infracost/infracost) — Cloud cost intelligence for engineers, AI coding agents, and CI/CD 💰📉 Shift FinOps Left!
+- [nrwl/nx](https://github.com/nrwl/nx) — The Monorepo Platform that amplifies both developers and AI agents. Nx optimizes your builds, scales your CI, and fixes failed PRs automatically. Ship in half the time.
+- [MinaSamir11/react-native-in-app-review](https://github.com/MinaSamir11/react-native-in-app-review) — The Google Play In-App Review API, App store rating API lets you prompt users to submit Play Store or App store ratings and reviews without the inconvenience of leaving your app or game.
+- [zeh/random-art-generator](https://github.com/zeh/random-art-generator) — Command-line application to produce generative art based on a target image
+- [keon/browser-control](https://github.com/keon/browser-control) — A tiny, fast Rust CLI that drives a real browser over the Chrome DevTools Protocol — built for coding agents.
+- [Budibase/budibase](https://github.com/Budibase/budibase) — AI agents, automations and apps that run your operations. Model agnostic.
+- [huggingface/datasets](https://github.com/huggingface/datasets) — 🤗 The largest hub of ready-to-use datasets for AI models with fast, easy-to-use and efficient data manipulation tools
+- [tinode/chat](https://github.com/tinode/chat) — Instant messaging platform. Backend in Go. Clients: Swift iOS, Java Android, JS webapp, scriptable command line; chatbots
+- [lucidrains/deep-daze](https://github.com/lucidrains/deep-daze) — Simple command line tool for text to image generation using OpenAI's CLIP and Siren (Implicit neural representation network). Technique was originally created by https://twitter.com/advadnoun
+- [EleutherAI/gpt-neo](https://github.com/EleutherAI/gpt-neo) — An implementation of model parallel GPT-2 and GPT-3-style models using the mesh-tensorflow library.
+- [ntegrals/openbrowser](https://github.com/ntegrals/openbrowser) — Let AI agents browse the web. An autonomous toolkit for browser-based AI agents.
+- [FedML-AI/FedML](https://github.com/FedML-AI/FedML) — FEDML - The unified and scalable ML library for large-scale distributed training, model serving, and federated learning. FEDML Launch, a cross-cloud scheduler, further enables running any AI jobs on any GPU cloud or on-premise cluster. Built on this library, TensorOpera AI (https://TensorOpera.ai) is your generative AI platform at scale.
+- [minimaxir/gpt-3-experiments](https://github.com/minimaxir/gpt-3-experiments) — Test prompts for OpenAI's GPT-3 API and the resulting AI-generated texts.
+- [belay-labs/gpt-explorer](https://github.com/belay-labs/gpt-explorer) — GPT-3 Explorer 
+- [thedaviddias/Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist) — 🗂 The essential checklist for modern web development, for humans and AI agents
+- [spaceship-prompt/spaceship-prompt](https://github.com/spaceship-prompt/spaceship-prompt) — 🚀✨ Minimalistic, powerful and extremely customizable Zsh prompt
+- [model-zoo/shift-ctrl-f](https://github.com/model-zoo/shift-ctrl-f) — 🔎 Search the information available on a webpage using natural language instead of an exact string match.
+- [shreyashankar/gpt3-sandbox](https://github.com/shreyashankar/gpt3-sandbox) — The goal of this project is to enable users to create cool web demos using the newly released OpenAI GPT-3 API with just a few lines of Python.
+- [openai/gpt-3](https://github.com/openai/gpt-3) — GPT-3: Language Models are Few-Shot Learners
+
+## Machine Learning, Data Science & CV
+
+- [poetiq-ai/poetiq-arc-agi-solver](https://github.com/poetiq-ai/poetiq-arc-agi-solver) — This repository allows reproduction of Poetiq's record-breaking submission to the ARC-AGI-1 and ARC-AGI-2 benchmarks.
+- [JaneliaSciComp/SongExplorer](https://github.com/JaneliaSciComp/SongExplorer) — deep learning for acoustic signals
+- [droidbaker/FirebaseMLKit](https://github.com/droidbaker/FirebaseMLKit) — The project is made to help android developers understand and implement machine learning(ML) Kit provided by Firebase 🔥 as one of its features
+- [braindotai/Watermark-Removal-Pytorch](https://github.com/braindotai/Watermark-Removal-Pytorch) — 🔥 CNN for Watermark Removal using Deep Image Prior with Pytorch 🔥.
+- [QasimJaffry/InteriorDesign](https://github.com/QasimJaffry/InteriorDesign) — Application developed using React Native, Viro AR, Firebase and Object Detection model
+- [miladhashemzadeh/markov_chain](https://github.com/miladhashemzadeh/markov_chain) — Rock Paper Scissors Lizard Spock game by implementing markov chain
+- [minimaxir/textgenrnn](https://github.com/minimaxir/textgenrnn) — Easily train your own text-generating neural network of any size and complexity on any text dataset with a few lines of code.
+- [GregoryCannon/StackRabbit](https://github.com/GregoryCannon/StackRabbit) — An AI for playing NES Tetris at a high level. Based primarily on search & heuristic, with high quality board evaluation through value iteration.
+- [shivangraikar/DataSciencevalue](https://github.com/shivangraikar/DataSciencevalue) — Web application created using Streamlit to host an intelligent salary predictor. The project returns the position of the user in this particular field of Data Science.
+- [shivangraikar/NLP](https://github.com/shivangraikar/NLP) — NLP foundational programs for beginners.
+- [xLaszlo/datascience-fails](https://github.com/xLaszlo/datascience-fails) — Collection of articles listing reasons why data science projects fail.
+- [MLReef/mlreef](https://github.com/MLReef/mlreef) — The collaboration workspace for Machine Learning
+- [CyberPunkMetalHead/reddit-cryptocurrency-trading](https://github.com/CyberPunkMetalHead/reddit-cryptocurrency-trading) — This is a cryptocurrency trading bot that analyses Reddit sentiment and places trades on Binance based on reddit post and comment sentiment. If you like this project please consider donating via brave. Thanks.
+- [GokuMohandas/Made-With-ML](https://github.com/GokuMohandas/Made-With-ML) — Learn how to develop, deploy and iterate on production-grade ML applications.
+- [google-research/fast-soft-sort](https://github.com/google-research/fast-soft-sort) — Fast Differentiable Sorting and Ranking
+- [Annielytix/suicide-detection-](https://github.com/Annielytix/suicide-detection-) — Using LSTM and NLP to detect suicidal ideation in tweets. 
+- [raipankaj/JetTextRecognition](https://github.com/raipankaj/JetTextRecognition) — A text recognition app built using jetpack compose
+- [naptha/tesseract.js](https://github.com/naptha/tesseract.js) — Pure Javascript OCR for more than 100 Languages 📖🎉🖥
+- [bzeng313/tesla-stock-price-predictor](https://github.com/bzeng313/tesla-stock-price-predictor) — Stock price predictor for Tesla stock based on Tesla-related tweets.
+- [SproulHimself/TSLA_stock_twitter_sentiment_analysis](https://github.com/SproulHimself/TSLA_stock_twitter_sentiment_analysis) — Tesla stock analysis from Elon Musk's tweets using NLP
+- [asad70/reddit-sentiment-analysis](https://github.com/asad70/reddit-sentiment-analysis) — This program goes thru reddit, finds the most mentioned tickers and uses Vader SentimentIntensityAnalyzer to calculate the ticker compound value.  
+- [ray-project/ray](https://github.com/ray-project/ray) — Ray is an AI compute engine. Ray consists of a core distributed runtime and a set of AI Libraries for accelerating ML workloads.
+- [kojino/120-Data-Science-Interview-Questions](https://github.com/kojino/120-Data-Science-Interview-Questions) — Answers to 120 commonly asked data science interview questions.
+- [emilyxxie/mona_lisa_eyes](https://github.com/emilyxxie/mona_lisa_eyes) — A machine learning project. Turn on your webcam. Mona Lisa's eyes will follow you around.
+- [jivoi/awesome-ml-for-cybersecurity](https://github.com/jivoi/awesome-ml-for-cybersecurity) —  :octocat: Machine Learning for Cyber Security
+- [quantumlib/qsim](https://github.com/quantumlib/qsim) — Fast C++ and Python library for state-vector simulation of quantum circuits.
+- [google-deepmind/deepmind-research](https://github.com/google-deepmind/deepmind-research) — This repository contains implementations and illustrative code to accompany DeepMind publications
+- [eveningkid/machinel](https://github.com/eveningkid/machinel) — Simple Machine learning API for JavaScript (SKlearn-like API)
+- [psg-mit/smooth](https://github.com/psg-mit/smooth) — An arbitrary-precision differentiable programming language.
+- [lazyprogrammer/machine_learning_examples](https://github.com/lazyprogrammer/machine_learning_examples) — A collection of machine learning examples and tutorials.
+- [microsoft/Bringing-Old-Photos-Back-to-Life](https://github.com/microsoft/Bringing-Old-Photos-Back-to-Life) — Bringing Old Photo Back to Life (CVPR 2020 oral)
+- [eugeneyan/applied-ml](https://github.com/eugeneyan/applied-ml) — 📚 Papers & tech blogs by companies sharing their work on data science & machine learning in production.
+- [replicate/keepsake](https://github.com/replicate/keepsake) — Version control for machine learning
+- [borisbanushev/anomaliesinoptions](https://github.com/borisbanushev/anomaliesinoptions) — In this notebook we will explore a machine learning approach to find anomalies in stock options pricing.
+- [paulowiz/recomendation_model_youtube_machine_learning](https://github.com/paulowiz/recomendation_model_youtube_machine_learning) — Model of machine learning that recommend great links to customers 
+- [nidhaloff/igel](https://github.com/nidhaloff/igel) — a delightful machine learning tool that allows you to train, test, and use models without writing code
+- [viromedia/ViroOpenCV](https://github.com/viromedia/ViroOpenCV) — OpenCV builds for Viro
+- [ossu/data-science](https://github.com/ossu/data-science) — 📊 Path to a free self-taught education in Data Science!
+- [Swift-AI/Swift-AI](https://github.com/Swift-AI/Swift-AI) — The Swift machine learning library.
+- [JaidedAI/EasyOCR](https://github.com/JaidedAI/EasyOCR) — Ready-to-use OCR with 80+ supported languages and all popular writing scripts including Latin, Chinese, Arabic, Devanagari, Cyrillic and etc.
+- [ThoughtfulDev/EagleEye](https://github.com/ThoughtfulDev/EagleEye) — Stalk your Friends. Find their Instagram, FB and Twitter Profiles using Image Recognition and Reverse Image Search.
+- [EnoxSoftware/VuforiaWithOpenCVForUnityExample](https://github.com/EnoxSoftware/VuforiaWithOpenCVForUnityExample) — Vuforia with OpenCV for Unity Example
+- [srkhedkar/Next-Recession](https://github.com/srkhedkar/Next-Recession) — Using neural network and deep learning techniques to predict the next recession.
+- [simonarvin/eyeloop](https://github.com/simonarvin/eyeloop) — EyeLoop is a Python 3-based eye-tracker tailored specifically to dynamic, closed-loop experiments on consumer-grade hardware.
+- [sreenivasanramesh/Melody](https://github.com/sreenivasanramesh/Melody) — Experiments with Deep Learning for generating music
+- [graykode/nlp-roadmap](https://github.com/graykode/nlp-roadmap) — ROADMAP(Mind Map) and KEYWORD for students those who have interest in learning NLP
+- [krish240574/ETFMachineLearning](https://github.com/krish240574/ETFMachineLearning) — Implementation of a paper in q/KDB+ and python - "Forecasting ETFs with Machine Learning Algorithms" - Jim Kyung-Soo Liew and Boris Mayster
+- [sebastianruder/NLP-progress](https://github.com/sebastianruder/NLP-progress) — Repository to track the progress in Natural Language Processing (NLP), including the datasets and the current state-of-the-art for the most common NLP tasks.
+- [Oleffa/LeagueAI](https://github.com/Oleffa/LeagueAI) — LeagueAI software framework for League of Legends that provides information about the state of the game based on Image Recognition using OpenCV and Pytorch.
+- [emilwallner/Screenshot-to-code](https://github.com/emilwallner/Screenshot-to-code) — A neural network that transforms a design mock-up into a static website.
+- [emilwallner/How-to-learn-Deep-Learning](https://github.com/emilwallner/How-to-learn-Deep-Learning) — A top-down, practical guide to learn AI, Deep learning and Machine Learning.
+- [StratoDem/pandas-js](https://github.com/StratoDem/pandas-js) — Pandas in JavaScript for data analysis and visualization
+- [govbr/ml-data](https://github.com/govbr/ml-data) — Dados para Machine Learning
+
+## Mobile & React Native
+
+- [alexbrazier/react-native-network-logger](https://github.com/alexbrazier/react-native-network-logger) — An HTTP network request monitor for React Native with in-app interface for iOS and Android with no native code
+- [leandrosimoes/react-native-android-notification-listener](https://github.com/leandrosimoes/react-native-android-notification-listener) — React Native Android Notification Listener - Listen for status bar notifications from all applications
+- [react-native-community/RNNewArchitectureLibraries](https://github.com/react-native-community/RNNewArchitectureLibraries) — A collection of sample React Native Libraries that will show you how to use the New Architecture (Fabric & TurboModules) step-by-step.
+- [nandorojo/solito](https://github.com/nandorojo/solito) — 🧍‍♂️ React Native + Next.js, unified.
+- [gorhom/react-native-paper-onboarding](https://github.com/gorhom/react-native-paper-onboarding) — Paper Onboarding is a material design UI slider for `React Native`.
+- [microsoft/code-push](https://github.com/microsoft/code-push) — A cloud service that enables Cordova and React Native developers to deploy mobile app updates directly to their users’ devices.
+- [retyui/react-native-stylex](https://github.com/retyui/react-native-stylex) — Better styling for react-native
+- [bamlab/react-native-flipper-performance-monitor](https://github.com/bamlab/react-native-flipper-performance-monitor) — An attempt to have a lighthouse for React Native. Flipper plugin to show a graph of the React Native performance monitor
+- [homielab/react-native-auto-scroll](https://github.com/homielab/react-native-auto-scroll) — A performance auto horizontal scrolling component for react-native 
+- [reactwg/react-native-new-architecture](https://github.com/reactwg/react-native-new-architecture) — Workgroup for the New React Native Architecture
+- [barthap/discovering-turbomodules](https://github.com/barthap/discovering-turbomodules) — A step by step example of creating your own React Native TurboModule.
+- [joltup/react-native-threads](https://github.com/joltup/react-native-threads) — Create new JS processes for CPU intensive work
+- [react-native-community/rn-diff-purge](https://github.com/react-native-community/rn-diff-purge) — Easier React Native upgrades by clearly exposing changes from a version to another. :rocket: And what better way than to purge, init, then diff? Spoiler: there's no better way. 😎
+- [kuraydev/react-native-internet-connection-alert](https://github.com/kuraydev/react-native-internet-connection-alert) — Fully customizable internet connection listener with the built-in alert for React Native
+- [heylinda/heylinda-app](https://github.com/heylinda/heylinda-app) — The open source and free meditation app alternative for everyone. Built with React Native and Expo.
+- [viromedia/viro](https://github.com/viromedia/viro) — ViroReact: AR and VR using React Native
+- [invertase/react-native-apple-authentication](https://github.com/invertase/react-native-apple-authentication) — A React Native library providing support for Apple Authentication on iOS and Android.
+- [VincentCATILLON/react-native-confetti-cannon](https://github.com/VincentCATILLON/react-native-confetti-cannon) — React Native confetti explosion and fall like iOS does.
+- [App2Sales/react-native-switch-selector](https://github.com/App2Sales/react-native-switch-selector) — Switch Selector for React Native
+- [the-nippy/react-native-slidepicker](https://github.com/the-nippy/react-native-slidepicker) — A picker component used in react-native, achive by JavaScript totally.
+- [gorhom/react-native-animated-tabbar](https://github.com/gorhom/react-native-animated-tabbar) — A 60FPS animated tab bar with a variety of cool animation presets 😎
+- [react-native-community/react-native-template-typescript](https://github.com/react-native-community/react-native-template-typescript) — 👾 Clean and minimalist React Native template for a quick start with TypeScript.
+- [slorber/react-native-scroll-into-view](https://github.com/slorber/react-native-scroll-into-view) — Scroll a ReactNative View into the visible screen. Similar to DOMElement.scrollIntoView() browser function.
+- [ammarahm-ed/react-native-mmkv-storage](https://github.com/ammarahm-ed/react-native-mmkv-storage) — An ultra fast (0.0002s read/write), small & encrypted mobile key-value storage framework for React Native written in C++ using JSI
+- [aksonov/react-native-xmpp](https://github.com/aksonov/react-native-xmpp) — XMPP library for React Native (iOS and Android native support)
+- [mCodex/react-native-sensitive-info](https://github.com/mCodex/react-native-sensitive-info) — 🔐 React Native secure storage, rebuilt with Nitro Modules ⚡️ Biometric-ready, StrongBox-aware, and metadata-rich for modern mobile apps
+- [patlux/react-native-bluetooth-state-manager](https://github.com/patlux/react-native-bluetooth-state-manager) — Manage the bluetooth state of your device on android & iOS
+- [KjellConnelly/react-native-rate](https://github.com/KjellConnelly/react-native-rate) — Send your app users to Apple App Store, Google Play, Amazon, or other using the newest APIs
+- [oblador/react-native-keychain](https://github.com/oblador/react-native-keychain) — :key: Keychain Access for React Native
+- [ammarahm-ed/react-native-admob-native-ads](https://github.com/ammarahm-ed/react-native-admob-native-ads) — A simple and robust library for creating & displaying Admob Native Advanced Ads in your React Native App using Native Views.
+- [segmentio/analytics-react-native](https://github.com/segmentio/analytics-react-native) — The hassle-free way to add analytics to your React-Native app.
+- [mikehardy/react-native-update-apk](https://github.com/mikehardy/react-native-update-apk) — Update apk from non-play store servers, and update ios from app store in React Native.
+- [iaphub/react-native-iaphub](https://github.com/iaphub/react-native-iaphub) — The easiest way to implement IAP (In-app purchase) in your React Native app.
+- [RevenueCat/react-native-purchases](https://github.com/RevenueCat/react-native-purchases) — React Native in-app purchases and subscriptions made easy. Support for iOS, Android and web.
+- [fullstackreact/react-native-oauth](https://github.com/fullstackreact/react-native-oauth) — A react-native wrapper for social authentication login for both Android and iOS
+- [zyslife/react-native-head-tab-view](https://github.com/zyslife/react-native-head-tab-view) — Add collapsible headers to your tab-view components.
+- [Cnilton/react-native-3d-card](https://github.com/Cnilton/react-native-3d-card) — A customizable React Native 3D card/credit-card component.
+- [Cnilton/react-native-floating-label-input](https://github.com/Cnilton/react-native-floating-label-input) — A customizable React Native TextInput with its placeholder always shown. Includes masks, global styles, character count, and a bunch else.
+- [shahen94/react-native-switch](https://github.com/shahen94/react-native-switch) — Customisable switch component for RN
+- [mfrachet/rn-placeholder](https://github.com/mfrachet/rn-placeholder) — 🏖️ Display some placeholder stuff before rendering your text or media content in React Native
+- [mjinkens1/react-native-circle-list](https://github.com/mjinkens1/react-native-circle-list) — A javascript implementation of a circular list for React Native
+- [kristerkari/pinar](https://github.com/kristerkari/pinar) — 🌲☀️ Customizable, lightweight React Native carousel component with accessibility support.
+- [GeekyAnts/NativeBase](https://github.com/GeekyAnts/NativeBase) — Mobile-first, accessible components for React Native & Web to build consistent UI across Android, iOS and Web.
+- [heyman333/react-native-responsive-fontSize](https://github.com/heyman333/react-native-responsive-fontSize) — 🔠 Responsive fontSize based on screen-size of the device in React-Native
+- [avishayil/react-native-user-avatar](https://github.com/avishayil/react-native-user-avatar) — Avatar Component For React Native
+- [react-native-menu/menu](https://github.com/react-native-menu/menu) — UIMenu Component for React Native
+- [mmazzarolo/react-native-dialog](https://github.com/mmazzarolo/react-native-dialog) — Pure JavaScript React-Native dialog
+- [BartoszKlonowski/react-native-windows-hello](https://github.com/BartoszKlonowski/react-native-windows-hello) — RNW library providing developer with all Windows Hello features
+- [wiredashio/wiredash-sdk](https://github.com/wiredashio/wiredash-sdk) — Interactive user feedback tool for Flutter 🎉
+- [ankidroid/Anki-Android](https://github.com/ankidroid/Anki-Android) — AnkiDroid: Anki flashcards on Android. Your secret trick to achieve superhuman information retention.
+- [transistorsoft/react-native-background-geolocation](https://github.com/transistorsoft/react-native-background-geolocation) — Sophisticated, battery-conscious background-geolocation with motion-detection
+- [square/retrofit](https://github.com/square/retrofit) — A type-safe HTTP client for Android and the JVM
+- [walterholohan/react-native-crisp-chat-sdk](https://github.com/walterholohan/react-native-crisp-chat-sdk) — React-Native bridge for Crisp Chat iOS and Android SDK&#39;s
+- [magiclabs/magic-js](https://github.com/magiclabs/magic-js) — Magic browser/React Native JavaScript SDK is your entry-point to integrating passwordless authentication inside your application.
+- [jacklam718/react-native-modals](https://github.com/jacklam718/react-native-modals) — A react native modals library. Swipeable. Highly customizable. Support multi modals & Support custom animation. For IOS & Android.
+- [cawfree/react-native-walletconnect](https://github.com/cawfree/react-native-walletconnect) — ⚛️ 👛 WalletConnect for React Native! Zero linking, full awesome. (Android/iOS/Web/Expo)
+- [dshukertjr/spot](https://github.com/dshukertjr/spot) — Open source geo based video sharing social app created with Flutter, Supabase and lots of love 💙💙💙
+- [Ajackster/react-native-global-props](https://github.com/Ajackster/react-native-global-props) — A simple javascript implementation to add custom, default props to react-native components.
+- [kuraydev/react-native-dynamic-search-bar](https://github.com/kuraydev/react-native-dynamic-search-bar) — Medium Article: https://freakycoder.com/react-native-library-dynamic-search-bar-c03fea9fae36
+- [nvim-flutter/flutter-tools.nvim](https://github.com/nvim-flutter/flutter-tools.nvim) — Tools to help create flutter apps in neovim using the native lsp
+- [gevgasparyan/rn-qr-generator](https://github.com/gevgasparyan/rn-qr-generator) — A QR code image generator and detector for React Native.
+- [androguard/androguard](https://github.com/androguard/androguard) — Reverse engineering and pentesting for Android applications 
+- [akinncar/acorde-no-ponto](https://github.com/akinncar/acorde-no-ponto) — Android app to wake up the user on arriving at bus destiny
+- [gabimoncha/react-native-template](https://github.com/gabimoncha/react-native-template) — An opinionated template to bootstrap your next React Native app with all the time-wasting packages you need to have.
+- [yschimke/okurl](https://github.com/yschimke/okurl) — OkHttp Kotlin command line
+- [Jarred-Sumner/react-native-media-clipboard](https://github.com/Jarred-Sumner/react-native-media-clipboard) — Image support for the clipboard in React Native
+- [Tencent/MMKV](https://github.com/Tencent/MMKV) — An efficient, small mobile key-value storage framework developed by WeChat. Works on Android, iOS, macOS, Windows, POSIX, and OHOS.
+- [meliorence/react-native-render-html](https://github.com/meliorence/react-native-render-html) — iOS/Android pure javascript react-native component that renders your HTML into 100% native views
+- [oblador/react-native-performance](https://github.com/oblador/react-native-performance) — 📐 Monitor and measure React Native performance
+- [barthap/with-rn-firebase](https://github.com/barthap/with-rn-firebase) — An Expo config plugin for painless setup of `react-native-firebase`, without touching native code.
+- [flexn-io/renative](https://github.com/flexn-io/renative) — 🚀🚀🚀 Unified Development Platform for iOS, tvOS, Android, Android TV, Android Wear, Web, Tizen TV, Tizen Watch, Tizen Mobile, LG webOS, macOS/OSX, Windows, KaiOS, FirefoxOS Firefox TV platforms
+- [callstack/repack](https://github.com/callstack/repack) — A webpack-based toolkit to build your React Native application with full support of webpack ecosystem.
+- [pmadruga/react-native-clean-project](https://github.com/pmadruga/react-native-clean-project) — Automating the clean up of a React Native project
+- [electrode-io/electrode-native](https://github.com/electrode-io/electrode-native) — A platform to ease integration&delivery of React Native apps in existing mobile applications
+- [socksrust/react-native-animations](https://github.com/socksrust/react-native-animations) — 🦊 🐻 🐼A collection of react-native animations
+- [vydimitrov/use-count-up](https://github.com/vydimitrov/use-count-up) — React/React Native component and hook to animate counting up or down to a number
+- [rnplay/react-native-packager-docker](https://github.com/rnplay/react-native-packager-docker) — Docker container for the React Native packager
+- [edy/docker-react-native](https://github.com/edy/docker-react-native) — Docker container for building Android React Native apps :)
+- [MaximeD/docker-react-native](https://github.com/MaximeD/docker-react-native) — Dockerfile to run react-native
+- [theanam/react-native-docker](https://github.com/theanam/react-native-docker) — Docker image to develop and Build react-native application 🐳🚀
+- [react-native-community/docker-android](https://github.com/react-native-community/docker-android) — Android Docker Image for React Native and common android development.
+- [sickcodes/Docker-eyeOS](https://github.com/sickcodes/Docker-eyeOS) — Run iPhone (xnu-arm64) in a Docker container! Supports KVM + iOS kernel debugging (GDB)! Run xnu-qemu-arm64 in Docker! Works on ANY device.
+- [Flipkart/recyclerlistview](https://github.com/Flipkart/recyclerlistview) — High performance listview for React Native and web!
+- [gameboyVito/react-native-ultimate-listview](https://github.com/gameboyVito/react-native-ultimate-listview) — A high performance FlatList providing customised pull-to-refresh | auto-pagination & infinite-scrolling | gridview layout | swipeable-row.
+- [filipemerker/flatlist-performance-tips](https://github.com/filipemerker/flatlist-performance-tips) — 📱 Tips and tricks to improve your React Native FlatList performance and memory consumption
+- [redsolution/xabber-android](https://github.com/redsolution/xabber-android) — Open-source XMPP client for Android
+- [robbiehanson/XMPPFramework](https://github.com/robbiehanson/XMPPFramework) — An XMPP Framework in Objective-C for Mac and iOS
+- [grishka/Houseclub](https://github.com/grishka/Houseclub) — A barebones unofficial Android app for Clubhouse
+- [pedroql/mvflow](https://github.com/pedroql/mvflow) — Simple Android MVI architecture using Kotlin Flows
+- [MoIbrahim15/Android-Kotlin-MVI-CleanArchitecture](https://github.com/MoIbrahim15/Android-Kotlin-MVI-CleanArchitecture) — Android + Kotlin + Modularization + Gradle Depedency managment  + Gradle written in Kotlin DSL + Custom Gradle Plugin + MVVM + MVI + Clean Architecture + Repository Pattern + Coroutines + Flows + Koin + Retrofit2 + ROOM + Kotlin-Android-Extension + KtLints
+- [ionic-team/capacitor](https://github.com/ionic-team/capacitor) — Build cross-platform Native Progressive Web Apps for iOS, Android, and the Web ⚡️
+- [Collinux/minimalist-launcher](https://github.com/Collinux/minimalist-launcher) — [Android] Simplify your device interaction with the most minimalistic home screen.
+- [umairayub79/BitLauncher](https://github.com/umairayub79/BitLauncher) — Minimalist launcher for Android
+- [maddiestone/AndroidAppRE](https://github.com/maddiestone/AndroidAppRE) — Android App Reverse Engineering Workshop
+- [Firozmemon/Android-Custom-Keyboard](https://github.com/Firozmemon/Android-Custom-Keyboard) — This is a simple example for creating Custom In-App KeyboardView in Android
+- [skydoves/Pokedex-AR](https://github.com/skydoves/Pokedex-AR) — 🦄 Pokedex-AR demonstrates ARCore, Sceneform, and modern Android tech stacks — such as Hilt, Coroutines, Flow, Jetpack (Room, ViewModel, LiveData) based on MVVM architecture.
+- [apoorvprecisely/android.glance](https://github.com/apoorvprecisely/android.glance) — App to log notifications locally grouped by contact, app,recent and block notification filters
+- [fitomad/App-Store-Ranking](https://github.com/fitomad/App-Store-Ranking) — Obtain your app ranking inside App Store and Mac App Store in every country
+- [google/flexbox-layout](https://github.com/google/flexbox-layout) — Flexbox for Android 
+- [felipehjcosta/chat-app](https://github.com/felipehjcosta/chat-app) — Chat Multiplatform for Web, Android, iOS and Apple Watch
+- [bufferapp/android-clean-architecture-mvi-boilerplate](https://github.com/bufferapp/android-clean-architecture-mvi-boilerplate) — A fork of our clean architecture boilerplate using the Model-View-Intent pattern
+- [TomGranot/gradle-android-version-bumper](https://github.com/TomGranot/gradle-android-version-bumper) — A small bash script that parses a build.gradle file and bumps the program's version.
+- [MariaGarber/Home-Chef](https://github.com/MariaGarber/Home-Chef) — Home Chef is an android application that offers over 360,000 different recipes using Spoonacular API.
+- [APKLab/APKLab](https://github.com/APKLab/APKLab) — Android Reverse-Engineering Workbench for VS Code
+- [prof7bit/TorChat-Android](https://github.com/prof7bit/TorChat-Android) — TorChat implementation for Android
+- [blackmann/story_view](https://github.com/blackmann/story_view) — Story view for apps with stories.
+- [ErikBjare/N-Back](https://github.com/ErikBjare/N-Back) — A simple N-Back game written in Python, compatible with Android.
+- [openedx-unsupported/edx-app-android](https://github.com/openedx-unsupported/edx-app-android) — The Open edX mobile app for Android!
+- [LiquidPlayer/LiquidCore](https://github.com/LiquidPlayer/LiquidCore) — Node.js virtual machine for Android and iOS
+- [jkuester/unlauncher](https://github.com/jkuester/unlauncher) — Android minimalistic launcher
+- [viromedia/ViroARSampleApp](https://github.com/viromedia/ViroARSampleApp) — A full sample AR app in iOS and Android that demonstrates placing, rotating and dragging objects in AR. 
+- [viromedia/ViroProtobuf](https://github.com/viromedia/ViroProtobuf) — Protobuf bulid scripts for Android and iOS
+- [stingle/stingle-photos-android](https://github.com/stingle/stingle-photos-android) — Stingle Photos is an open-source, end-to-end encrypted media gallery application that provides backup, sharing and cross-platform sync functionality without sacrificing convenience.
+- [google-ar/arcore-android-sdk](https://github.com/google-ar/arcore-android-sdk) — ARCore SDK for Android Studio
+- [calintat/explorer](https://github.com/calintat/explorer) — Android file manager
+- [TeamAmaze/AmazeFileManager](https://github.com/TeamAmaze/AmazeFileManager) — Material design file manager for Android
+- [aminography/PrimeDatePicker](https://github.com/aminography/PrimeDatePicker) — PrimeDatePicker is a tool that provides picking a single day, multiple days, and a range of days.
+- [hongyangAndroid/okhttputils](https://github.com/hongyangAndroid/okhttputils) — [停止维护]okhttp的辅助类
+- [square/okhttp](https://github.com/square/okhttp) — Square’s meticulous HTTP client for the JVM, Android, and GraalVM.
+- [r0adkll/sign-android-release](https://github.com/r0adkll/sign-android-release) — A GitHub action to sign an APK or AAB
+- [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) — Display and control your Android device
+- [ppwwyyxx/wechat-dump](https://github.com/ppwwyyxx/wechat-dump) — Analyzing your wechat message history from android
+- [prolific/Neighbourhood](https://github.com/prolific/Neighbourhood) — An android application which lets user explore nearby places based on their needs. No matter where they are their location will be used to find the list of places available near to them along with the distance and some other details which are sorted according to category.
+- [airbnb/lottie-ios](https://github.com/airbnb/lottie-ios) — An iOS library to natively render After Effects vector animations
+- [androidx/androidx](https://github.com/androidx/androidx) — Development environment for Android Jetpack extension libraries under the androidx namespace. Synchronized with Android Jetpack's primary development branch on AOSP.
+- [ashishb/adb-enhanced](https://github.com/ashishb/adb-enhanced) — 🔪Swiss-army knife for Android testing and development 🔪 ⛺
+- [romannurik/Android-MonthCalendarWidget](https://github.com/romannurik/Android-MonthCalendarWidget) — A simple example of a responsive Month Calendar app widget for Android
+- [mesquidar/adbsploit](https://github.com/mesquidar/adbsploit) — A python based tool for exploiting and managing Android devices via ADB
+- [mobile-roadmap/android-developer-roadmap](https://github.com/mobile-roadmap/android-developer-roadmap) — Android Developer Roadmap 2020
+- [tokyoneon/Arcane](https://github.com/tokyoneon/Arcane) — Arcane is a simple script designed to backdoor iOS packages (iphone-arm) and create the necessary resources for APT repositories.
+- [bernaferrari/FigmaToCode](https://github.com/bernaferrari/FigmaToCode) — Generate responsive pages and apps on HTML, Tailwind, Flutter and SwiftUI.
+- [expo/expo-github-action](https://github.com/expo/expo-github-action) — Expo GitHub Action makes it easy to automate EAS builds or updates
+- [MarcoG3/WhatsDump](https://github.com/MarcoG3/WhatsDump) — Extract WhatsApp private key from any non-rooted Android device (Android 7+ supported)
+- [expo/snack-web](https://github.com/expo/snack-web) — _No description_
+- [microsoft/fastlane-plugin-appcenter](https://github.com/microsoft/fastlane-plugin-appcenter) — App Center fastlane integration.
+- [signalapp/Signal-Android](https://github.com/signalapp/Signal-Android) — A private messenger for Android.
+- [rhdeck/fastlane-js](https://github.com/rhdeck/fastlane-js) — Fastlane Mobile Deployment tools for Javascript 
+- [googlesamples/google-services](https://github.com/googlesamples/google-services) — A collection of quickstart samples demonstrating the Google APIs for Android and iOS
+- [veliona/Alppaka](https://github.com/veliona/Alppaka) — Analysis Of Profitable App Profiles for the App Store and Google Play Markets
+- [flutter/flutter](https://github.com/flutter/flutter) — Flutter makes it easy and fast to build beautiful apps for mobile and beyond
+- [hundeva/Lean-Launcher](https://github.com/hundeva/Lean-Launcher) — Pixel Launcher with a few added useful options
+
+## Blockchain, Web3 & Crypto
+
+- [G3root/nextjs-dapp-starter-ts](https://github.com/G3root/nextjs-dapp-starter-ts) — A fullstack monorepo template to develop ethereum dapps
+- [freenet/freenet-core](https://github.com/freenet/freenet-core) — Declare your digital independence
+- [holochain/holochain](https://github.com/holochain/holochain) — The current, performant & industrial strength version of Holochain on Rust.
+- [bitcoinvsalts/node-binance-trader](https://github.com/bitcoinvsalts/node-binance-trader) — 💰 Cryptocurrency Trading Strategy & Portfolio Management Development Framework for Binance. 🤖
+- [yacy/yacy_search_server](https://github.com/yacy/yacy_search_server) — Distributed Peer-to-Peer Web Search Engine and Intranet Search Appliance
+- [helium/blockchain-core](https://github.com/helium/blockchain-core) — _No description_
+- [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) — Bitcoin Core integration/staging tree
+- [buildspace/nft-drop-starter-project](https://github.com/buildspace/nft-drop-starter-project) — _No description_
+- [jenna-chestnut/babby-bees-game](https://github.com/jenna-chestnut/babby-bees-game) — NFT token game using Solidity and JavaScript
+- [debut-js/Indicators](https://github.com/debut-js/Indicators) — Technical indicators for cryptocurrencies, stocks and forex. To work with historical and real price data. One of the most efficient Javascript library implementations. The library has such indicators as: Relative Strength Index (RSI), Moving Average C / D (MACD), Average Directional Index (ADX), Stochastic Oscillator, Bollinger Bands, Average True Range (ATR) and many others
+- [ipfs/awesome-ipfs](https://github.com/ipfs/awesome-ipfs) — Community list of awesome projects, apps, tools, pinning services and more related to IPFS.
+- [argotorg/solidity](https://github.com/argotorg/solidity) — Solidity, the Smart Contract Programming Language
+- [EmanuelCampos/nft-marketplace](https://github.com/EmanuelCampos/nft-marketplace) — An NFT Marketplace using Ethereum, Web3 and Next.js
+- [AemieJ/FileManager-Dapp](https://github.com/AemieJ/FileManager-Dapp) — :diamonds: Dapp for a decentralized file system management using ipfs and ethereum
+- [sx-bet/smart-contracts](https://github.com/sx-bet/smart-contracts) — Smart contracts for SportX
+- [meanos/meanOs](https://github.com/meanos/meanOs) — 📛 Mean OS:  Web 3 Operating System (Mean Stack). The first decentralized, artificially intelligent, MEAN.js stack, operating system. Mean OS is the only operating system hosted anonymous using a P2P network and a suite of non-standard in-browser delivery mechanisms. Mean OS proudly supports Brave and Tor, be free!
+- [ipfs/ipfs-desktop](https://github.com/ipfs/ipfs-desktop) — An unobtrusive and user-friendly desktop application for IPFS on Windows, Mac and Linux. 
+- [nyancodeid/insta-share](https://github.com/nyancodeid/insta-share) — Instant File Sharing powered by IPFS Networks. Build with Vue 3 and ViteJS
+- [tomasz-oponowicz/markets](https://github.com/tomasz-oponowicz/markets) — A stock, currency and cryptocurrency tracker
+- [hyperledger-solang/solang](https://github.com/hyperledger-solang/solang) — Solidity Compiler for Solana, Polkadot and Stellar
+- [ar-nelson/osmosis-js](https://github.com/ar-nelson/osmosis-js) — JS reference implementation of Osmosis, a JSON data store with peer-to-peer background sync
+- [Tucsky/aggr](https://github.com/Tucsky/aggr) — Cryptocurrency trades aggregator
+- [SockTrader/SockTrader](https://github.com/SockTrader/SockTrader) — 🚀 Websocket based trading bot for 💰cryptocurrencies 📈
+- [altangent/ccxws](https://github.com/altangent/ccxws) — WebSocket client for 38 cryptocurrency exchanges
+- [remix-project-org/remix-project](https://github.com/remix-project-org/remix-project) — Remix is a browser-based compiler and IDE that enables users to build Ethereum contracts with Solidity language and to debug transactions.
+- [Chia-Network/chia-blockchain](https://github.com/Chia-Network/chia-blockchain) — Chia blockchain python implementation (full node, farmer, harvester, timelord, and wallet)
+- [martindale/hashcasher](https://github.com/martindale/hashcasher) — Protect online forms from spam by making them perform Proof of Work (PoW).
+- [007/hashcash-js](https://github.com/007/hashcash-js) — Generic javascript implementation of hashcash
+- [EtherDream/proof-of-work-hashcash](https://github.com/EtherDream/proof-of-work-hashcash) — Proof-of-Work Hashcash demo
+- [build-trust/ockam](https://github.com/build-trust/ockam) — Orchestrate end-to-end encryption, cryptographic identities, mutual authentication, and authorization policies between distributed applications – at massive scale.
+- [decentraland/marketplace](https://github.com/decentraland/marketplace) — 🏛️ Decentraland's NFT Marketplace
+- [WalletConnect/create-eth-app](https://github.com/WalletConnect/create-eth-app) — Create Ethereum-powered apps with one command
+- [robinmonjo/coincoin](https://github.com/robinmonjo/coincoin) — Blockchain based cryptocurrency proof-of-concept built with Elixir. Feedback welcome
+- [rodgerbenham/elon_doge_tracker](https://github.com/rodgerbenham/elon_doge_tracker) — Tracks DOGE-USD vs. Elon Musk tweets
+- [achannarasappa/ticker](https://github.com/achannarasappa/ticker) — Track stocks, crypto, and derivatives prices and positions in real time from your terminal
+- [moriturus/ktra](https://github.com/moriturus/ktra) — Your Little Cargo Registry
+- [fil-zz-eco-zz-in/filecoin](https://github.com/fil-zz-eco-zz-in/filecoin) — A scrypt clone to send messages and transfer files through the least significant bits of nValue
+- [ChainSafe/forest](https://github.com/ChainSafe/forest) — 🌲 Rust Filecoin Node Implementation
+- [filecoin-project/rust-fil-proofs](https://github.com/filecoin-project/rust-fil-proofs) — Proofs for Filecoin in Rust
+- [cabal-club/cabal-desktop](https://github.com/cabal-club/cabal-desktop) — Desktop client for Cabal, the p2p/decentralized/local-first chat platform.
+- [pugson/telegram-crypto-antispam-bot](https://github.com/pugson/telegram-crypto-antispam-bot) — 👮️ Ban all these annoying spammers from your public Telegram groups.
+- [chipironcin/DetectMiner](https://github.com/chipironcin/DetectMiner) — A simple browser extension for Google Chrome that tells you if the current page is using your computer to mine cryptocurrencies
+- [ThinkTank/TorChat](https://github.com/ThinkTank/TorChat) — TorChat is a peer to peer instant messenger with a completely decentralized design, built on top of Tor's location hidden services.
+- [prof7bit/TorChat](https://github.com/prof7bit/TorChat) — Decentralized anonymous instant messenger on top of Tor Hidden Services
+- [c9s/bbgo](https://github.com/c9s/bbgo) — The modern cryptocurrency trading bot framework written in Go.
+- [solid/solid](https://github.com/solid/solid) — Solid - Re-decentralizing the web (project directory)
+- [cabal-club/cabal-cli](https://github.com/cabal-club/cabal-cli) — Terminal client for Cabal, the p2p chat platform.
+- [threefoldtecharchive/rivine](https://github.com/threefoldtecharchive/rivine) — Blockchain technology for creating custom chains.
+- [ProvableHQ/snarkOS](https://github.com/ProvableHQ/snarkOS) — A Decentralized Operating System for ZK Applications
+- [jamesrez/open-chat](https://github.com/jamesrez/open-chat) — Decentralized chat, made available to all.
+- [ianramzy/decentralized-video-chat](https://github.com/ianramzy/decentralized-video-chat) — 🚀 Zipcall- Acquired @ 250k users 🚀 Peer to peer browser video calling platform with unmatched video quality and latency.
+- [redecentralize/alternative-internet](https://github.com/redecentralize/alternative-internet) — A collection of interesting new networks and tech aiming at decentralisation (in some form).
+
+## Security, Auth, Privacy & Pentest
+
+- [segmentio/chamber](https://github.com/segmentio/chamber) — CLI for managing secrets
+- [actions/dependency-review-action](https://github.com/actions/dependency-review-action) — A GitHub Action for detecting vulnerable dependencies and invalid licenses in your PRs
+- [lissy93/personal-security-checklist](https://github.com/lissy93/personal-security-checklist) — 🔒 A compiled checklist of 300+ tips for protecting digital security and privacy in 2026
+- [NickLiffen/ghas-enablement](https://github.com/NickLiffen/ghas-enablement) — A tool that aims to bulk automates the enablement of GitHub Code Scanning, Secret Scanning and Dependabot across multiple repositories. 
+- [karthik558/CyberKeyGen](https://github.com/karthik558/CyberKeyGen) — CyberKeyGen is a modern, secure password generator that helps you create strong, unique passwords for your accounts. Built with React and TypeScript, it offers a beautiful, responsive interface with advanced security features and real-time password strength analysis.
+- [Brunty/awesome-checker-services](https://github.com/Brunty/awesome-checker-services) — ✅ List of links to the various checkers out there on the web for sites, domains, security etc.
+- [Yubico/yubikey-manager](https://github.com/Yubico/yubikey-manager) — Python library and command line tool for configuring any YubiKey over all USB interfaces.
+- [melihcolpan/flask-restful-login](https://github.com/melihcolpan/flask-restful-login) — Flask restful service consists of register, login, logout, reset password and some data routes. It includes a few example routes based on user, admin, or super admin access.
+- [lucasmontano/magic-link](https://github.com/lucasmontano/magic-link) — Generate, send and validate a magic link.
+- [lirantal/eslint-plugin-anti-trojan-source](https://github.com/lirantal/eslint-plugin-anti-trojan-source) — ESLint plugin to detect and stop Trojan Source attacks
+- [onionshare/onionshare](https://github.com/onionshare/onionshare) — Securely and anonymously share files, host websites, and chat with friends using the Tor network
+- [mantun/enotes](https://github.com/mantun/enotes) — Encrypted Notepad for desktop (windows/*nix/macos)
+- [nodeca/unhomoglyph](https://github.com/nodeca/unhomoglyph) — Replace all homoglyphs with base characters. Useful to detect similar strings.
+- [FiloSottile/mkcert](https://github.com/FiloSottile/mkcert) — A simple zero-config tool to make locally trusted development certificates with any names you'd like.
+- [Zebradil/rustotpony](https://github.com/Zebradil/rustotpony) — 🐴 RusTOTPony — CLI manager of one-time password generators aka Google Authenticator
+- [directus/directus](https://github.com/directus/directus) — The flexible backend for all your projects 🐰 Turn your DB into a headless CMS, admin panels, or apps with a custom UI, instant APIs, auth & more.
+- [mvt-project/mvt](https://github.com/mvt-project/mvt) — MVT (Mobile Verification Toolkit) helps with conducting forensics of mobile devices in order to find signs of a potential compromise.
+- [infosec-au/altdns](https://github.com/infosec-au/altdns) — Generates permutations, alterations and mutations of subdomains and then resolves them
+- [google/security-research](https://github.com/google/security-research) — This project hosts security advisories and their accompanying proof-of-concepts related to research conducted at Google which impact non-Google owned code.
+- [pluja/awesome-privacy](https://github.com/pluja/awesome-privacy) — Awesome Privacy - A curated list of services and alternatives that respect your privacy because PRIVACY MATTERS.
+- [EmbarkStudios/quilkin](https://github.com/EmbarkStudios/quilkin) — Quilkin is a non-transparent UDP proxy specifically designed for use with large scale multiplayer dedicated game server deployments, to ensure security, access control, telemetry data, metrics and more.
+- [ryanhanwu/How-To-Ask-Questions-The-Smart-Way](https://github.com/ryanhanwu/How-To-Ask-Questions-The-Smart-Way) — 本文原文由知名 Hacker Eric S. Raymond 所撰寫，教你如何正確的提出技術問題並獲得你滿意的答案。
+- [dwisiswant0/ppfuzz](https://github.com/dwisiswant0/ppfuzz) — A fast tool to scan client-side prototype pollution vulnerability written in Rust. 🦀
+- [OWASP/mastg](https://github.com/OWASP/mastg) — The OWASP Mobile Application Security Testing Guide (MASTG) is a comprehensive manual for mobile app security testing and reverse engineering. It describes technical processes for verifying the OWASP Mobile Security Weakness Enumeration (MASWE) weaknesses, which are in alignment with the OWASP MASVS.
+- [Privex/pyrewall](https://github.com/Privex/pyrewall) — A Python tool / service for managing iptables firewalls with ease
+- [ACK-J/Port_Authority](https://github.com/ACK-J/Port_Authority) — Blocks websites from using javascript to port scan your computer/network and dynamically blocks all LexisNexis endpoints from running their invasive data collection scripts.
+- [netscylla/JWT_Hacking](https://github.com/netscylla/JWT_Hacking) — Collection of scripts that aid in penetration testing of JSON Web Tokens
+- [appwrite/appwrite](https://github.com/appwrite/appwrite) — Appwrite® - complete cloud infrastructure for your web, mobile and AI apps. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime and more
+- [googleapis/python-websecurityscanner](https://github.com/googleapis/python-websecurityscanner) — This library has moved to https://github.com/googleapis/google-cloud-python/tree/main/packages/google-cloud-websecurityscanner
+- [itsecurityco/to-google-translate](https://github.com/itsecurityco/to-google-translate) — Highlight text on a web page and send it to Google Translate
+- [pivpn/pivpn](https://github.com/pivpn/pivpn) — The Simplest VPN installer, designed for Raspberry Pi
+- [kinghacker0/WishFish](https://github.com/kinghacker0/WishFish) — Powerful Tool to Grab Front Camera Snaps Using A Link
+- [jonasstrehle/supercookie](https://github.com/jonasstrehle/supercookie) — ⚠️ Browser fingerprinting via favicon!
+- [tycrek/degoogle](https://github.com/tycrek/degoogle) — A huge list of alternatives to Google products. Privacy tips, tricks, and links.
+- [marcobiedermann/search-engine-optimization](https://github.com/marcobiedermann/search-engine-optimization) — 🔍 A helpful checklist/collection of Search Engine Optimization (SEO) tips and techniques.
+- [crowdsecurity/crowdsec](https://github.com/crowdsecurity/crowdsec) — CrowdSec - the open-source and participative security solution offering crowdsourced protection against malicious IPs and access to the most advanced real-world CTI.
+- [SourcingDenis/free-online-competitive-intelligence](https://github.com/SourcingDenis/free-online-competitive-intelligence) — #OSINT 🔎 40+ open source intelligence tools for various internet investigation.
+- [glowingkitty/HackspaceOS](https://github.com/glowingkitty/HackspaceOS) — The online hub for your local hackspace.
+- [tuhinpal/WhatsBot](https://github.com/tuhinpal/WhatsBot) — Modular Userbot for Whatsapp. Supports MultiDevice authentication on non persistent server.
+- [plausible/analytics](https://github.com/plausible/analytics) — Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud.
+- [holepunchto/hyperbeam](https://github.com/holepunchto/hyperbeam) — A 1-1 end-to-end encrypted internet pipe powered by Hyperswarm
+- [DerekBabb/CyberSecurity](https://github.com/DerekBabb/CyberSecurity) — A curriculum for a high school cyber security course.
+- [KevinColemanInc/awesome-privacy](https://github.com/KevinColemanInc/awesome-privacy) — 💡Limiting personal data leaks on the internet
+- [oskarsve/ms-teams-rce](https://github.com/oskarsve/ms-teams-rce) — _No description_
+- [sqreen/DevelopersSecurityBestPractices](https://github.com/sqreen/DevelopersSecurityBestPractices) — _No description_
+- [ultrasecurity/TeleKiller](https://github.com/ultrasecurity/TeleKiller) — A Tools Session Hijacking And Stealer Local Passcode Telegram Windows
+- [kjs104901/torchat3](https://github.com/kjs104901/torchat3) — Torchat3 based on Tor and electron
+- [techgaun/github-dorks](https://github.com/techgaun/github-dorks) — Find leaked secrets via github search
+- [sbaresearch/amlsec](https://github.com/sbaresearch/amlsec) — Automated Security Risk Identification Using AutomationML-based Engineering Data
+- [filipi86/MalwareAnalysis-in-PDF](https://github.com/filipi86/MalwareAnalysis-in-PDF) — Malicious PDF files recently considered one of the most dangerous threats to the system security. The flexible code-bearing vector of the PDF format enables to attacker to carry out malicious code on the computer system for user exploitation.
+- [MariaGarber/XSS-Scanner](https://github.com/MariaGarber/XSS-Scanner) — XSS scanner that detects Cross-Site Scripting vulnerabilities in website by injecting malicious scripts
+- [github/codeql](https://github.com/github/codeql) — CodeQL: the libraries and queries that power security researchers around the world, as well as code scanning in GitHub Advanced Security
+- [S1lkys/shellphishSS](https://github.com/S1lkys/shellphishSS) — Phishing Tool for Instagram, Facebook, Twitter, Snapchat, Github, Yahoo, Protonmail, Google, Spotify, Netflix, Linkedin, Wordpress, Origin, Steam, Microsoft, InstaFollowers Phisher 
+- [usefathom/fathom](https://github.com/usefathom/fathom) — Fathom Lite. Simple, privacy-focused website analytics. Built with Golang & Preact.
+- [di3goleite/certificate-generator](https://github.com/di3goleite/certificate-generator) — Simple software for generate certificates for your events.
+- [speakeasyjs/speakeasy](https://github.com/speakeasyjs/speakeasy) — **NOT MAINTAINED** Two-factor authentication for Node.js. One-time passcode generator (HOTP/TOTP) with support for Google Authenticator.
+- [vicainelli/lgpdchecklist](https://github.com/vicainelli/lgpdchecklist) — _No description_
+- [supertokens/supertokens-core](https://github.com/supertokens/supertokens-core) — Open source alternative to Auth0 / Firebase Auth / AWS Cognito 
+- [Hacktoberfest/hacktoberfest-2020](https://github.com/Hacktoberfest/hacktoberfest-2020) — Hacktoberfest - App to manage the annual open-source challenge, used for the 2019 & 2020 seasons.
+- [archerysec/archerysec](https://github.com/archerysec/archerysec) — ASOC, ASPM, DevSecOps, Vulnerability Management Using ArcherySec.
+- [matamorphosis/MFRC522RFIDPyAuthKeyBruteforcer](https://github.com/matamorphosis/MFRC522RFIDPyAuthKeyBruteforcer) — Just a simple RFID authentication key brute-force program written in python.
+- [Stefin-Franklin/T-Phish](https://github.com/Stefin-Franklin/T-Phish) — _No description_
+- [Al0nnso/H4CKING](https://github.com/Al0nnso/H4CKING) — My hacking tools created
+- [Cyb3r3x3r/kaliLinuxNethunter-termux](https://github.com/Cyb3r3x3r/kaliLinuxNethunter-termux) — Install Kali Linux Nethunter in termux - orginal by @Hax4us
+- [Ublimjo/Termux-login](https://github.com/Ublimjo/Termux-login) — Advanced login system for termux
+- [SimpleMobileTools/Simple-File-Manager](https://github.com/SimpleMobileTools/Simple-File-Manager) — Easy app for managing your files without ads, respecting your privacy & security
+- [Tuhinshubhra/ExtAnalysis](https://github.com/Tuhinshubhra/ExtAnalysis) — Browser Extension Analysis Framework - Scan, Analyze Chrome, firefox and Brave extensions for vulnerabilities and intels
+- [moeiscool/Shinobi](https://github.com/moeiscool/Shinobi) — :peace_symbol: :palestinian_territories: Shinobi CE - The Free Open Source CCTV platform written in Node.JS (Camera Recorder - Security Surveillance Software - Restreamer
+- [mddanishyusuf/dailyhack](https://github.com/mddanishyusuf/dailyhack) — 🐱‍💻 Tiny Tiny Hacks we use in our daily life.
+- [JoshData/hackathon.guide](https://github.com/JoshData/hackathon.guide) — A logistics guide to running a successful hackathon.
+- [get-alex/alex](https://github.com/get-alex/alex) — Catch insensitive, inconsiderate writing
+- [vachacz/RESTfulSpringSecurity](https://github.com/vachacz/RESTfulSpringSecurity) — A demo webapp introducing a RESTful API with Spring Security 3 and Spring MVC 3
+- [udit-prabhakar/PhoneSploit](https://github.com/udit-prabhakar/PhoneSploit) — PhoneSploit code
+- [umami-software/umami](https://github.com/umami-software/umami) — Umami is a modern, privacy-focused analytics platform. An open-source alternative to Google Analytics, Mixpanel and Amplitude.
+- [bromite/bromite](https://github.com/bromite/bromite) — Bromite is a Chromium fork with ad blocking and privacy enhancements; take back your browser!
+- [mishab-ka/PhoneSploit](https://github.com/mishab-ka/PhoneSploit) — _No description_
+- [TechnicalMujeeb/Termux-Login-v1.2](https://github.com/TechnicalMujeeb/Termux-Login-v1.2) — secure Your Termux app with username and password updated v.1.2
+- [DeepSpaceHarbor/Awesome-AI-Security](https://github.com/DeepSpaceHarbor/Awesome-AI-Security) — :file_folder: #AISecurity
+- [geohot/corona](https://github.com/geohot/corona) — Reverse engineering SARS-CoV-2
+- [milesmcc/shynet](https://github.com/milesmcc/shynet) — Modern, privacy-friendly, and detailed web analytics that works without cookies or JS.
+- [elceef/dnstwist](https://github.com/elceef/dnstwist) — Domain name permutation engine for detecting homograph phishing attacks, typo squatting, and brand impersonation
+- [mviereck/x11docker](https://github.com/mviereck/x11docker) — Run GUI applications and desktops in docker and podman containers. Focus on security.
+- [hakanonymos/steal-chrome-password-all-version](https://github.com/hakanonymos/steal-chrome-password-all-version) — Python steal chrome password all version browser are supported  100 % FUD 
+- [google/tsunami-security-scanner](https://github.com/google/tsunami-security-scanner) — Tsunami is a general purpose network security scanner with an extensible plugin system for detecting high severity vulnerabilities with high confidence.
+- [stamparm/maltrail](https://github.com/stamparm/maltrail) — Malicious traffic detection system
+- [fingerprintjs/fingerprintjs](https://github.com/fingerprintjs/fingerprintjs) — The most advanced free and open-source browser fingerprinting library
+- [ignis-sec/Pwdb-Public](https://github.com/ignis-sec/Pwdb-Public) — A collection of all the data i could extract from 1 billion leaked credentials from internet.
+- [ElevenPaths/FOCA](https://github.com/ElevenPaths/FOCA) — Tool to find metadata and hidden information in the documents.
+- [Blaumaus/rust_botnet](https://github.com/Blaumaus/rust_botnet) — Rust written proof of concept botnet using Telegra.ph service as C&C server
+- [home-assistant/core](https://github.com/home-assistant/core) — :house_with_garden: Open source home automation that puts local control and privacy first.
+- [apple/password-manager-resources](https://github.com/apple/password-manager-resources) — A place for creators and users of password managers to collaborate on resources to make password management better.
+- [drduh/pwd.sh](https://github.com/drduh/pwd.sh) — GnuPG symmetric secrets manager using Bash.
+- [maestron/botnets](https://github.com/maestron/botnets) — This is a collection of #botnet source codes, unorganized. For EDUCATIONAL PURPOSES ONLY
+- [sethvargo/go-password](https://github.com/sethvargo/go-password) — A Golang library for generating high-entropy random passwords similar to 1Password or LastPass.
+
+## Home Automation, IoT & Hardware
+
+- [rust-embedded/rust-raspberrypi-OS-tutorials](https://github.com/rust-embedded/rust-raspberrypi-OS-tutorials) — :books: Learn to write an embedded OS in Rust :crab:
+- [bastienleonard/pysensors](https://github.com/bastienleonard/pysensors) — Easy Linux hardware monitoring in Python
+- [hstreamdb/hstream](https://github.com/hstreamdb/hstream) — HStreamDB is an open-source, cloud-native streaming database for IoT and beyond. Modernize your data stack for real-time applications.
+- [hassio-addons/repository](https://github.com/hassio-addons/repository) — Home Assistant Community Add-ons
+- [hassio-addons/addon-vscode](https://github.com/hassio-addons/addon-vscode) — Studio Code Server - Home Assistant Community Add-ons
+- [frenck/home-assistant-config](https://github.com/frenck/home-assistant-config) — :house: My Home Assistant configuration, a bit different that others :) Be sure to :star2: this repository for updates!
+- [krlaframboise/SmartThings](https://github.com/krlaframboise/SmartThings) — _No description_
+- [BinaryBrain/Arduino-Beat-Detection-LED](https://github.com/BinaryBrain/Arduino-Beat-Detection-LED) — Arduino Nano code to detect a music beat and sync LED strips to the bass!
+- [glowingkitty/The-Glowing-Stripes-Project](https://github.com/glowingkitty/The-Glowing-Stripes-Project) — A portable and flexible LED setup. Use it to light up your whole room, or just some area. All stripes are connected via WiFi to the main controller - and can operate for hours without any power plug, thanks to their integrated battery.
+- [LEDs-by-glowingkitty/GlowBand](https://github.com/LEDs-by-glowingkitty/GlowBand) — GlowBand is an exciting LED wristband. For dancing at parties and festivals, for long-time exposure photography, and for everyday situations that need some light.
+- [Azure/azure-iot-explorer](https://github.com/Azure/azure-iot-explorer) — Cross-platform UI for interacting with devices attached to Azure IoT Hub. This tool is meant for learning and testing, not for production environment.
+- [foreignmeloman/acremote](https://github.com/foreignmeloman/acremote) — An AC remote based on Raspberry Pi with a Telegram bot as an interface
+- [homebridge/homebridge](https://github.com/homebridge/homebridge) — HomeKit support for the impatient.
+- [glasslabs/installer](https://github.com/glasslabs/installer) — An installer for looking glass on Raspberry Pi
+- [zeitgeist87/RFTransmitter](https://github.com/zeitgeist87/RFTransmitter) — An Arduino library for low-cost 433 MHz transmitter modules with with a focus on reliable one-way communication and forward error correction
+- [codersaur/SmartThings](https://github.com/codersaur/SmartThings) — Samsung SmartThings SmartApps and Device Handlers
+- [yu55/multi-am2301](https://github.com/yu55/multi-am2301) — Linux kernel module that supports multiple AM2301 (DHT21) sensors simultaneously connected to Raspberry Pi.
+- [emqx/emqx](https://github.com/emqx/emqx) — The most scalable and reliable MQTT broker for AI, IoT, IIoT and connected vehicles
+- [Dukweeno/Duckuino](https://github.com/Dukweeno/Duckuino) — Simple DuckyScript to Arduino C converter.
+
+## Business, Finance, Investing & Commerce
+
+- [472647301/tradingview-web-socket](https://github.com/472647301/tradingview-web-socket) — The tradingView middle layer for Vue/React, supports https+websocket mode and websocket single mode
+- [franciscobmacedo/remotefreelancept](https://github.com/franciscobmacedo/remotefreelancept) — Simulator for freelancers working for foreign companies while living in Portugal. Estimate your net income and taxes to pay
+- [ivanseed/cost-of-living](https://github.com/ivanseed/cost-of-living) — React Cost of Living app - Compare Cities from across the world 
+- [papercups-io/papercups](https://github.com/papercups-io/papercups) — Open-source live customer chat
+- [EmanuelCampos/wave-contract-website](https://github.com/EmanuelCampos/wave-contract-website) — _No description_
+- [medusajs/medusa](https://github.com/medusajs/medusa) — The world's most flexible commerce platform.
+- [jbramirez03/Comic-Space](https://github.com/jbramirez03/Comic-Space) — Full-Stack application that serves as a comic book market place for selling or trading marvel comics
+- [Shopify/hydrogen-v1](https://github.com/Shopify/hydrogen-v1) — React-based framework for building dynamic, Shopify-powered custom storefronts.
+- [OCA/stock-logistics-workflow](https://github.com/OCA/stock-logistics-workflow) — Odoo Stock, Workflow and Organization
+- [googleapis/python-billing](https://github.com/googleapis/python-billing) — This library has moved to https://github.com/googleapis/google-cloud-python/tree/main/packages/google-cloud-billing
+- [OCA/stock-logistics-warehouse](https://github.com/OCA/stock-logistics-warehouse) — Odoo Warehouse Management Addons
+- [jonschlinkert/dry](https://github.com/jonschlinkert/dry) — Dry is a new template engine and language, and is a superset of Shopify's Liquid, with first-class support for advanced inheritance features, and more. From the creators of Enquirer, Assemble, Remarkable, and Micromatch.
+- [debut-js/Core](https://github.com/debut-js/Core) — Constructor of trading strategies. Based on a flexible core and plugin system. It allows you to configure strategies from ready-made components, only by setting the points of entry into the market. Debut also allows backtesting and genetic optimizations.
+- [bennycode/trading-signals](https://github.com/bennycode/trading-signals) — Technical indicators to run technical analysis with JavaScript & TypeScript. 📈
+- [ndianabasi/akpoho-invoicing-software](https://github.com/ndianabasi/akpoho-invoicing-software) — Akpoho Invoicing Software is an open-source software which provides quotation, invoicing, and receipt functionalities for small businesses.
+- [egoist/usermatters](https://github.com/egoist/usermatters) — User Matters helps you collect customer feedbacks effortlessly.
+- [googleapis/python-billingbudgets](https://github.com/googleapis/python-billingbudgets) — This library has moved to https://github.com/googleapis/google-cloud-python/tree/main/packages/google-cloud-billing-budgets
+- [mchardysam/python-binance-chain](https://github.com/mchardysam/python-binance-chain) — Binance Chain Exchange API python implementation for automated trading
+- [andresmrm/docker-irpf](https://github.com/andresmrm/docker-irpf) — Docker para IRPF (programa da Receita Federal para declaração de imposto de renda).
+- [odoo/odoo](https://github.com/odoo/odoo) — Odoo. Open Source Apps To Grow Your Business.
+- [ARKInvest/ARK-Invest-Tesla-Valuation-Model](https://github.com/ARKInvest/ARK-Invest-Tesla-Valuation-Model) — An excerpt from our financial valuation model of Tesla
+- [danilofrp/consolidador-cei](https://github.com/danilofrp/consolidador-cei) — Consolidação de extratos do CEI para imposto de renda (IRPF)
+- [renanleonellocastro/darf_generator](https://github.com/renanleonellocastro/darf_generator) — Um software de código aberto que está em desenvolvimento utilizando a linguagem Python3. Tem por objetivo calcular automaticamente o imposto de renda de aplicações financeiras na bolsa de valores, e gerar o boleto do DARF (Documento de Arrecadação de Receitas Federais) para pagamento.
+- [piazentin/guia-preenchimento-irpf](https://github.com/piazentin/guia-preenchimento-irpf) — Guia de preenchimento do imposto de renda
+- [guilhermecgs/ir](https://github.com/guilhermecgs/ir) — Projeto de calculo de Imposto de Renda em operacoes na bovespa automaticamente. Tags:canal eletronico do investidor, CEI, selenium, bovespa, IRPF, IR, imposto de renda, finance, yahoo finance, acao, fii, etf, python, crawler, webscraping, calculadora ir
+- [barbolo/ir_investidor](https://github.com/barbolo/ir_investidor) — Cálculo Automático de Imposto de Renda para Investidor
+- [vieirandre/sin5005](https://github.com/vieirandre/sin5005) — Rails project to assist with the management of real estate investment trusts in the Brazilian financial market [USP | SIN5005]
+- [standardnotes/listed](https://github.com/standardnotes/listed) — Create an online publication with automatic email newsletters. https://listed.to
+- [monicahq/monica](https://github.com/monicahq/monica) — Personal CRM. Remember everything about your friends, family and business relationships.
+- [KonishchevDmitry/investments](https://github.com/KonishchevDmitry/investments) — Helps you with managing your investments
+- [AllanJeremy/pay-me](https://github.com/AllanJeremy/pay-me) — This is for those clients who don't pay. Make their site fade away slowly until it is completely transparent by the payment deadline
+- [vynect/venom](https://github.com/vynect/venom) — Venom is a high-performance system developed with JavaScript to create a bot for WhatsApp, support for creating any interaction, such as customer service, media sending, sentence recognition based on artificial intelligence and all types of design architecture for WhatsApp.
+- [Mailtrain-org/mailtrain](https://github.com/Mailtrain-org/mailtrain) — Self hosted newsletter app
+- [lazyprogrammer/financial_engineering](https://github.com/lazyprogrammer/financial_engineering) — Get the course here: https://deeplearningcourses.com/c/ai-finance
+- [pcfmello/contract-application](https://github.com/pcfmello/contract-application) — It's a project developed to create new contracts of jobs, and rent and other contract types.
+- [camunda/camunda-modeler](https://github.com/camunda/camunda-modeler) — A modeling solution for BPMN, DMN, and Forms based on bpmn.io. As a companion tool to your favorite IDE it supports you in implementing solutions with Camunda.
+- [paed01/bpmn-engine](https://github.com/paed01/bpmn-engine) — BPMN 2.0 execution engine. Open source javascript workflow engine.
+- [bpmn-io/bpmn-js-examples](https://github.com/bpmn-io/bpmn-js-examples) — Examples how to use bpmn-js
+- [e2ebridge/bpmn](https://github.com/e2ebridge/bpmn) — BPMN 2.0 execution engine
+- [bpmn-io/bpmn-js](https://github.com/bpmn-io/bpmn-js) — A BPMN 2.0 rendering toolkit and web modeler.
+- [camunda/camunda-bpm-spring-boot-starter](https://github.com/camunda/camunda-bpm-spring-boot-starter) — Camunda BPM bootified!
+- [camunda/camunda-bpm-examples](https://github.com/camunda/camunda-bpm-examples) — A collection of usage examples for Camunda Platform intended to get you started quickly
+- [kiegroup/jbpm](https://github.com/kiegroup/jbpm) — a Business Process Management (BPM) Suite
+- [camunda/camunda-bpm-platform](https://github.com/camunda/camunda-bpm-platform) — Camunda 7 CE is End of Life (EoL). Please check out Camunda 8 instead (https://github.com/camunda/camunda) or read about Camunda 7 Enterprise End of Life (https://camunda.com/blog/2025/02/camunda-7-enterprise-end-of-life-extension/) – Camunda 7 CE was a flexible framework for workflow and decision automation using BPMN and DMN.
+- [SoftwareBrothers/adminjs](https://github.com/SoftwareBrothers/adminjs) — AdminJS is an admin panel for apps written in node.js
+- [MartinPyka/financial_life](https://github.com/MartinPyka/financial_life) — A framework for analysing financial products in personalized contexts
+- [andreroggeri/pynubank](https://github.com/andreroggeri/pynubank) — Acesse seus extratos do Nubank pelo Python
+- [sdtlr/Java-Data-Analysis](https://github.com/sdtlr/Java-Data-Analysis) — Project created in university that analyses fake stock market data and can purchase/sell stock based on trends, developed in the second year of my CS course.
+- [bespector/implied-vol](https://github.com/bespector/implied-vol) — _No description_
+- [Astrocoders/nubank-api](https://github.com/Astrocoders/nubank-api) — NuBank API - Not related to Nu Pagamentos S.A.
+- [mddanishyusuf/gumroad-coffee-template](https://github.com/mddanishyusuf/gumroad-coffee-template) — ☕️ Coffee page with Gumroad payment
+- [jj09/StockEstimator](https://github.com/jj09/StockEstimator) — F# library for estimating future stock prices
+- [leogregianin/bancocentralbrasil](https://github.com/leogregianin/bancocentralbrasil) — 💵 💰 :brazil: Informações sobre taxas oficiais diárias de Inflação, Selic, Poupança, Dólar, Dólar PTAX, Euro e Euro PTAX pelo site do Banco Central do Brasil
+- [webmobiledev/vue-tradingview](https://github.com/webmobiledev/vue-tradingview) — This is a tradingview chart using Vue 2, Vuex and TypeScript.
+- [egoist/feedbackok-js](https://github.com/egoist/feedbackok-js) — Collecting feedback with ease.
+- [SamPom100/UnusualVolumeDetector](https://github.com/SamPom100/UnusualVolumeDetector) — Gets the last 5 months of volume history for every ticker, and alerts you when a stock's volume exceeds 10 standard deviations from the mean within the last 3 days
+- [ovh/utask](https://github.com/ovh/utask) — µTask is an automation engine that models and executes business processes declared in yaml. ✏️📋
+- [davidmasse/freelancer-rates](https://github.com/davidmasse/freelancer-rates) — Drivers of freelancer success on Upwork.com
+- [IamMayankThakur/gold-price-analysis](https://github.com/IamMayankThakur/gold-price-analysis) — Creating a model to analyze and predict the trend of the prices of gold.
+- [stemmlerjs/white-label](https://github.com/stemmlerjs/white-label) — A Vinyl-Trading enterprise app built with Node.js + TypeScript using Domain-Driven Design
+
+## Geospatial & GIS
+
+- [EL-BID/urbanpy](https://github.com/EL-BID/urbanpy) — A library to download, process and visualize high resolution urban data. 
+- [apache/sedona](https://github.com/apache/sedona) — A cluster computing framework for processing large-scale geospatial data
+- [qgis/QGIS](https://github.com/qgis/QGIS) — QGIS is a free, open source, cross platform (lin/win/mac) geographical information system (GIS)
+- [uber/h3](https://github.com/uber/h3) — Hexagonal hierarchical geospatial indexing system
+- [felt/geo](https://github.com/felt/geo) — A collection of GIS functions for Elixir
+- [zenjen-dev/geospatial-data-analysis](https://github.com/zenjen-dev/geospatial-data-analysis) — _No description_
+- [OpenDroneMap/NodeODM](https://github.com/OpenDroneMap/NodeODM) — A lightweight REST API to access aerial image processing engines such as ODM or MicMac
+- [erwanjegouzo/gmap-polygon](https://github.com/erwanjegouzo/gmap-polygon) — A lightweight Javascript polygon drawing library for Google Maps V3
+- [kadocolak/draw-polygon-in-get-every-latlng-data](https://github.com/kadocolak/draw-polygon-in-get-every-latlng-data) — Shows latlng data in each corner of the polygon component to be created on Google Maps API
+- [michealbeatty/Random-Coords](https://github.com/michealbeatty/Random-Coords) — A tool to generate random geographic coordinates in the contiguous U.S.
+- [fracasula/node-geo-utils](https://github.com/fracasula/node-geo-utils) — Node.js Geo utilities (calculate distance between two latitude/longitude points)
+- [manGoweb/geolocation-utils](https://github.com/manGoweb/geolocation-utils) — _No description_
+- [justjake/tree-of-maps](https://github.com/justjake/tree-of-maps) — Experiments with recursive Map structures in Typescript
+- [Esri/geometry-api-java](https://github.com/Esri/geometry-api-java) — The Esri Geometry API for Java enables developers to write custom applications for analysis of spatial data.  This API is used in the Esri GIS Tools for Hadoop and other 3rd-party data processing solutions.
+- [twpayne/go-geom](https://github.com/twpayne/go-geom) — Package geom implements efficient geometry types for geospatial applications.
+- [renewables-ninja/gsee](https://github.com/renewables-ninja/gsee) — GSEE: Global Solar Energy Estimator
+- [irskid5/BladeDirection](https://github.com/irskid5/BladeDirection) — A map application for launching navigation on the Vuzix Blade.
+
+## Databases & Storage
+
+- [RedisTimeSeries/RedisTimeSeries](https://github.com/RedisTimeSeries/RedisTimeSeries) — Time Series data structure for Redis
+- [cayleygraph/cayley](https://github.com/cayleygraph/cayley) — An open-source graph database
+- [TPC-TiKV/tikv](https://github.com/TPC-TiKV/tikv) — Distributed transactional key-value database, originally created to complement TiDB
+- [apple/foundationdb](https://github.com/apple/foundationdb) — FoundationDB - the open source, distributed, transactional key-value store
+- [osquery/osquery](https://github.com/osquery/osquery) — SQL powered operating system instrumentation, monitoring, and analytics.
+- [faihan6/KeyValueDatabase](https://github.com/faihan6/KeyValueDatabase) — A simple Key-Value Database for Python
+- [FerretDB/FerretDB](https://github.com/FerretDB/FerretDB) — A truly Open Source MongoDB alternative
+- [AlaSQL/alasql](https://github.com/AlaSQL/alasql) — AlaSQL.js - JavaScript SQL database for browser and Node.js. Handles both traditional relational tables and nested JSON data (NoSQL). Export, store, and import data from localStorage, IndexedDB, or Excel.
+- [facebook/rocksdb](https://github.com/facebook/rocksdb) — A library that provides an embeddable, persistent key-value store for fast storage.
+- [timescale/timescaledb](https://github.com/timescale/timescaledb) — A time-series database for high-performance real-time analytics packaged as a Postgres extension
+- [cppalliance/NuDB](https://github.com/cppalliance/NuDB) — NuDB: A fast key/value insert-only database for SSD drives in C++11
+- [citusdata/citus](https://github.com/citusdata/citus) — Distributed PostgreSQL as an extension
+- [boltdb/bolt](https://github.com/boltdb/bolt) — An embedded key/value database for Go.
+- [memcached/memcached](https://github.com/memcached/memcached) — memcached development tree
+- [learningequality/morango](https://github.com/learningequality/morango) — A pure Python DB replication engine for Django that supports SQLite and PostgreSQL.
+- [procrastinate-org/procrastinate](https://github.com/procrastinate-org/procrastinate) — PostgreSQL-based Task Queue for Python
+- [cockroachdb/cockroach](https://github.com/cockroachdb/cockroach) — CockroachDB — the cloud native, distributed SQL database designed for high availability, effortless scale, and control over data placement.
+- [Netflix/nf-data-explorer](https://github.com/Netflix/nf-data-explorer) — The Data Explorer gives you fast, safe access to data stored in Cassandra, Dynomite, and Redis.
+- [yugabyte/yugabyte-db](https://github.com/yugabyte/yugabyte-db) — YugabyteDB - the cloud native distributed SQL database for mission-critical applications.
+- [google/leveldb](https://github.com/google/leveldb) — LevelDB is a fast key-value storage library written at Google that provides an ordered mapping from string keys to string values.
+- [Nhajela/Notion-Google-sheets-python](https://github.com/Nhajela/Notion-Google-sheets-python) — Links notion database to google sheets
+- [naomijub/wooridb](https://github.com/naomijub/wooridb) — WooriDB is a general purpose time serial database. It is schemaless, key-value storage and uses its own query syntax that is similar to SparQL.
+- [rethinkdb/rethinkdb](https://github.com/rethinkdb/rethinkdb) — The open-source database for the realtime web.
+- [aviondb/aviondb](https://github.com/aviondb/aviondb) — A decentralised database with MongoDB-like developer interface (Fully Compatible with OrbitDB)
+- [ahirner/py-cf-crawl](https://github.com/ahirner/py-cf-crawl) — Fully structured retrieval of cofounderslab.com profiles in Python (mongoDB, BeautifulSoup and Scrapy)
+- [techfort/LokiJS](https://github.com/techfort/LokiJS) — javascript embeddable / in-memory database
+- [wang502/slack-sql](https://github.com/wang502/slack-sql) — :tada: Bring SQL console to Slack
+- [Scille/umongo](https://github.com/Scille/umongo) — sync/async MongoDB ODM, yes.
+- [supabase/supabase](https://github.com/supabase/supabase) — The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.
+- [eveningkid/denodb](https://github.com/eveningkid/denodb) — MySQL, SQLite, MariaDB, PostgreSQL and MongoDB ORM for Deno
+- [ErikEJ/SqlQueryStress](https://github.com/ErikEJ/SqlQueryStress) — SQL query stress simulator created by Adam Machanic http://dataeducation.com/sqlquerystress-the-source-code/
+- [prestodb/presto](https://github.com/prestodb/presto) — The official home of the Presto distributed SQL query engine for big data
+- [jaredwray/keyv](https://github.com/jaredwray/keyv) — Simple key-value storage with support for multiple backends
+- [realm/realm-js](https://github.com/realm/realm-js) —  Realm is a mobile database: an alternative to SQLite & key-value stores
+- [square/ETL](https://github.com/square/ETL) — Extract, Transform, and Load data with Ruby
+- [vesoft-inc/nebula](https://github.com/vesoft-inc/nebula) —   A distributed, fast open-source graph database featuring horizontal scalability and high availability
+- [lukalabs/replika-research](https://github.com/lukalabs/replika-research) — Replika.ai Research Papers, Posters, Slides & Datasets
+- [apache/pouchdb](https://github.com/apache/pouchdb) — :kangaroo: - PouchDB is a pocket-sized database.
+- [simonlast/node-persist](https://github.com/simonlast/node-persist) — Super-easy persistent data structures in Node.js
+- [duckdb/duckdb](https://github.com/duckdb/duckdb) — DuckDB is an analytical in-process SQL database management system
+- [sqlfluff/sqlfluff](https://github.com/sqlfluff/sqlfluff) — A modular SQL linter and auto-formatter with support for multiple dialects and templated code.
+- [khrj/teledrive](https://github.com/khrj/teledrive) — TeleDrive lets you automatically backup all your files to telegram saved messages - this means FREE, UNLIMITED storage
+- [paulfitz/mlsql](https://github.com/paulfitz/mlsql) — inferring sql queries from plain-text questions about tables
+- [leowhitehead/kim-jong-un-dataset](https://github.com/leowhitehead/kim-jong-un-dataset) — A dataset of labelled images of Kim Jong Un staring at objects 
+- [franciscop/drive-db](https://github.com/franciscop/drive-db) — :bar_chart: Use Google Drive spreadsheets as a simple database
+- [prisma/prisma](https://github.com/prisma/prisma) — Next-generation ORM for Node.js & TypeScript | PostgreSQL, MySQL, MariaDB, SQL Server, SQLite, MongoDB and CockroachDB
+- [mtxr/vscode-sqltools](https://github.com/mtxr/vscode-sqltools) — Database management for VSCode
+
+## Data Pipelines, Messaging & Queues
+
+- [tsloughter/grpcbox](https://github.com/tsloughter/grpcbox) — Erlang grpc on chatterbox
+- [soketi/soketi](https://github.com/soketi/soketi) — Next-gen, Pusher-compatible, open-source WebSockets server. Simple, fast, and resilient. 📣
+- [spring-projects/spring-batch](https://github.com/spring-projects/spring-batch) — Spring Batch is a framework for writing batch applications using Java and Spring
+- [nsqio/nsq](https://github.com/nsqio/nsq) — A realtime distributed messaging platform
+- [hibiken/asynq](https://github.com/hibiken/asynq) — Simple, reliable, and efficient distributed task queue in Go
+- [agronholm/apscheduler](https://github.com/agronholm/apscheduler) — Task scheduling library for Python
+- [giovanacgois/grpc-java](https://github.com/giovanacgois/grpc-java) — _No description_
+- [giovanacgois/grpcflix](https://github.com/giovanacgois/grpcflix) — Projeto criado durante o curso de Spring + gRPC.
+- [temporalio/subscription-workflow-project-template-typescript](https://github.com/temporalio/subscription-workflow-project-template-typescript) — This project template illustrates the design pattern for subscription style business logic.
+- [stephenh/ts-proto](https://github.com/stephenh/ts-proto) — An idiomatic protobuf generator for TypeScript
+- [mosquito/aio-pika](https://github.com/mosquito/aio-pika) — AMQP 0.9 client designed for asyncio and humans.
+- [confluentinc/cp-all-in-one](https://github.com/confluentinc/cp-all-in-one) — docker-compose.yml files for cp-all-in-one , cp-all-in-one-community, cp-all-in-one-cloud, Apache Kafka Confluent Platform
+- [nodefluent/kafka-streams](https://github.com/nodefluent/kafka-streams) — equivalent to kafka-streams :octopus: for nodejs :sparkles::turtle::rocket::sparkles:
+- [orchest/orchest](https://github.com/orchest/orchest) — Build data pipelines, the easy way 🛠️
+- [rocketseat-creators-program/unit-tests-in-a-kafka-producer-2021-27-07](https://github.com/rocketseat-creators-program/unit-tests-in-a-kafka-producer-2021-27-07) — Abordagens de teste unitarios para controller e producer do Kafka
+- [rocketseat-creators-program/kafka-integreted-tests-2021-07-19](https://github.com/rocketseat-creators-program/kafka-integreted-tests-2021-07-19) — _No description_
+- [rocketseat-creators-program/kafka4devs-producer-internals-2021-07-02](https://github.com/rocketseat-creators-program/kafka4devs-producer-internals-2021-07-02) — Projeto que ensina como criar um Producer escutando um consumer do servidor do Kafka
+- [PowerJob/PowerJob](https://github.com/PowerJob/PowerJob) — Enterprise job scheduling middleware with distributed computing ability.
+- [sandokandias/grpc-web-research](https://github.com/sandokandias/grpc-web-research) — P&D sobre abordagens de como lidar com clientes http tradicionais consumindo serviços grpc
+- [GuillaumeFalourd/poc-grpc-java-gradle](https://github.com/GuillaumeFalourd/poc-grpc-java-gradle) — POC of a gRPC project in Java using Gradle ☕️
+- [gammazero/workerpool](https://github.com/gammazero/workerpool) — Concurrency limiting goroutine pool
+- [oslabs-beta/ReactRPC](https://github.com/oslabs-beta/ReactRPC) — Full feature integration library for gRPC-Web into React
+- [grpc-ecosystem/awesome-grpc](https://github.com/grpc-ecosystem/awesome-grpc) — A curated list of useful resources for gRPC
+- [vi/websocat](https://github.com/vi/websocat) — Command-line client for WebSockets, like netcat (or curl) for ws:// with advanced socat-like functions
+- [binance/binance-websocket-examples](https://github.com/binance/binance-websocket-examples) — Example code in Nodejs that demonstrate how to subscribe to Binance Websocket server.
+- [excalibur1234/pacui](https://github.com/excalibur1234/pacui) — Bash script providing advanced Pacman and Yay/Pikaur/Aurman/Pakku/Trizen/Pacaur/Pamac-cli functionality in a simple UI
+- [alamorre/nextjs-websocket](https://github.com/alamorre/nextjs-websocket) — _No description_
+- [dbader/schedule](https://github.com/dbader/schedule) — Python job scheduling for humans.
+- [dapr/dapr](https://github.com/dapr/dapr) — Dapr is a portable runtime for building distributed applications across cloud and edge, combining event-driven architecture with workflow orchestration.
+- [googleapis/python-scheduler](https://github.com/googleapis/python-scheduler) — This library has moved to https://github.com/googleapis/google-cloud-python/tree/main/packages/google-cloud-scheduler
+- [yyx990803/okie](https://github.com/yyx990803/okie) — Dead simple worker threads pool
+- [apache/pulsar](https://github.com/apache/pulsar) — Apache Pulsar - distributed pub-sub messaging system
+- [vectordotdev/vector](https://github.com/vectordotdev/vector) — A high-performance observability data pipeline.
+- [redpanda-data/redpanda](https://github.com/redpanda-data/redpanda) — Redpanda is a streaming data platform for developers. Kafka API compatible. 10x faster. No ZooKeeper. No JVM!
+- [databricks/LearningSparkV2](https://github.com/databricks/LearningSparkV2) — This is the github repo for Learning Spark: Lightning-Fast Data Analytics [2nd Edition]
+- [ijjk/pusher-chatroom](https://github.com/ijjk/pusher-chatroom) — Example chatroom built with Pusher and Next.js
+- [apache/spark](https://github.com/apache/spark) — Apache Spark - A unified analytics engine for large-scale data processing
+- [apache/kafka](https://github.com/apache/kafka) — Apache Kafka - A distributed event streaming platform
+- [node-red/node-red](https://github.com/node-red/node-red) — Low-code programming for event-driven applications
+- [deepaknverma/rabbitmessaging](https://github.com/deepaknverma/rabbitmessaging) — node library to handle complex RabbitMQ actions
+- [mjkaufer/Messer](https://github.com/mjkaufer/Messer) — :speech_balloon: Command-line messaging for Facebook Messenger
+- [CaliDog/asyncpool](https://github.com/CaliDog/asyncpool) — Asyncio coroutine worker pool
+- [rabbitmq/rabbitmq-server](https://github.com/rabbitmq/rabbitmq-server) — Open source RabbitMQ: core server and tier 1 (built-in) plugins
+
+## DevOps, Infra, Cloud & Kubernetes
+
+- [luksa/kubernetes-in-action](https://github.com/luksa/kubernetes-in-action) — Code from the Kubernetes in Action book
+- [ekzhang/bore](https://github.com/ekzhang/bore) — 🕳 bore is a simple CLI tool for making tunnels to localhost
+- [google-github-actions/deploy-appengine](https://github.com/google-github-actions/deploy-appengine) — A GitHub Action that deploys source code to Google App Engine.
+- [KosalaHerath/macos-installer-builder](https://github.com/KosalaHerath/macos-installer-builder) — Generate macOS installers for your applications and products from one command
+- [openfaas/faas-provider](https://github.com/openfaas/faas-provider) — A backend provider interface for OpenFaaS
+- [CyberShadow/aconfmgr](https://github.com/CyberShadow/aconfmgr) — A configuration manager for Arch Linux
+- [aws-powertools/powertools-lambda-typescript](https://github.com/aws-powertools/powertools-lambda-typescript) — Powertools for AWS is a developer toolkit to implement Serverless best practices and increase developer velocity.
+- [gilsondev/playbook-local-machine](https://github.com/gilsondev/playbook-local-machine) — Playbook with all tasks to provision my personal machine 
+- [calcom/cal.diy](https://github.com/calcom/cal.diy) — Scheduling infrastructure for absolutely everyone.
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) — Home of the Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [anishathalye/dotbot](https://github.com/anishathalye/dotbot) — A tool that bootstraps your dotfiles ⚡️
+- [mrasap/flask-kubernetes-helm](https://github.com/mrasap/flask-kubernetes-helm) — demo app
+- [diego3g/next-aws](https://github.com/diego3g/next-aws) — _No description_
+- [hieven/terraform-visual](https://github.com/hieven/terraform-visual) — Terraform Visual is an interactive way of visualizing your Terraform plan
+- [Netflix/eureka](https://github.com/Netflix/eureka) — AWS Service registry for resilient mid-tier load balancing and failover.
+- [ansible/ansible-navigator](https://github.com/ansible/ansible-navigator) — A text-based user interface (TUI) for Ansible.
+- [mitchellh/vagrant-google](https://github.com/mitchellh/vagrant-google) — Vagrant provider for GCE.
+- [fog/fog-google](https://github.com/fog/fog-google) — Fog for Google Cloud Platform
+- [kelseyhightower/kubernetes-the-hard-way](https://github.com/kelseyhightower/kubernetes-the-hard-way) — Bootstrap Kubernetes the hard way. No scripts.
+- [bitrise-io/bitrise](https://github.com/bitrise-io/bitrise) — Bitrise runner CLI - run your automations on your Mac or Linux machine -
+- [pwillis-els/terraformsh](https://github.com/pwillis-els/terraformsh) — A wrapper for Terraform in Bash
+- [wagoodman/dive](https://github.com/wagoodman/dive) — A tool for exploring each layer in a docker image
+- [kubeedge/kubeedge](https://github.com/kubeedge/kubeedge) — Kubernetes Native Edge Computing Framework (project under CNCF)
+- [inlets/inlets-operator](https://github.com/inlets/inlets-operator) — Get public TCP LoadBalancers for local Kubernetes clusters
+- [pravega/zookeeper-operator](https://github.com/pravega/zookeeper-operator) — Kubernetes Operator for Zookeeper
+- [guardian/dev-nginx](https://github.com/guardian/dev-nginx) — Tools to configure a local development nginx to proxy our applications and services
+- [benc-uk/kubeview](https://github.com/benc-uk/kubeview) — KubeView is a Kubernetes cluster visualization tool that provides a graphical representation of your cluster's resources and their relationships
+- [claffin/cloudproxy](https://github.com/claffin/cloudproxy) — Hide your scrapers IP behind the cloud. Provision proxy servers across different cloud providers to improve your scraping success.
+- [clue/docker-json-server](https://github.com/clue/docker-json-server) — JSON Server docker image, REST API mocking based on plain JSON
+- [jina-ai/serve](https://github.com/jina-ai/serve) — ☁️ Build multimodal AI applications with cloud-native stack
+- [mirusresearch/ipCloudy](https://github.com/mirusresearch/ipCloudy) — Lookup module for checking if an IP is in a cloud service range
+- [Netflix/chaosmonkey](https://github.com/Netflix/chaosmonkey) — Chaos Monkey is a resiliency tool that helps applications tolerate random instance failures.
+- [googleapis/python-analytics-admin](https://github.com/googleapis/python-analytics-admin) — This library has moved to https://github.com/googleapis/google-cloud-python/tree/main/packages/google-analytics-admin
+- [googleapis/python-memcache](https://github.com/googleapis/python-memcache) — This library has moved to https://github.com/googleapis/google-cloud-python/tree/main/packages/google-cloud-memcache
+- [googleapis/python-recommender](https://github.com/googleapis/python-recommender) — This library has moved to https://github.com/googleapis/google-cloud-python/tree/main/packages/google-cloud-recommender
+- [microsoft/wslg](https://github.com/microsoft/wslg) — Enabling the Windows Subsystem for Linux to include support for Wayland and X server related scenarios
+- [archlinux/archinstall](https://github.com/archlinux/archinstall) — Arch Linux installer - guided, templates etc.
+- [anomalyco/sst](https://github.com/anomalyco/sst) — Build full-stack apps on your own infrastructure.
+- [pmsipilot/docker-compose-viz](https://github.com/pmsipilot/docker-compose-viz) — Docker compose graph visualization
+- [amplication/amplication](https://github.com/amplication/amplication) — Amplication brings order to the chaos of large-scale software development by creating Golden Paths for developers - streamlined workflows that drive consistency, enable high-quality code practices, simplify onboarding, and accelerate standardized delivery across teams.
+- [darklang/dark](https://github.com/darklang/dark) — Darklang main repo, including language, backend, and infra
+- [priyankavergadia/GCPSketchnote](https://github.com/priyankavergadia/GCPSketchnote) — If you are looking to become a Google Cloud Engineer , then you are at the right place. GCPSketchnote is series where I share Google Cloud concepts in quick and easy to learn format.
+- [devopsgroup-io/moai](https://github.com/devopsgroup-io/moai) — :moyai: Pharma and healthcare competitive intelligence through product website FDA OPDP update frequency.
+- [knrt10/kubernetes-basicLearning](https://github.com/knrt10/kubernetes-basicLearning) — Understand kubernetes step by step. A simple repo for beginners :fire:
+- [ayrtonteshima/docker-introducao](https://github.com/ayrtonteshima/docker-introducao) — Projeto criado durante a videoaula do canal Programador a Bordo https://www.youtube.com/watch?v=Kzcz-EVKBEQ
+- [aws/aws-cdk](https://github.com/aws/aws-cdk) — The AWS Cloud Development Kit is a framework for defining cloud infrastructure in code
+- [yedhink/dotfiles_ikigai](https://github.com/yedhink/dotfiles_ikigai) — dotfiles 🔥that keeps my workflow sane
+- [projectdiscovery/cloudlist](https://github.com/projectdiscovery/cloudlist) — Cloudlist is a tool for listing Assets from multiple Cloud Providers.
+- [stevenmz/packer-maven-plugin](https://github.com/stevenmz/packer-maven-plugin) — This tool integrates the Packr project's ability to create installer packages for Java applications into the Maven build process as a maven build plugin.
+- [libgdx/packr](https://github.com/libgdx/packr) — Packages your JAR, assets and a JVM for distribution on Windows, Linux and Mac OS X
+- [orphan-oss/launch4j-maven-plugin](https://github.com/orphan-oss/launch4j-maven-plugin) — A Maven plugin which wraps Launch4j
+- [alibaba/acqdp](https://github.com/alibaba/acqdp) — Alibaba Cloud - Quantum Development Platform
+- [keithweaver/python-aws-s3](https://github.com/keithweaver/python-aws-s3) — Demo of AWS S3 Walkthrough using Python
+- [serverless/serverless](https://github.com/serverless/serverless) — ⚡ Serverless Framework – Effortlessly build apps that auto-scale, incur zero costs when idle, and require minimal maintenance using AWS Lambda and other managed cloud services.
+- [matheusvellone/dotfiles](https://github.com/matheusvellone/dotfiles) — _No description_
+- [user-none/KDocker](https://github.com/user-none/KDocker) — Dock most applications to the system tray
+- [chatwoot/chatwoot](https://github.com/chatwoot/chatwoot) — Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬
+- [ReversecLabs/leonidas](https://github.com/ReversecLabs/leonidas) — Automated Attack Simulation in the Cloud, complete with detection use cases.
+- [netbox-community/netbox](https://github.com/netbox-community/netbox) — The premier source of truth powering network automation. Open source under Apache 2. Try NetBox Cloud free: https://netboxlabs.com/products/free-netbox-cloud/
+- [erebe/personal-server](https://github.com/erebe/personal-server) — Personal server configuration with k3s
+- [spring-attic/spring-cloud-sleuth](https://github.com/spring-attic/spring-cloud-sleuth) — Distributed tracing for spring cloud
+- [alibaba/spring-cloud-alibaba](https://github.com/alibaba/spring-cloud-alibaba) — Spring Cloud Alibaba provides a one-stop solution for application development for the distributed solutions of Alibaba middleware.
+- [googleapis/java-tasks](https://github.com/googleapis/java-tasks) — This library has moved to https://github.com/googleapis/google-cloud-java/tree/main/java-tasks.
+- [googleapis/python-tasks](https://github.com/googleapis/python-tasks) — This library has moved to https://github.com/googleapis/google-cloud-python/tree/main/packages/google-cloud-tasks
+- [googleapis/python-error-reporting](https://github.com/googleapis/python-error-reporting) — This library has moved to https://github.com/googleapis/google-cloud-python/tree/main/packages/google-cloud-error-reporting
+- [aws/containers-roadmap](https://github.com/aws/containers-roadmap) — This is the public roadmap for AWS container services (ECS, ECR, Fargate, and EKS). 
+- [twpayne/chezmoi](https://github.com/twpayne/chezmoi) — Manage your dotfiles across multiple diverse machines, securely.
+- [GoogleCloudPlatform/python-docs-samples](https://github.com/GoogleCloudPlatform/python-docs-samples) — Code samples used on cloud.google.com
+- [itzg/docker-minecraft-server](https://github.com/itzg/docker-minecraft-server) — Docker image that provides a Minecraft Server for Java Edition that automatically installs/upgrades versions, modloaders, modpacks and more at startup
+- [kholia/OSX-KVM](https://github.com/kholia/OSX-KVM) — Run macOS on QEMU/KVM. With OpenCore + Monterey + Ventura + Sonoma support now! Only commercial (paid) support is available now to avoid spammy issues. No Mac system is required.
+- [apache/openwhisk-composer-python](https://github.com/apache/openwhisk-composer-python) — Apache OpenWhisk Composer Python provides a high-level programming model in Python for composing serverless functions
+- [localstack/localstack](https://github.com/localstack/localstack) — 💻 A fully functional local AWS cloud stack. Develop and test your cloud & Serverless apps offline
+- [pycontribs/python-vagrant](https://github.com/pycontribs/python-vagrant) — Python bindings for interacting with Vagrant virtual machines.
+- [Cleafy/sxkdvm](https://github.com/Cleafy/sxkdvm) — SXKDVM - OSX Docker KVM / Run an OSX KVM virtual machine inside a Docker container.
+
+## CI/CD, GitHub & Repo Tools
+
+- [isuru89/oasis](https://github.com/isuru89/oasis) — Open-source PBML (Points, Badges, Milestones, Leaderboards) Gamification Platform inspiring Stackoveflow
+- [github/roadmap](https://github.com/github/roadmap) — GitHub public roadmap
+- [formidablae/formidablae](https://github.com/formidablae/formidablae) — My profile's README.md
+- [yoshi389111/github-profile-3d-contrib](https://github.com/yoshi389111/github-profile-3d-contrib) — This GitHub Action creates a GitHub contribution calendar on a 3D profile image.
+- [anuraghazra/github-readme-stats](https://github.com/anuraghazra/github-readme-stats) — :zap: Dynamically generated stats for your github readmes
+- [umutphp/github-action-dynamic-profile-page](https://github.com/umutphp/github-action-dynamic-profile-page) — GitHub Action to push updates to your special profile repository.
+- [dittrichlucas/changelog-generator](https://github.com/dittrichlucas/changelog-generator) — :octocat: A simple Github Action to generate changelog automatically :memo:
+- [wadackel/github-pr-diff-tree](https://github.com/wadackel/github-pr-diff-tree) — :evergreen_tree: This action provide a comment that displays the diff of the pull request in a tree format.
+- [semantic-release/release-notes-generator](https://github.com/semantic-release/release-notes-generator) — :clipboard: semantic-release plugin to generate changelog content with conventional-changelog
+- [firstcontributions/first-contributions](https://github.com/firstcontributions/first-contributions) — 🚀✨ Help beginners to contribute to open source projects
+- [kittinan/spotify-github-profile](https://github.com/kittinan/spotify-github-profile) — Show your Spotify playing on your Github profile
+- [dtm-labs/dtm](https://github.com/dtm-labs/dtm) — A distributed transaction framework, supports workflow, saga, tcc, xa, 2-phase message, outbox patterns, supports many languages.
+- [rahuldkjain/github-profile-readme-generator](https://github.com/rahuldkjain/github-profile-readme-generator) — 🚀 Generate GitHub profile README easily with the latest add-ons like visitors count, GitHub stats, etc using minimal UI.
+- [ai/size-limit](https://github.com/ai/size-limit) — Calculate the real cost to run your JS app or lib to keep good performance. Show error in pull request if the cost exceeds the limit.
+- [repository-settings/app](https://github.com/repository-settings/app) — Pull Requests for GitHub repository settings
+- [roots/issue-closer-action](https://github.com/roots/issue-closer-action) — GitHub action to automatically close issues/PRs that don't match a regexp
+- [wsmd/github-now-playing](https://github.com/wsmd/github-now-playing) — 🎵 Display what you're listening to right on your Github profile
+- [fregante/ghat](https://github.com/fregante/ghat) — 🛕 Reuse GitHub Actions workflows across repositories
+- [probot/probot](https://github.com/probot/probot) — 🤖 A framework for building GitHub Apps to automate and improve your workflow
+- [commitizen-tools/commitizen](https://github.com/commitizen-tools/commitizen) — Create committing rules for projects :rocket: auto bump versions :arrow_up: and auto changelog generation :open_file_folder: 
+- [stemmlerjs/software-design-and-architecture-roadmap](https://github.com/stemmlerjs/software-design-and-architecture-roadmap) — 🧱 The software design and architecture roadmap for any developer
+- [AlaaAttya/software-architect-roadmap](https://github.com/AlaaAttya/software-architect-roadmap) — Software architect roadmap
+- [techgaun/active-forks](https://github.com/techgaun/active-forks) — Find active github forks of a repo https://git.io/vSnrC
+- [rojopolis/spellcheck-github-actions](https://github.com/rojopolis/spellcheck-github-actions) — Spell check action
+- [rtyley/bfg-repo-cleaner](https://github.com/rtyley/bfg-repo-cleaner) — Removes large or troublesome blobs like git-filter-branch does, but faster. And written in Scala
+- [LCluber/GitBranchValidator](https://github.com/LCluber/GitBranchValidator) — Git branch name validator on Git hooks for clean workflow
+- [datastacktv/data-engineer-roadmap](https://github.com/datastacktv/data-engineer-roadmap) — Roadmap to becoming a data engineer in 2021
+- [nyancodeid/github-slideshow](https://github.com/nyancodeid/github-slideshow) — A robot powered training repository :robot:
+- [eveningkid/gitfolio](https://github.com/eveningkid/gitfolio) — Quickly bootstrap your static portfolio, only using your github data.
+- [github/opensourcefriday](https://github.com/github/opensourcefriday) — 🚲 Contribute to the open source community every Friday
+- [actions/runner-images](https://github.com/actions/runner-images) — GitHub Actions runner images
+- [cloudflare/wrangler-action](https://github.com/cloudflare/wrangler-action) — 🧙‍♀️ easily deploy cloudflare workers applications using wrangler and github actions
+- [yesolutions/mirror-action](https://github.com/yesolutions/mirror-action) — A GitHub Action for mirroring your repository to a different remote repository
+- [googleapis/release-please](https://github.com/googleapis/release-please) — generate release PRs based on the conventionalcommits.org spec
+- [upptime/upptime](https://github.com/upptime/upptime) — ⬆️ GitHub Actions uptime monitor & status page by @AnandChowdhary
+- [niudai/Github-Explorer](https://github.com/niudai/Github-Explorer) — Github Explorer made millions of github repos accessible right in vscode.
+- [ovity/octotree](https://github.com/ovity/octotree) — GitHub on steroids
+- [ngageoint/gamification-server](https://github.com/ngageoint/gamification-server) — Server to track gamification elements (badges, points, tags) to work pages or apps
+- [asottile/git-code-debt](https://github.com/asottile/git-code-debt) — A dashboard for monitoring code debt in a git repository.
+- [utilForever/game-developer-roadmap](https://github.com/utilForever/game-developer-roadmap) — Roadmap to becoming a game developer in 2022
+- [AMAI-GmbH/AI-Expert-Roadmap](https://github.com/AMAI-GmbH/AI-Expert-Roadmap) — Roadmap to becoming an Artificial Intelligence Expert in 2022
+- [ingydotnet/git-subrepo](https://github.com/ingydotnet/git-subrepo) — _No description_
+- [gautamkrishnar/blog-post-workflow](https://github.com/gautamkrishnar/blog-post-workflow) — Show your latest blog posts from any sources or StackOverflow activity or Youtube Videos on your GitHub profile/project readme automatically using the RSS feed
+- [nvie/gitflow](https://github.com/nvie/gitflow) — Git extensions to provide high-level repository operations for Vincent Driessen's branching model.
+- [repo-analytics/repo-analytics.github.io](https://github.com/repo-analytics/repo-analytics.github.io) — Thorough analytics for your GitHub repos
+- [eugustavo/github-badges](https://github.com/eugustavo/github-badges) —  Application made to create badges for your readme 📑
+- [actions/runner](https://github.com/actions/runner) — The Runner for GitHub Actions :rocket:
+- [jonschlinkert/maintainers-guide-to-staying-positive](https://github.com/jonschlinkert/maintainers-guide-to-staying-positive) — Don't let the trolls get you down! Use this as a reference to avoid open-source burnout and keep doing what you love: writing code! Contributions and any kind of improvements are very welcome!
+- [conventional-changelog/commitlint](https://github.com/conventional-changelog/commitlint) — 📓 Lint commit messages
+- [nektos/act](https://github.com/nektos/act) — Run your GitHub Actions locally 🚀
+
+## Dev Tools, Editors & Build
+
+- [cormacrelf/vim-colors-github](https://github.com/cormacrelf/vim-colors-github) — A Vim colorscheme based on Github's syntax highlighting as of 2018.
+- [jdan/notes](https://github.com/jdan/notes) — Static site generator from a Notion DB
+- [type-challenges/type-challenges](https://github.com/type-challenges/type-challenges) — Collection of TypeScript type challenges with online judge
+- [yzhang-gh/vscode-markdown](https://github.com/yzhang-gh/vscode-markdown) — Markdown All in One
+- [nvm-sh/nvm](https://github.com/nvm-sh/nvm) — Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions
+- [vercel/turborepo](https://github.com/vercel/turborepo) — Build system optimized for JavaScript and TypeScript, written in Rust
+- [cuducos/createnv](https://github.com/cuducos/createnv) — 🧞‍♀️Automagically creates .env files
+- [antfu-collective/ni](https://github.com/antfu-collective/ni) — 💡 Use the right package manager
+- [stylelint/stylelint](https://github.com/stylelint/stylelint) — A mighty CSS linter that helps you avoid errors and enforce conventions.
+- [mhinz/neovim-remote](https://github.com/mhinz/neovim-remote) — :ok_hand: Support for --remote and friends.
+- [nyancodeid/bandwidth-hero-proxy](https://github.com/nyancodeid/bandwidth-hero-proxy) — :zap: Proxy that compresses images to low-resolution. Fork and Refactored version.
+- [LeetCode-OpenSource/vscode-leetcode](https://github.com/LeetCode-OpenSource/vscode-leetcode) — Solve LeetCode problems in VS Code
+- [alevchuk/vim-clutch](https://github.com/alevchuk/vim-clutch) — A hardware pedal for improved text editing in Vim
+- [abhishekkrthakur/colabcode](https://github.com/abhishekkrthakur/colabcode) — Run VSCode (codeserver) on Google Colab or Kaggle Notebooks
+- [folke/trouble.nvim](https://github.com/folke/trouble.nvim) — 🚦 A pretty diagnostics, references, telescope results, quickfix and location list to help you solve all the trouble your code is causing.
+- [dinerojs/dinero.js](https://github.com/dinerojs/dinero.js) — Create, calculate, and format money in JavaScript and TypeScript
+- [nx-js/observer-util](https://github.com/nx-js/observer-util) — Transparent reactivity with 100% language coverage. Made with ❤️ and ES6 Proxies.
+- [junhoyeo/use-color](https://github.com/junhoyeo/use-color) — 🛼 A TypeScript-first, OKLCH-based, framework-agnostic color library that validates color strings at compile time
+- [devhubapp/devhub](https://github.com/devhubapp/devhub) — TweetDeck for GitHub - Filter Issues, Activities & Notifications - Web, Mobile & Desktop with 99% code sharing between them
+- [wix/import-cost](https://github.com/wix/import-cost) — displays the import size of the package you are importing inside the code editor
+- [raineorshine/npm-check-updates](https://github.com/raineorshine/npm-check-updates) — Find newer versions of package dependencies than what your package.json allows
+- [nestjs/nest](https://github.com/nestjs/nest) — A progressive Node.js framework for building efficient, scalable, and enterprise-grade server-side applications with TypeScript/JavaScript 🚀
+- [belgattitude/nextjs-monorepo-example](https://github.com/belgattitude/nextjs-monorepo-example) — Collection of monorepo tips & tricks 
+- [ericm/vscode-github-status](https://github.com/ericm/vscode-github-status) — An extension that will sync your current workspace name and time spent on it to your GitHub status
+- [numba/numba](https://github.com/numba/numba) — NumPy aware dynamic Python compiler using LLVM
+- [BriteSnow/vscode-toggle-quotes](https://github.com/BriteSnow/vscode-toggle-quotes) — Simple quote toggler that cycle through " ' and `
+- [shyiko/jabba](https://github.com/shyiko/jabba) — (cross-platform) Java Version Manager
+- [frencojobs/vscode-notion](https://github.com/frencojobs/vscode-notion) — Browse Notion pages right inside Visual Studio Code.
+- [signalapp/libsignal-protocol-javascript](https://github.com/signalapp/libsignal-protocol-javascript) — This library is no longer maintained. libsignal-protocol-javascript was an implementation of the Signal Protocol, written in JavaScript. It has been replaced by libsignal-client’s typesafe TypeScript API.
+- [vercel/ncc](https://github.com/vercel/ncc) — Compile a Node.js project into a single file. Supports TypeScript, binary addons, dynamic requires.
+- [miyaoka/vsc-clipboard-to-imgur](https://github.com/miyaoka/vsc-clipboard-to-imgur) — _No description_
+- [pnpm/pnpm](https://github.com/pnpm/pnpm) — Fast, disk space efficient package manager
+- [TypeStrong/learn-typescript](https://github.com/TypeStrong/learn-typescript) — The complete workshop for picking up TypeScript
+- [wclr/yalc](https://github.com/wclr/yalc) — Work with yarn/npm packages locally like a boss.
+- [replit/upm](https://github.com/replit/upm) — ⠕ Universal Package Manager - Python, Node.js, Ruby, Emacs Lisp.
+- [athrunsun/ppa](https://github.com/athrunsun/ppa) — My PPA repository
+- [developit/microbundle](https://github.com/developit/microbundle) — 📦 Zero-configuration bundler for tiny modules.
+- [developit/htm](https://github.com/developit/htm) — Hyperscript Tagged Markup: JSX alternative using standard tagged templates, with compiler support.
+- [glenpike/npm-g_nosudo](https://github.com/glenpike/npm-g_nosudo) — A shell script which will fix the problem where you want to stop using sudo for npm -g on Ubuntu.
+- [cmstead/js-refactor](https://github.com/cmstead/js-refactor) — JS Refactoring tool for Visual Studio Code
+- [simnalamburt/vim-mundo](https://github.com/simnalamburt/vim-mundo) — :christmas_tree: Vim undo tree visualizer
+- [bluelovers/ws-ypx](https://github.com/bluelovers/ws-ypx) — `npx` equivalent in yarn
+- [EONRaider/blackhat-python3](https://github.com/EONRaider/blackhat-python3) — Source code for the book "Black Hat Python" by Justin Seitz. The code has been fully converted to Python 3, reformatted to comply with PEP8 standards and refactored to eliminate dependency issues involving the implementation of deprecated libraries.
+- [vlang/v](https://github.com/vlang/v) — Simple, fast, safe, compiled language for developing maintainable software. Compiles itself in <1s with zero library dependencies. Supports automatic C => V translation. https://vlang.io
+- [alexribeiroio/pensador](https://github.com/alexribeiroio/pensador) — Módulo npm para interação com o site Pensador.com
+- [sangdth/vim-exercises](https://github.com/sangdth/vim-exercises) — _No description_
+- [cython/cython](https://github.com/cython/cython) — The most widely used Python to C compiler
+- [weirongxu/coc-calc](https://github.com/weirongxu/coc-calc) — Calculate extension for coc.nvim
+- [santiael/compiler-project](https://github.com/santiael/compiler-project) — _No description_
+- [nicolasdilley/dwarf-interpreter](https://github.com/nicolasdilley/dwarf-interpreter) — The compiler for the dwarf's language 
+- [VSCodium/vscodium](https://github.com/VSCodium/vscodium) — binary releases of VS Code without MS branding/telemetry/licensing
+- [github-packages-examples/npm-publish](https://github.com/github-packages-examples/npm-publish) — Example publishing an npm package
+- [aurutils/aurutils](https://github.com/aurutils/aurutils) — Helper tools for the AUR.
+- [ide-stories/vscode-stories](https://github.com/ide-stories/vscode-stories) — Stories for VSCode
+- [NixOS/nixpkgs](https://github.com/NixOS/nixpkgs) — Nix Packages collection & NixOS
+- [foursquare/fsqio](https://github.com/foursquare/fsqio) — A monorepo that holds all of Foursquare's opensource projects
+- [alefragnani/vscode-bookmarks](https://github.com/alefragnani/vscode-bookmarks) — Bookmarks Extension for Visual Studio Code
+- [LFSCamargo/rest-api-monorepo](https://github.com/LFSCamargo/rest-api-monorepo) — Rest API Simple Monorepo
+- [preservim/nerdtree](https://github.com/preservim/nerdtree) — A tree explorer plugin for vim.
+- [chrishantha/install-java](https://github.com/chrishantha/install-java) — Installation script for setting up Java on Linux
+- [HBNetwork/python-decouple](https://github.com/HBNetwork/python-decouple) — Strict separation of config from code.
+- [microsoft/vscode-extension-samples](https://github.com/microsoft/vscode-extension-samples) — Sample code illustrating the VS Code extension API.
+- [iggredible/Learn-Vim](https://github.com/iggredible/Learn-Vim) — Learning Vim and Vimscript doesn't have to be hard. This is the guide that you're looking for 📖
+- [balajmarius/svg2jsx](https://github.com/balajmarius/svg2jsx) — Transform SVG to valid JSX.
+- [airbnb/ts-migrate](https://github.com/airbnb/ts-migrate) — A tool to help migrate JavaScript code quickly and conveniently to TypeScript
+- [jcansdale-test/yarn-with-gpr](https://github.com/jcansdale-test/yarn-with-gpr) — Try using yarn with GitHub Packages
+- [briancavalier/ddd-onion-pets](https://github.com/briancavalier/ddd-onion-pets) — Domain driven design + Onion architecture + TypeScript
+- [coder/sshcode](https://github.com/coder/sshcode) — Run VS Code on any server over SSH.
+- [tj/node-prune](https://github.com/tj/node-prune) — Remove unnecessary files from node_modules (.md, .ts, ...)
+- [codota/tabnine-vim](https://github.com/codota/tabnine-vim) — Vim client for TabNine. https://vimawesome.com/plugin/tabnine-vim
+- [antl3x/super-ts](https://github.com/antl3x/super-ts) — 🦸 λΔ providing super powers to Typescript.
+- [gigamonkey/monorepoize](https://github.com/gigamonkey/monorepoize) — Bash scripts for creating a monorepo out of smaller repos.
+- [markdownlint/markdownlint](https://github.com/markdownlint/markdownlint) — Markdown lint tool
+- [neovim/neovim](https://github.com/neovim/neovim) — Vim-fork focused on extensibility and usability
+- [ericadamski/vscode-carbon_now_sh](https://github.com/ericadamski/vscode-carbon_now_sh) — A Code package to open the current editor content in carbon.now.sh
+- [amikula/vim_flashcards](https://github.com/amikula/vim_flashcards) — A set of flashcards for vim command mastery, for use with Anki
+- [kristijanhusak/vim-carbon-now-sh](https://github.com/kristijanhusak/vim-carbon-now-sh) — Open selected text in https://carbon.now.sh
+- [jekyll/jekyll](https://github.com/jekyll/jekyll) — :globe_with_meridians: Jekyll is a blog-aware static site generator in Ruby
+- [ds300/patch-package](https://github.com/ds300/patch-package) — Fix broken node modules instantly  🏃🏽‍♀️💨
+- [hyperupcall/autoenv](https://github.com/hyperupcall/autoenv) — Directory-based environments.
+- [JohnSundell/Publish](https://github.com/JohnSundell/Publish) — A static site generator for Swift developers
+- [foambubble/foam](https://github.com/foambubble/foam) — A personal knowledge management and sharing system for VSCode
+- [DavidAnson/markdownlint](https://github.com/DavidAnson/markdownlint) — A Node.js style checker and lint tool for Markdown/CommonMark files.
+- [coder/code-server](https://github.com/coder/code-server) — VS Code in the browser
+- [vuejs/vitepress](https://github.com/vuejs/vitepress) — Vite & Vue powered static site generator.
+- [sindresorhus/npm-name](https://github.com/sindresorhus/npm-name) — Check whether a package or organization name is available on npm
+- [mrfr0g/rust-webassembly](https://github.com/mrfr0g/rust-webassembly) — Provide examples of how to use Rust to compile to Web Assembly
+
+## CLI & Terminal Tools
+
+- [chubin/cheat.sh](https://github.com/chubin/cheat.sh) — the only cheat sheet you need
+- [erhanbaris/smartcalc](https://github.com/erhanbaris/smartcalc) — Text based calculator for peoples
+- [svenstaro/genact](https://github.com/svenstaro/genact) — 🌀 A nonsense activity generator
+- [ogham/exa](https://github.com/ogham/exa) — A modern replacement for ‘ls’.
+- [sharkdp/hyperfine](https://github.com/sharkdp/hyperfine) — A command-line benchmarking tool
+- [cooklang/cookcli](https://github.com/cooklang/cookcli) — Recipe Management CLI + embedded web-server in one binary
+- [nschloe/tuna](https://github.com/nschloe/tuna) — :fish: Python profile viewer
+- [rhysd/hgrep](https://github.com/rhysd/hgrep) — Grep with human-friendly search results
+- [zaytoun/scihub.py](https://github.com/zaytoun/scihub.py) — Python API and command-line tool for Sci-Hub
+- [frontapp/compensation-calculator](https://github.com/frontapp/compensation-calculator) — _No description_
+- [withfig/autocomplete](https://github.com/withfig/autocomplete) — IDE-style autocomplete for your existing terminal & shell
+- [ibraheemdev/modern-unix](https://github.com/ibraheemdev/modern-unix) — A collection of modern/faster/saner alternatives to common unix commands.
+- [sdras/js-explorer](https://github.com/sdras/js-explorer) — Find the method you need without digging through the docs, directly on the command line!
+- [zsh-users/zsh-autosuggestions](https://github.com/zsh-users/zsh-autosuggestions) — Fish-like autosuggestions for zsh
+- [sindresorhus/trash](https://github.com/sindresorhus/trash) — Move files and directories to the trash
+- [vadimdemedes/ink](https://github.com/vadimdemedes/ink) — 🌈 React for interactive command-line apps
+- [ImageMagick/ImageMagick](https://github.com/ImageMagick/ImageMagick) — ImageMagick is a free, open-source software suite for creating, editing, converting, and displaying images. It supports 200+ formats and offers powerful command-line tools and APIs for automation, scripting, and integration across platforms.
+- [Kienyew/shell-forvo](https://github.com/Kienyew/shell-forvo) — fetch and play audio from forvo.com (no api-key required)
+- [trentm/json](https://github.com/trentm/json) — A "json" command for massaging JSON on your Unix command line.
+- [jrnl-org/jrnl](https://github.com/jrnl-org/jrnl) — Collect your thoughts and notes without leaving the command line.
+- [qeeqbox/social-analyzer](https://github.com/qeeqbox/social-analyzer) — API, CLI, and Web App for analyzing and finding a person's profile in 1000 social media \ websites
+- [samtay/so](https://github.com/samtay/so) — A terminal interface for Stack Overflow
+- [sdushantha/tmpsms](https://github.com/sdushantha/tmpsms) — A temporary SMS utility right from your terminal written in POSIX sh
+- [material-shell/material-shell](https://github.com/material-shell/material-shell) — A modern desktop interface for Linux. Improve your user experience and get rid of the anarchy of traditional desktop workflows. Designed to simplify navigation and reduce the need to manipulate windows in order to improve productivity. It's meant to be 100% predictable and bring the benefits of tools coveted by professionals to everyone.
+- [athityakumar/colorls](https://github.com/athityakumar/colorls) — A Ruby gem that beautifies the terminal's ls command, with color and font-awesome icons. :tada:
+- [bbodi/notecalc3](https://github.com/bbodi/notecalc3) — NoteCalc is a handy calculator trying to bring the advantages of Soulver to the web.
+- [google/clasp](https://github.com/google/clasp) — 🔗 Command Line Apps Script Projects
+- [koalaman/shellcheck](https://github.com/koalaman/shellcheck) — ShellCheck, a static analysis tool for shell scripts
+- [spicetify/cli](https://github.com/spicetify/cli) — Command-line tool to customize Spotify client. Supports Windows, macOS, and Linux.
+- [bobbyiliev/introduction-to-bash-scripting](https://github.com/bobbyiliev/introduction-to-bash-scripting) — Free Introduction to Bash Scripting eBook
+- [Kristories/phunt](https://github.com/Kristories/phunt) — Product Hunt Command Line Interface
+- [nvbn/thefuck](https://github.com/nvbn/thefuck) — Magnificent app which corrects your previous console command.
+- [FormidableLabs/nodejs-dashboard](https://github.com/FormidableLabs/nodejs-dashboard) —  Telemetry dashboard for node.js apps from the terminal!
+- [mcollina/autocannon](https://github.com/mcollina/autocannon) — fast HTTP/1.1 benchmarking tool written in Node.js
+- [sdushantha/tmpmail](https://github.com/sdushantha/tmpmail) — A temporary email right from your terminal written in POSIX sh
+- [raboof/nethogs](https://github.com/raboof/nethogs) — Linux 'net top' tool
+- [KDE/ksysguard](https://github.com/KDE/ksysguard) — Resource usage monitor for your computer
+- [64robots/nuxt-content-blog](https://github.com/64robots/nuxt-content-blog) — Create blog posts from the command line and get them up and running automaticly
+- [tj/commander.js](https://github.com/tj/commander.js) — node.js command-line interfaces made easy
+- [oguzhaninan/Stacer](https://github.com/oguzhaninan/Stacer) — Linux System Optimizer and Monitoring - https://oguzhaninan.github.io/Stacer-Web
+- [ajmwagar/tetanus](https://github.com/ajmwagar/tetanus) — :shell: A proof-of-concept reverse-shell written in rust.
+- [GitSquared/edex-ui](https://github.com/GitSquared/edex-ui) — A cross-platform, customizable science fiction terminal emulator with advanced monitoring & touchscreen support.
+- [aristocratos/bpytop](https://github.com/aristocratos/bpytop) — Linux/OSX/FreeBSD resource monitor
+- [elcalc/elcalc](https://github.com/elcalc/elcalc) — ➗:electron:  Cross-Platform calculator built with Electron! 
+- [arzzen/calc.plugin.zsh](https://github.com/arzzen/calc.plugin.zsh) — zsh calculator - with support for basic math
+- [chubin/wttr.in](https://github.com/chubin/wttr.in) — :partly_sunny: The right way to check the weather
+- [KDE/plasma-mobile](https://github.com/KDE/plasma-mobile) — Plasma shell for mobile devices
+- [qguv/rpcalc](https://github.com/qguv/rpcalc) — A reverse polish notation calculator written in Python 3.
+- [jarun/googler](https://github.com/jarun/googler) — :mag: Google from the terminal
+- [darrenbutcher/plugin](https://github.com/darrenbutcher/plugin) — Custom zsh plugin to create custom plugins
+- [shelljs/shelljs](https://github.com/shelljs/shelljs) — :shell: Portable Unix shell commands for Node.js
+- [giampaolo/psutil](https://github.com/giampaolo/psutil) — Cross-platform lib for process and system monitoring in Python
+
+## Browser Extensions & Userscripts
+
+- [Ddiidev/AceitaTempo](https://github.com/Ddiidev/AceitaTempo) — Extensao Chrome que converte preco em custo de tempo de trabalho.
+- [AutomaApp/automa](https://github.com/AutomaApp/automa) — A browser extension for automating your browser by connecting blocks
+- [githubocto/flat-ui](https://github.com/githubocto/flat-ui) — _No description_
+- [matheusvellone/automuter](https://github.com/matheusvellone/automuter) — Chrome extension to automute tabs
+- [nitrog0d/brainly-blocker](https://github.com/nitrog0d/brainly-blocker) — Uma extensão que bloqueia alguns dos anúncios do brainly e outras coisas. | An extension that blocks some of brainly's ads and other stuff.
+- [dhanuprys/brainly-api](https://github.com/dhanuprys/brainly-api) — Unofficial brainly.com API
+- [awesome-scripts/awesome-userscripts](https://github.com/awesome-scripts/awesome-userscripts) — 📖  A curated list of Awesome Userscripts.
+- [AnkushSinghGandhi/pomodoro-chrome-extension](https://github.com/AnkushSinghGandhi/pomodoro-chrome-extension) — Pomodoro time & To do list chrome extension
+- [AnkushSinghGandhi/profile-chrome-extension](https://github.com/AnkushSinghGandhi/profile-chrome-extension) — A simple Chrome Extension to manage all my social media profiles in one place.
+- [AnkushSinghGandhi/algorithm-complexity-extension](https://github.com/AnkushSinghGandhi/algorithm-complexity-extension) — A Chrome Extension to randomly display the complexities of different algorithms.
+- [pixeltris/TwitchAdSolutions](https://github.com/pixeltris/TwitchAdSolutions) — _No description_
+- [brandon1024/find](https://github.com/brandon1024/find) — A find-in-page extension for Chrome and Firefox that supports regular expressions.
+- [sonigy/YCS](https://github.com/sonigy/YCS) — Chrome Extension: YCS. Search for comments and authors in YouTube videos
+- [laxyapahuja/bunken](https://github.com/laxyapahuja/bunken) — A chrome extension to download ebooks directly from Goodreads.
+- [greatsuspender/thegreatsuspender](https://github.com/greatsuspender/thegreatsuspender) — A chrome extension for suspending all tabs to free up memory
+- [adam-p/markdown-here](https://github.com/adam-p/markdown-here) — Google Chrome, Firefox, and Thunderbird extension that lets you write email in Markdown and render it before sending.
+- [plibither8/gh-followers-tracker](https://github.com/plibither8/gh-followers-tracker) — :octocat: Tracking my GitHub following and un-following with notifications on Telegram (why not lol)
+- [hanford/uber-chrome](https://github.com/hanford/uber-chrome) — 🚗 Chrome extension allowing you to call an Uber from your desktop
+- [producthunt/producthunt-chrome-extension](https://github.com/producthunt/producthunt-chrome-extension) — Chrome Extension for Product Hunt
+- [samliew/dark-mode](https://github.com/samliew/dark-mode) — A general userscript to apply dark mode to everything on the web. Disable on a per-site basis.
+- [brave/brave-site-specific-scripts](https://github.com/brave/brave-site-specific-scripts) — a.k.a. Greaselion
+- [mozilla/send](https://github.com/mozilla/send) — Simple, private file sharing from the makers of Firefox
+- [refined-github/refined-github](https://github.com/refined-github/refined-github) — :octocat: Browser extension that simplifies the GitHub interface and adds useful features
+- [tomquirk/news-feed-eradicator](https://github.com/tomquirk/news-feed-eradicator) — Replace your LinkedIn news feed with a motivational quote
+- [lukehorvat/github-ast-viewer](https://github.com/lukehorvat/github-ast-viewer) — Chrome extension to view the abstract syntax tree (AST) of code on GitHub.
+- [puppeteer/puppeteer](https://github.com/puppeteer/puppeteer) — JavaScript API for Chrome and Firefox
+- [checkly/headless-recorder](https://github.com/checkly/headless-recorder) — Chrome extension that records your browser interactions and generates a Playwright or Puppeteer script. 
+- [GoogleChrome/chrome-extensions-samples](https://github.com/GoogleChrome/chrome-extensions-samples) — Chrome Extensions Samples
+- [sreenivasanramesh/old-github-ui](https://github.com/sreenivasanramesh/old-github-ui) — Chrome/Firefox extension to get back the old GitHub UI, including moving the new sidebar to the top.
+- [zaknesler/minimal-new-tab](https://github.com/zaknesler/minimal-new-tab) — Extremely minimal newtab page for Chrome/Brave that just shows the time
+
+## Scraping, Search, Bots & Automation
+
+- [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf) — PDF Parser for AI-ready data. Automate PDF accessibility. Open-source.
+- [Qix-/better-exceptions](https://github.com/Qix-/better-exceptions) — Pretty and useful exceptions in Python, automatically.
+- [mullwar/telebot](https://github.com/mullwar/telebot) — The easy way to write Telegram bots in Node.js
+- [website-scraper/node-website-scraper](https://github.com/website-scraper/node-website-scraper) — Download website to local directory (including all css, images, js, etc.)
+- [pyrogram/pyrogram](https://github.com/pyrogram/pyrogram) — Elegant, modern and asynchronous Telegram MTProto API framework in Python for users and bots
+- [alyssaxuu/omni](https://github.com/alyssaxuu/omni) — The all-in-one tool to supercharge your productivity ⌨️
+- [egoist/taki](https://github.com/egoist/taki) — Take a snapshot of any website.
+- [cyrilwanner/next-optimized-images](https://github.com/cyrilwanner/next-optimized-images) — 🌅 next-optimized-images automatically optimizes images used in next.js projects (jpeg, png, svg, webp and gif).
+- [iamtodor/angel.co-companies-list-scraping](https://github.com/iamtodor/angel.co-companies-list-scraping) — _No description_
+- [LuanRT/google-this](https://github.com/LuanRT/google-this) — A simple yet powerful module to retrieve organic search results and much more from Google.
+- [SuboptimalEng/orbital](https://github.com/SuboptimalEng/orbital) — 🛰 A desktop app that allows you to search, filter, and preview video files on your computer - like YouTube for your local file system.
+- [rapidfuzz/RapidFuzz](https://github.com/rapidfuzz/RapidFuzz) — Rapid fuzzy string matching in Python using various string metrics
+- [AgiMaulana/Instagram-Comments-Scraper](https://github.com/AgiMaulana/Instagram-Comments-Scraper) — Instagram comment scraper using python and selenium. Save the comments into excel.
+- [bisohns/search-engine-parser](https://github.com/bisohns/search-engine-parser) — Lightweight package to query popular search engines and scrape for result titles, links and descriptions
+- [marlonfurtado/scraping-pucrs](https://github.com/marlonfurtado/scraping-pucrs) — Scraping data from PUCRS to make it available as json 
+- [first-timers/app](https://github.com/first-timers/app) — A friendly bot that helps onboarding new Open Source Contributors
+- [shivangraikar/Twitter-Data-Mining-For-Targeted-Marketing](https://github.com/shivangraikar/Twitter-Data-Mining-For-Targeted-Marketing) — Data mining project involving scraping data from Twitter accounts related to the given field.
+- [nodejs/tweet](https://github.com/nodejs/tweet) — Guidelines for the Node.js Twitter and automation through PRs to tweet.
+- [MenheraBot/MenheraBot](https://github.com/MenheraBot/MenheraBot) — A brazilian multi-language Discord Bot foccused in Fun and RPG!  
+- [iytdl/iytdl](https://github.com/iytdl/iytdl) — A production-ready Python library that wraps yt-dlp with an async, inline-friendly interface for Pyrogram Telegram bots
+- [Weeb-Devs/Laffey](https://github.com/Weeb-Devs/Laffey) — An adorable lavalink discord music bot that has a lot of features inside it.
+- [thp/urlwatch](https://github.com/thp/urlwatch) — Watch (parts of) webpages and get notified when something changes via e-mail, on your phone or via other means. Highly configurable.
+- [MindPatch/scant3r](https://github.com/MindPatch/scant3r) — ScanT3r - Module based Bug Bounty Automation Tool ( use Lotus instead github.com/bugBlocker/lotus )
+- [follow-redirects/follow-redirects](https://github.com/follow-redirects/follow-redirects) — Node.js module that automatically follows HTTP(S) redirects
+- [odysseusmax/tg-index](https://github.com/odysseusmax/tg-index) — Python web app to index telegram chats and serve its files for download over HTTP. 
+- [nimiology/spotify_downloader_telegram__bot](https://github.com/nimiology/spotify_downloader_telegram__bot) — This Python script allows you to download songs from Spotify withTelegram bot
+- [lorey/mlscraper](https://github.com/lorey/mlscraper) — 🤖 Scrape data from HTML websites automatically by just providing examples
+- [medeirosinacio/auto-whatsapp-link](https://github.com/medeirosinacio/auto-whatsapp-link) — An extension to send messages via WhatsApp to selected phone numbers
+- [facundoolano/google-play-scraper](https://github.com/facundoolano/google-play-scraper) — Node.js scraper to get data from Google Play
+- [KSimonnet/open_all_LinkedIn_search_results](https://github.com/KSimonnet/open_all_LinkedIn_search_results) — From the results of a LI Recruiter search, open all the profiles that were not yet viewed (https://www.youtube.com/watch?v=d8gToBvPn3w)
+- [OmkarPathak/ResumeParser](https://github.com/OmkarPathak/ResumeParser) — A simple resume parser used for extracting information from resumes
+- [fent/node-ytdl-core](https://github.com/fent/node-ytdl-core) — YouTube video downloader in javascript.
+- [filipedeschamps/video-maker](https://github.com/filipedeschamps/video-maker) — Projeto open source para fazer vídeos automatizados
+- [tal95shah/LinkedIn_Scraper](https://github.com/tal95shah/LinkedIn_Scraper) — :raising_hand: A Selenium based automated program that scrapes profiles data,stores in CSV,follows them and saves their profile in PDF.
+- [AkshaySiwal/LinkedIn_networking](https://github.com/AkshaySiwal/LinkedIn_networking) — Python code to automatically expend your LinkedIn network based on your interest. ONLY FOR EDUCATIONAL PURPOSES. PLEASE DO NOT MISUSE IT.
+- [ShubhamAvasthi/LinkedIn-Automation-Scripts](https://github.com/ShubhamAvasthi/LinkedIn-Automation-Scripts) — Python scripts to extract connection data and send connection requests on LinkedIn using Selenium WebDriver.
+- [cassac/bulk_follow](https://github.com/cassac/bulk_follow) — Bulk follow GitHub and LinkedIn users via Chrome browser automation
+- [mahdirajabi96/LinkedIn-Easy-Apply-Automation](https://github.com/mahdirajabi96/LinkedIn-Easy-Apply-Automation) — _No description_
+- [vasani-arpit/Social-Media-Automation](https://github.com/vasani-arpit/Social-Media-Automation) — Automate social media because you don't have to be active on all of them😉. Best way to be active on all social media without actually being active on them. 😃
+- [parthnagarkar875/LinkedIn-Followers-Bot](https://github.com/parthnagarkar875/LinkedIn-Followers-Bot) — :rocket: Boost your LinkedIn engagement and increase your visibility!
+- [rousan/linkedin-auto-connect](https://github.com/rousan/linkedin-auto-connect) — :boom: An automation tool to automate the connection requests on LinkedIn
+- [IanFindlay/automate-the-boring-stuff-projects](https://github.com/IanFindlay/automate-the-boring-stuff-projects) — My solutions to all of the projects in Automate the Boring Stuff with Python
+- [tdlib/telegram-bot-api](https://github.com/tdlib/telegram-bot-api) — Telegram Bot API server 
+- [davidgfnet/whatsapp-purple](https://github.com/davidgfnet/whatsapp-purple) — WhatsApp protocol implementation for libpurple (pidgin)
+- [EionRobb/purple-discord](https://github.com/EionRobb/purple-discord) — A libpurple/Pidgin plugin for Discord
+- [xmppjs/xmpp.js](https://github.com/xmppjs/xmpp.js) — XMPP for JavaScript
+- [twitter/communitynotes](https://github.com/twitter/communitynotes) — Documentation and source code powering Twitter's Community Notes
+- [wei/pull](https://github.com/wei/pull) — 🤖 Keep your forks up-to-date via automated PRs
+- [bjherger/ResumeParser](https://github.com/bjherger/ResumeParser) — A framework to parse resumes, extract contact & other information, and check for required terms
+- [teles/awesome-seo](https://github.com/teles/awesome-seo) — :star2: A curated list of SEO (Search Engine Optimization) links.
+- [fetchcord/FetchCord](https://github.com/fetchcord/FetchCord) — FetchCord grabs your OS info and displays it as Discord Rich Presence
+- [A5rocks/slash-worker](https://github.com/A5rocks/slash-worker) — A Cloudflare Workers thing for your Discord Slash Commands.
+- [stevenswafford/ExtractLinks](https://github.com/stevenswafford/ExtractLinks) — A tool to extract links from a given URL.
+- [robocorp/rpaframework](https://github.com/robocorp/rpaframework) — Collection of open-source libraries and tools for Robotic Process Automation (RPA), designed to be used with both Robot Framework and Python
+- [tomy0000000/tubee](https://github.com/tomy0000000/tubee) — 🎬🔍 One-stop solution for YouTube content tracking
+- [muhammedfurkan/Spotify-Telegram-Bio-Updater](https://github.com/muhammedfurkan/Spotify-Telegram-Bio-Updater) — Spotify Telegram Bio Updater Heroku Integration
+- [muhammedfurkan/UniBorg](https://github.com/muhammedfurkan/UniBorg) — Pluggable Telegram bot and userbot based on Telethon
+- [adamschwartz/web.scraper.workers.dev](https://github.com/adamschwartz/web.scraper.workers.dev) — Scrape websites for text by CSS selector.
+- [trikialaa/BeyondATS](https://github.com/trikialaa/BeyondATS) — Python App that scans and extracts information from a stylized curriculum vitae
+- [kdelrosso/Parse-CV](https://github.com/kdelrosso/Parse-CV) — Extract publication citation information from curriculum vitae using R
+- [heyjiawei/Curriculum-Vitae-Analyzer](https://github.com/heyjiawei/Curriculum-Vitae-Analyzer) — A CV is a representation of a candidate’s profile, skill sets and achievements. Matching CV across a job description to identify potential candidates to interview is a tedious job. In this project we will be solving this problem by designing and implementing resume parser and analyzer which will help recruiters to process resumes by extracting data in a meaningful way given a certain job description. The application is aimed for recruiters to efficiently manage electronic resume documents sent via the internet.
+- [tdlib/td](https://github.com/tdlib/td) — Cross-platform library for building Telegram clients
+- [Dsantra92/Google-Form-Automation](https://github.com/Dsantra92/Google-Form-Automation) — Why spend minutes when all you need is seconds.
+- [arka0821/scrap-public-telegram-group](https://github.com/arka0821/scrap-public-telegram-group) — This project scraps public group members and sends specific message to all
+- [yevhenii-shypitsyn/TelegramScrapeBot](https://github.com/yevhenii-shypitsyn/TelegramScrapeBot) — Scrape data from public groups on Telegram! Useful for marketing and business people.
+- [logr4y/tgscrape](https://github.com/logr4y/tgscrape) — Quick and dirty public Telegram group message scraper
+- [KalleHallden/workflow_automation](https://github.com/KalleHallden/workflow_automation) — _No description_
+- [megadose/OnionSearch](https://github.com/megadose/OnionSearch) — OnionSearch is a script that scrapes urls on different .onion search engines. 
+- [guilhermerodz/youtube-content](https://github.com/guilhermerodz/youtube-content) — Contains all of my YouTube lessons code.
+- [OmkarPathak/pyresparser](https://github.com/OmkarPathak/pyresparser) — A simple resume parser used for extracting information from resumes
+- [telegram-rs/telegram-bot](https://github.com/telegram-rs/telegram-bot) — Rust Library for creating a Telegram Bot
+- [jxnblk/palx](https://github.com/jxnblk/palx) — :rainbow: Automatic UI Color Palette Generator
+- [hargikas/reddit-delete](https://github.com/hargikas/reddit-delete) — A bot that scans your content in a specific subreddit and deletes old posts
+- [yasserg/crawler4j](https://github.com/yasserg/crawler4j) — Open Source Web Crawler for Java
+- [mastodon/mastodon](https://github.com/mastodon/mastodon) — Your self-hosted, globally interconnected microblogging community
+- [FreeTubeApp/yt-comment-scraper](https://github.com/FreeTubeApp/yt-comment-scraper) — _No description_
+- [shizmob/pydle](https://github.com/shizmob/pydle) — (migrated to https://codeberg.org/shiz/pydle) An IRCv3-compliant Python 3 IRC library.
+- [404jv/files-python](https://github.com/404jv/files-python) — Projeto desenvolvido no youtube 
+- [rocketseat-content/youtube-reduxsauce](https://github.com/rocketseat-content/youtube-reduxsauce) — Code developed in the youtube video about Redux Sauce
+- [Forichok/TelegramOnlineSpy](https://github.com/Forichok/TelegramOnlineSpy) — Simple telegram online spy logger bot
+- [bloodyburger/Telegram2Notion](https://github.com/bloodyburger/Telegram2Notion) — A Telegram bot that saves data to Notion
+- [rstacruz/nprogress](https://github.com/rstacruz/nprogress) — For slim progress bars like on YouTube, Medium, etc
+- [tebelorg/RPA-Python](https://github.com/tebelorg/RPA-Python) — Python package for doing RPA
+- [robotframework/robotframework](https://github.com/robotframework/robotframework) — Generic automation framework for acceptance testing and RPA
+- [ioBroker/ioBroker](https://github.com/ioBroker/ioBroker) — Automate your life!
+- [sigma67/ytmusicapi](https://github.com/sigma67/ytmusicapi) — Unofficial API for YouTube Music
+- [vah7id/instantview](https://github.com/vah7id/instantview) — Telegram Instant view template generator tool
+- [aiogram/aiogram](https://github.com/aiogram/aiogram) — aiogram is a modern and fully asynchronous framework for Telegram Bot API written in Python using asyncio
+- [Imperiopolis/BetterWords](https://github.com/Imperiopolis/BetterWords) — A Slack Bot to help you learn more about your words and their social impact and build new habits around your language.
+- [KrauseFx/instapipe](https://github.com/KrauseFx/instapipe) — Automatically cross-post your Instagram stories
+- [mautic/mautic](https://github.com/mautic/mautic) — Mautic: Open Source Marketing Automation Software.
+- [Anonyfox/rake-js](https://github.com/Anonyfox/rake-js) — A pure JS implementation of the Rapid Automated Keyword Extraction (RAKE) algorithm.
+- [andrewmmc/wtsapp.ga](https://github.com/andrewmmc/wtsapp.ga) — 📲  Send a WhatsApp message to a person without adding him/her to phone book. Built with Vue, PWA.
+- [MinecraftForge/MinecraftForge](https://github.com/MinecraftForge/MinecraftForge) — Modifications to the Minecraft base files to assist in compatibility between mods. New Discord: https://discord.minecraftforge.net/
+- [lucasmontano/youtuber-description-links](https://github.com/lucasmontano/youtuber-description-links) — A tool to help Youtubers to manage theirs video links.
+- [DIYgod/RSSHub](https://github.com/DIYgod/RSSHub) — 🧡 Everything is RSSible
+- [hassanghalami/alternativetotelegrambot](https://github.com/hassanghalami/alternativetotelegrambot) — telegram bot for alternativeto.net
+- [datarhei/restreamer](https://github.com/datarhei/restreamer) — The Restreamer is a complete streaming server solution for self-hosting. It has a visually appealing user interface and no ongoing license costs. Upload your live stream to YouTube, Twitch, Facebook, Vimeo, or other streaming solutions like Wowza. Receive video data from OBS and publish it with the RTMP and SRT server.
+- [rocketseat-content/youtube-clone-github](https://github.com/rocketseat-content/youtube-clone-github) — Responsive GitHub UI clone for study purposes.
+- [claffin/tripscrape](https://github.com/claffin/tripscrape) — Tool for scraping TripAdvisor and Yelp.
+- [polakowo/gpt2bot](https://github.com/polakowo/gpt2bot) — Your new Telegram buddy powered by transformers
+- [hhatto/autopep8](https://github.com/hhatto/autopep8) — A tool that automatically formats Python code to conform to the PEP 8 style guide.
+- [yagop/node-telegram-bot-api](https://github.com/yagop/node-telegram-bot-api) — Telegram Bot API for NodeJS
+- [gocolly/colly](https://github.com/gocolly/colly) — Elegant Scraper and Crawler Framework for Golang
+- [butorov/sentry-telegram](https://github.com/butorov/sentry-telegram) — Plugin for Sentry which allows sending notification via Telegram messenger.
+
+## Web Frontend & UI
+
+- [fkhadra/react-toastify](https://github.com/fkhadra/react-toastify) — React notification made easy 🚀 !
+- [TanStack/query](https://github.com/TanStack/query) — 🤖 Powerful asynchronous state management, server-state utilities and data fetching for the web. TS/JS, React Query, Solid Query, Svelte Query and Vue Query.
+- [jasonreisman/Timeline](https://github.com/jasonreisman/Timeline) — A tool for creating SVG timelines from simple JSON input.
+- [hihayk/scale](https://github.com/hihayk/scale) — Color scale generator
+- [tauri-apps/tauri](https://github.com/tauri-apps/tauri) — Build smaller, faster, and more secure desktop and mobile applications with a web frontend.
+- [vercel/platforms](https://github.com/vercel/platforms) — A full-stack Next.js app with multi-tenancy.
+- [americanexpress/react-albus](https://github.com/americanexpress/react-albus) — ✨ React component library for building declarative multi-step flows.
+- [emn178/online-tools](https://github.com/emn178/online-tools) — Online tools provides md2, md5, sha1, sha2, sha512, bas64, html encode / decode functions
+- [chakra-ui/chakra-ui](https://github.com/chakra-ui/chakra-ui) — Chakra UI is a component system for building SaaS products with speed ⚡️
+- [aralroca/next-translate](https://github.com/aralroca/next-translate) — Next.js plugin + i18n API for Next.js 🌍  -  Load page translations and use them in an easy way!
+- [garmeeh/next-seo](https://github.com/garmeeh/next-seo) — Next SEO is a plug in that makes managing your SEO easier in Next.js projects.
+- [timc1/kbar](https://github.com/timc1/kbar) — fast, portable, and extensible cmd+k interface for your site
+- [cruip/open-react-template](https://github.com/cruip/open-react-template) — A free React / Next.js landing page template designed to showcase open source projects, SaaS products, online services, and more. Made by
+- [betrybe/flipt-js](https://github.com/betrybe/flipt-js) — Flipt library for JS that allows rendering components based on Feature Flags 🎉
+- [ShoroukAziz/notion_widgets](https://github.com/ShoroukAziz/notion_widgets) — A set of HTML widgets that could be embedded into  Notion.so  https://www.notion.so/ pages. For more see https://blog.shorouk.dev/notion-widgets-gallery/
+- [marlonfurtado/sinatra-template](https://github.com/marlonfurtado/sinatra-template) — Sinatra project template with MVC pattern to be used in Aceleradora TW 11
+- [domhabersack/nextjs-multiauthor-blog-starter](https://github.com/domhabersack/nextjs-multiauthor-blog-starter) — _No description_
+- [iyashwantsaini/resume](https://github.com/iyashwantsaini/resume) — My Resume Template in LaTex
+- [dali-lab/betmate-frontend](https://github.com/dali-lab/betmate-frontend) — _No description_
+- [danbovey/react-infinite-scroller](https://github.com/danbovey/react-infinite-scroller) — ⏬ Infinite scroll component for React in ES6
+- [hail2u/html-best-practices](https://github.com/hail2u/html-best-practices) — For writing maintainable and scalable HTML documents
+- [ricokahler/next-data-hooks](https://github.com/ricokahler/next-data-hooks) — Use `getStaticProps`/`getServerSideProps` as react-hooks
+- [Rich-Harris/svelte-undo](https://github.com/Rich-Harris/svelte-undo) — A small utility for managing an undo stack
+- [zuramai/binary-search-tree](https://github.com/zuramai/binary-search-tree) — BST and AVL Balancing created with HTML, CSS and JS
+- [motiondivision/motion](https://github.com/motiondivision/motion) — A modern animation library for React and JavaScript
+- [microsoft/powerbi-client-react](https://github.com/microsoft/powerbi-client-react) — Power BI for React which provides components and services to enabling developers to easily embed Power BI reports into their applications.
+- [splitbee/react-notion-blog](https://github.com/splitbee/react-notion-blog) — Notion Blog boilerplate using react-notion, notion-api-worker & next.js
+- [Rishabh-malhotraa/resume](https://github.com/Rishabh-malhotraa/resume) — LaTeX template for my personal resume
+- [vadimdemedes/pastel](https://github.com/vadimdemedes/pastel) — 🎨 Next.js-like framework for CLIs made with Ink
+- [edriang/use-context-selection](https://github.com/edriang/use-context-selection) — Improved hook to select partial data from your Context and get updates on your components only when that specific piece of data changes.
+- [testing-library/react-hooks-testing-library](https://github.com/testing-library/react-hooks-testing-library) — 🐏 Simple and complete React hooks testing utilities that encourage good testing practices.
+- [pablopunk/nextjs-redirect](https://github.com/pablopunk/nextjs-redirect) — HOC to redirect to any URL in NextJS both in client and server
+- [Xunnamius/next-test-api-route-handler](https://github.com/Xunnamius/next-test-api-route-handler) — 🔧 Confidently unit and integration test your Next.js API routes/handlers in an isolated Next.js-like environment with buttery-smooth DX
+- [yocontra/react-responsive](https://github.com/yocontra/react-responsive) — CSS media queries in react - for responsive design, and more.
+- [storybookjs/storybook](https://github.com/storybookjs/storybook) — Storybook is the industry standard workshop for building, documenting, and testing UI components in isolation
+- [felipefialho/frontend-challenges](https://github.com/felipefialho/frontend-challenges) — A public list of open-source challenges from companies around the world
+- [JedWatson/classnames](https://github.com/JedWatson/classnames) — A simple javascript utility for conditionally joining classNames together
+- [alexcmgit/lofi-player](https://github.com/alexcmgit/lofi-player) — Web lofi-player built to learn HTML, CSS and JavaScript.
+- [lowlighter/metrics](https://github.com/lowlighter/metrics) — 📊 An infographics generator with 30+ plugins and 300+ options to display stats about your GitHub account and render them as SVG, Markdown, PDF or JSON!
+- [architecture-decision-record/architecture-decision-record](https://github.com/architecture-decision-record/architecture-decision-record) — Architecture decision record (ADR) examples for software planning, IT leadership, and template documentation
+- [facebookarchive/flux](https://github.com/facebookarchive/flux) — Application Architecture for Building User Interfaces
+- [linkedin/school-of-sre](https://github.com/linkedin/school-of-sre) — At LinkedIn, we are using this curriculum for onboarding our entry-level talents into the SRE role.
+- [preactjs/wmr](https://github.com/preactjs/wmr) — 👩‍🚀 The tiny all-in-one development tool for modern web apps.
+- [redux-observable/redux-observable](https://github.com/redux-observable/redux-observable) — RxJS middleware for action side effects in Redux using "Epics"
+- [GoogleChromeLabs/quicklink](https://github.com/GoogleChromeLabs/quicklink) — ⚡️Faster subsequent page-loads by prefetching in-viewport links during idle time
+- [umijs/qiankun](https://github.com/umijs/qiankun) — 📦 🚀 Blazing fast, simple and complete solution for micro frontends.
+- [bvaughn/react-virtualized](https://github.com/bvaughn/react-virtualized) — React components for efficiently rendering large lists and tabular data
+- [418sec/editor.md](https://github.com/418sec/editor.md) — The open source embeddable online markdown editor (component).
+- [KDE/kio-extras](https://github.com/KDE/kio-extras) — Additional components to increase the functionality of KIO
+- [DanielMartinus/Konfetti](https://github.com/DanielMartinus/Konfetti) — Celebrate more with this lightweight confetti particle system 🎊
+- [vlewin/electron-tray-player](https://github.com/vlewin/electron-tray-player) — MP3/Radio player - system tray application (Electron + Vue.js + Framework7)
+- [jonschlinkert/remarkable](https://github.com/jonschlinkert/remarkable) — Markdown parser, done right. Commonmark support, extensions, syntax plugins, high speed - all in one. Gulp and metalsmith plugins available. Used by Facebook, Docusaurus and many others! Use https://github.com/breakdance/breakdance for HTML-to-markdown conversion. Use https://github.com/jonschlinkert/markdown-toc to generate a table of contents.
+- [daattali/oldschool-github-extension](https://github.com/daattali/oldschool-github-extension) — Revert GitHub's UI back to its classic look (before the June 23, 2020 update that has a flat, rounded and more whitespaced design).
+- [dehciappina/Aureal-Photographic-Portfolio](https://github.com/dehciappina/Aureal-Photographic-Portfolio) — An portfolio template fully made on fibonacci's proportion.
+- [OfficeDev/microsoft-teams-sample-complete-node](https://github.com/OfficeDev/microsoft-teams-sample-complete-node) — A template for building complex bots for Microsoft Teams - Node.JS version
+- [project-aki/html-meta](https://github.com/project-aki/html-meta) — 📦 HTML meta tags Template
+- [bigskysoftware/htmx](https://github.com/bigskysoftware/htmx) — </> htmx - high power tools for HTML
+
+## Backend, Frameworks & Languages
+
+- [hyperoslo/gamification](https://github.com/hyperoslo/gamification) — Gamification is a collection of models for Ruby on Rails that allows you to make anything a game
+- [ActiDoo/gamification-engine](https://github.com/ActiDoo/gamification-engine) — gamification-engine (gengine) is a framework for developing gamification features for your application
+- [async-raft/async-raft](https://github.com/async-raft/async-raft) — An implementation of the Raft distributed consensus protocol using the Tokio framework.
+- [apache/openwhisk-runtime-rust](https://github.com/apache/openwhisk-runtime-rust) — Apache OpenWhisk Runtime Rust supports Apache OpenWhisk functions written in Rust
+- [rust-lang/rustlings](https://github.com/rust-lang/rustlings) — :crab: Small exercises to get you used to reading and writing Rust code!
+- [Metsanpeitto/ruby-on-rails_renting-service](https://github.com/Metsanpeitto/ruby-on-rails_renting-service) — Renting service product where users can create products and appointments for others to rent these products, in this case boats.
+- [opengoofy/hippo4j](https://github.com/opengoofy/hippo4j) — 📌 异步线程池框架，支持线程池动态变更&监控&报警，无需修改代码轻松引入。Asynchronous thread pool framework, support Thread Pool Dynamic Change & monitoring & Alarm, no need to modify the code easily introduced.
+- [berstend/node-safe](https://github.com/berstend/node-safe) — 🤠 Make using Node.js safe again with Deno-like permissions
+- [fastapi/fastapi](https://github.com/fastapi/fastapi) — FastAPI framework, high performance, easy to learn, fast to code, ready for production
+- [chapel-lang/chapel](https://github.com/chapel-lang/chapel) — a Productive Parallel Programming Language
+- [JuliaLang/julia](https://github.com/JuliaLang/julia) — The Julia Programming Language
+- [m-ou-se/inline-python](https://github.com/m-ou-se/inline-python) — Inline Python code directly in your Rust code
+- [mdgaziur/findex](https://github.com/mdgaziur/findex) — Findex is a highly customizable application finder written in Rust and uses GTK3
+- [facebook/watchman](https://github.com/facebook/watchman) — Watches files and records, or triggers actions, when they change. 
+- [luizalabs/tutorial-python-brasil](https://github.com/luizalabs/tutorial-python-brasil) —  Construindo API's robustas utilizando Python
+- [Kludex/starlette](https://github.com/Kludex/starlette) — The little ASGI framework that shines. 🌟
+- [colesbury/nogil](https://github.com/colesbury/nogil) — Multithreaded Python without the GIL
+- [miki725/django-rest-framework-bulk](https://github.com/miki725/django-rest-framework-bulk) — Django REST Framework bulk CRUD view mixins
+- [rocketseat-creators-program/spring-boot-actuator-2021-06-05](https://github.com/rocketseat-creators-program/spring-boot-actuator-2021-06-05) — Monitorando sua aplicação Spring RESTful com Spring Boot Actuator.
+- [gruns/furl](https://github.com/gruns/furl) — 🌐 The easiest way to parse and modify URLs in Python.
+- [stoeffel/awesome-fp-js](https://github.com/stoeffel/awesome-fp-js) — :sunglasses: A curated list of awesome functional programming stuff in js
+- [404jv/middleware](https://github.com/404jv/middleware) — Nesse desafio você irá trabalhar mais a fundo com middlewares no Express. Dessa forma você será capaz de fixar mais ainda os conhecimentos obtidos até agora.
+- [deckar01/ratelimit](https://github.com/deckar01/ratelimit) — API Rate Limit Decorator
+- [akka/akka-core](https://github.com/akka/akka-core) — A platform to build and run apps that are elastic, agile, and resilient. SDK, libraries, and hosted environments.
+- [vermakhushboo/PAM_ML_Microservice](https://github.com/vermakhushboo/PAM_ML_Microservice) — _No description_
+- [vercel/arg](https://github.com/vercel/arg) — Simple argument parsing
+- [thp/minidb](https://github.com/thp/minidb) — Store Python objects in SQLite 3. Concise, pythonic API. Easy to write, relatively easy to read. A kind of super simple ORM, if you will. Give it a try.
+- [rustviz/rustviz](https://github.com/rustviz/rustviz) — Interactively Visualizing Ownership and Borrowing for Rust
+- [zachrenwick/streamlit_forecasting_app](https://github.com/zachrenwick/streamlit_forecasting_app) — This MVP data web app uses the Streamlit framework and Facebook's Prophet forecasting package to generate a dynamic forecast from your own data.
+- [WebAssembly/proposals](https://github.com/WebAssembly/proposals) — Tracking WebAssembly proposals
+- [just-js/just](https://github.com/just-js/just) — the only javascript runtime to hit no.1 on techempower :fire:
+- [ReactiveX/RxJava](https://github.com/ReactiveX/RxJava) — RxJava – Reactive Extensions for the JVM – a library for composing asynchronous and event-based programs using observable sequences for the Java VM.
+- [ramnes/notion-sdk-py](https://github.com/ramnes/notion-sdk-py) — Notion API client SDK, rewritten in Python! (sync + async)
+- [nilbuild/design-patterns-for-humans](https://github.com/nilbuild/design-patterns-for-humans) — An ultra-simplified explanation to design patterns
+- [iluwatar/java-design-patterns](https://github.com/iluwatar/java-design-patterns) — Design patterns implemented in Java
+- [spring-guides/gs-centralized-configuration](https://github.com/spring-guides/gs-centralized-configuration) — Centralized Configuration :: Learn how to manage application settings from an external, centralized source
+- [saasify-sh/saasify](https://github.com/saasify-sh/saasify) — The easiest way to monetize your API. 🚀
+- [kvnandula04/graph-plotter-notion](https://github.com/kvnandula04/graph-plotter-notion) — A program that plots a graph from a Notion table using notion-py(an unofficial API)
+- [aureplop/notion-tree](https://github.com/aureplop/notion-tree) — Hierarchic operations with Notion API, thanks to https://github.com/jamalex/notion-py
+- [colyseus/colyseus](https://github.com/colyseus/colyseus) — ⚔ Multiplayer Framework for Node.js
+- [LeonardoZ/java-concurrency-patterns](https://github.com/LeonardoZ/java-concurrency-patterns) — Concurrency Patterns and features found in Java, through multithreaded programming. Threads, Locks, Atomics and more.
+- [ManimCommunity/manim](https://github.com/ManimCommunity/manim) — A community-maintained Python framework for creating mathematical animations. 
+- [nasa/fprime](https://github.com/nasa/fprime) — F´ - A flight software and embedded systems framework
+- [bottlepy/bottle](https://github.com/bottlepy/bottle) — bottle.py is a fast and simple micro-framework for python web-applications.
+- [egoist/router](https://github.com/egoist/router) — A router that works in Node.js, browser and Deno.
+- [SukkaW/DisqusJS](https://github.com/SukkaW/DisqusJS) — :speech_balloon: Render Disqus comments in Mainland China using Disqus API
+- [six519/PastebinPython](https://github.com/six519/PastebinPython) — A complete pastebin.com API wrapper for Python
+- [microsoft/Power-Fx](https://github.com/microsoft/Power-Fx) — Power Fx low-code programming language
+- [jacob-y/django-clean-architecture](https://github.com/jacob-y/django-clean-architecture) — example of clean architecture with django
+- [t-tiger/Python-CleanArchitecture-Example](https://github.com/t-tiger/Python-CleanArchitecture-Example) — Sample Python(Flask) web application with Clean Architecture.
+- [benborgers/potion](https://github.com/benborgers/potion) — 🧪 Reverse-engineered Notion API. 
+- [ziishaned/learn-regex](https://github.com/ziishaned/learn-regex) — Learn regex the easy way
+- [faker-ruby/faker](https://github.com/faker-ruby/faker) — A library for generating fake data such as names, addresses, and phone numbers.
+- [microsoft/mimalloc](https://github.com/microsoft/mimalloc) — mimalloc is a compact general purpose allocator with excellent performance.
+- [rust-osdev/bootloader](https://github.com/rust-osdev/bootloader) — An experimental pure-Rust x86 bootloader
+- [encode/httpx](https://github.com/encode/httpx) — A next generation HTTP client for Python. 🦋
+- [ryanmcdermott/clean-code-javascript](https://github.com/ryanmcdermott/clean-code-javascript) — Clean Code concepts adapted for JavaScript
+- [developit/mitt](https://github.com/developit/mitt) — 🥊 Tiny 200 byte functional event emitter / pubsub.
+- [IMax153/expressive-ts](https://github.com/IMax153/expressive-ts) — A functional programming library designed to simplify building complex regular expressions
+- [validatorjs/validator.js](https://github.com/validatorjs/validator.js) — String validation
+- [MainRo/cyclotron-py](https://github.com/MainRo/cyclotron-py) — A functional and reactive framework
+- [quantumlib/Cirq](https://github.com/quantumlib/Cirq) — Python framework for creating, editing, and running Noisy Intermediate-Scale Quantum (NISQ) circuits.
+- [sgreben/regex-builder](https://github.com/sgreben/regex-builder) — Write regular expressions in pure Java
+- [caiorss/Functional-Programming](https://github.com/caiorss/Functional-Programming) — Functional Programming concepts, examples and patterns illustrated in Haskell, Ocaml and Python
+- [functionaljava/functionaljava](https://github.com/functionaljava/functionaljava) — Functional programming in Java
+- [brmson/yodaqa](https://github.com/brmson/yodaqa) — A Question Answering system built on top of the Apache UIMA framework.
+- [cloudconvert/cloudconvert-python](https://github.com/cloudconvert/cloudconvert-python) — Python SDK for the CloudConvert API
+- [producthunt/producthunt-api](https://github.com/producthunt/producthunt-api) — Product Hunt API
+- [BrasilAPI/BrasilAPI](https://github.com/BrasilAPI/BrasilAPI) — Vamos transformar o Brasil em uma API?
+- [operfildoluiz/pensador-api](https://github.com/operfildoluiz/pensador-api) — 🤔 Pensador é um pacote Node que traz frases de pensadores
+- [LuccaPrado/PensadorApi](https://github.com/LuccaPrado/PensadorApi) — Api rest para o pensador.com
+- [aframevr/aframe](https://github.com/aframevr/aframe) — :a: Web framework for building virtual reality experiences.
+- [nelsontky/gh-pages-url-shortener](https://github.com/nelsontky/gh-pages-url-shortener) — Minimal URL shortener that can be entirely hosted on GitHub pages.
+- [pyeve/cerberus](https://github.com/pyeve/cerberus) — Lightweight, extensible data validation library for Python
+- [MagicStack/uvloop](https://github.com/MagicStack/uvloop) — Ultra fast asyncio event loop.
+- [veloxy/purl](https://github.com/veloxy/purl) — Purl (Petite URL) is an open source project with the goal of providing you with your own private URL shortener!
+- [Wolftein/Quark-Engine](https://github.com/Wolftein/Quark-Engine) — Modern Java(8/9) 2D/3D game framework (LWJGL3, TeaVM)
+- [simshaun/recurr](https://github.com/simshaun/recurr) — PHP library for working with recurrence rules (RRULE); meant to help with recurring calendar events.
+- [alexa/alexa-skills-kit-sdk-for-nodejs](https://github.com/alexa/alexa-skills-kit-sdk-for-nodejs) — The Alexa Skills Kit SDK for Node.js helps you get a skill up and running quickly, letting you focus on skill logic instead of boilerplate code.
+- [YOURLS/YOURLS](https://github.com/YOURLS/YOURLS) — 🔗 The 𝘥𝘦 𝘧𝘢𝘤𝘵𝘰 standard, self hosted, powerful and customizable, URL shortener in PHP
+- [Datomic/datomic-java-examples](https://github.com/Datomic/datomic-java-examples) — _No description_
+- [graphql/dataloader](https://github.com/graphql/dataloader) — DataLoader is a generic utility to be used as part of your application's data fetching layer to provide a consistent API over various backends and reduce requests to those backends via batching and caching.
+- [topazproject/topaz](https://github.com/topazproject/topaz) — A high performance ruby, written in RPython
+- [ffmpegwasm/ffmpeg.wasm](https://github.com/ffmpegwasm/ffmpeg.wasm) — FFmpeg for browser, powered by WebAssembly
+- [LibertarianTeam/ancapsu-api](https://github.com/LibertarianTeam/ancapsu-api) — Simplificação da API oficial Visão Libertária.
+- [MiguelMedeiros/visao-libertaria-api](https://github.com/MiguelMedeiros/visao-libertaria-api) — API em NodeJS do portal Visão Libertária.
+- [MiguelMedeiros/visao-libertaria-api-docs](https://github.com/MiguelMedeiros/visao-libertaria-api-docs) — Documentação da API do site do Visão Libertária
+- [innative-sdk/innative](https://github.com/innative-sdk/innative) — A native non-web embedding of WebAssembly for Windows/Linux
+- [slub/urnlib](https://github.com/slub/urnlib) — Java library for representing, parsing and encoding URNs as in RFC2141 and RFC8141 (Maintained by @claussni)
+- [drogonframework/drogon](https://github.com/drogonframework/drogon) — Drogon: A C++14/17/20 based HTTP web application framework running on Linux/macOS/Unix/Windows
+- [mxrch/GHunt](https://github.com/mxrch/GHunt) — 🕵️‍♂️ Offensive Google framework.
+- [mkredzel/java-gym-booking-management-app](https://github.com/mkredzel/java-gym-booking-management-app) — _No description_
+- [SilvaEmerson/google-finance-api](https://github.com/SilvaEmerson/google-finance-api) — _No description_
+- [anvk/google-stocks](https://github.com/anvk/google-stocks) — Get stocks using Google Finance API.
+- [T-Spoon/Java-Google-Finance-Api](https://github.com/T-Spoon/Java-Google-Finance-Api) — A Java API for Google Finance - built with Quandl
+- [facebookarchive/python-instagram](https://github.com/facebookarchive/python-instagram) — Python Client for Instagram API
+- [gunyarakun/python-shogi](https://github.com/gunyarakun/python-shogi) — A pure Python shogi library with move generation and validation and handling of common formats.
+- [microsoft/FluidFramework](https://github.com/microsoft/FluidFramework) — Library for building distributed, real-time collaborative web  applications
+- [vachacz/scala-playground](https://github.com/vachacz/scala-playground) — _No description_
+- [vachacz/bydgoszcz-jug-microservices](https://github.com/vachacz/bydgoszcz-jug-microservices) — Demo implementation of a dummy microservices application used as a backup for a talk on @BydgoszczJUG meetup
+- [vachacz/springular](https://github.com/vachacz/springular) — Demo application (AngularJS + Spring REST)
+- [iamkun/dayjs](https://github.com/iamkun/dayjs) — ⏰ Day.js 2kB immutable date-time library alternative to Moment.js with the same modern API
+- [filipedeschamps/meu-primeiro-jogo-multiplayer](https://github.com/filipedeschamps/meu-primeiro-jogo-multiplayer) — Um jogo multiplayer bastante simples para testarmos o Socket.io
+- [carlosdaniiel07/easynvest-api](https://github.com/carlosdaniiel07/easynvest-api) — 💡 Biblioteca para acessar os seus dados da corretora de valores Easynvest, construído em JS
+- [alexkehayias/woz](https://github.com/alexkehayias/woz) — Woz is a progressive WebAssembly app (PWAA) generator for Rust.
+- [namespace-ee/django-rest-framework-sso](https://github.com/namespace-ee/django-rest-framework-sso) — Django REST Framework SSO
+- [pygame/pygame](https://github.com/pygame/pygame) — 🐍🎮 pygame (the library) is a Free and Open Source python programming language library for making multimedia applications like games built on top of the excellent SDL library. C, Python, Native, OpenGL.
+- [nickmqb/muon](https://github.com/nickmqb/muon) — Modern low-level programming language
+- [elimirks/simpleHTTP](https://github.com/elimirks/simpleHTTP) — Very (very) simple HTTP server written in perl.
+- [digitallyinduced/ihp](https://github.com/digitallyinduced/ihp) — 🔥 The fastest way to build type safe web apps. IHP is a new batteries-included web framework optimized for longterm productivity and programmer happiness
+- [dboyliao/SOLID](https://github.com/dboyliao/SOLID) — SOLID - OO Development Principle in Python
+- [rusty-celery/rusty-celery](https://github.com/rusty-celery/rusty-celery) — 🦀 Rust implementation of Celery for producing and consuming background tasks
+- [mojombo/chronic](https://github.com/mojombo/chronic) — Chronic is a pure Ruby natural language date parser.
+- [outfoxx/swiftpoet](https://github.com/outfoxx/swiftpoet) — Kotlin and Java API for generating .swift source files.
+- [jquense/yup](https://github.com/jquense/yup) — Dead simple Object schema validation
+- [envato/pagerduty](https://github.com/envato/pagerduty) — :pager: A Ruby gem for talking to the PagerDuty Events API
+- [digitalcolony/clyp-api](https://github.com/digitalcolony/clyp-api) — ✂ Before Clyp.it changed their Free API access, I used this PHP code to upload audio files and save result to DB.
+
+## Networking, OS & System
+
+- [tylertreat/comcast](https://github.com/tylertreat/comcast) — Simulating shitty network connections so you can build better systems.
+- [balena-os/wifi-connect](https://github.com/balena-os/wifi-connect) — Easy WiFi setup for Linux devices from your mobile phone or laptop
+- [meowtec/Imagine](https://github.com/meowtec/Imagine) — 🖼️ PNG/JPEG optimization app for macOS, Windows and Linux.
+- [commaai/openpilot](https://github.com/commaai/openpilot) — openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.
+- [beejjorgensen/bgipc](https://github.com/beejjorgensen/bgipc) — Beej's Guide to Unix Interprocess Communication source
+- [bndw/wifi-card](https://github.com/bndw/wifi-card) — 📶 Print a QR code for connecting to your WiFi (wificard.io)
+- [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) — A list of Free Software network services and web applications which can be hosted on your own servers
+- [Overv/outrun](https://github.com/Overv/outrun) — Execute a local command using the processing power of another Linux machine.
+- [teejee2008/timeshift](https://github.com/teejee2008/timeshift) — System restore tool for Linux. Creates filesystem snapshots using rsync+hardlinks, or BTRFS snapshots. Supports scheduled snapshots, multiple backup levels, and exclude filters. Snapshots can be restored while system is running or from Live CD/USB.
+- [pavlobu/deskreen](https://github.com/pavlobu/deskreen) — Deskreen turns any device with a web browser into a secondary screen for your computer. ⭐️ Star to support our work!
+- [glowingkitty/Notion-Calendar-Sync](https://github.com/glowingkitty/Notion-Calendar-Sync) — Sync Notion with your calendar
+- [SUSE/cpuset](https://github.com/SUSE/cpuset) — Originally exported from code.google.com/p/cpuset, then maintained at github.com/lpechacek/cpuset, then migrated the repo here SUSE/cpuset
+- [rocky-linux/rocky](https://github.com/rocky-linux/rocky) — Rocky Linux is a community enterprise Operating System designed to be 100% bug-for-bug compatible with Enterprise Linux created in response to the effective discontinuation of CentOS.
+- [myugan/awesome-linux-customization](https://github.com/myugan/awesome-linux-customization) — :books: An awesome list of customization tools for your UN*X/Linux desktop.
+- [sonachitchyan/SimpleNeuralNetwork](https://github.com/sonachitchyan/SimpleNeuralNetwork) — _No description_
+- [SnapDrop/snapdrop](https://github.com/SnapDrop/snapdrop) — A Progressive Web App for local file sharing 
+- [nbeaver/why-linux-is-better](https://github.com/nbeaver/why-linux-is-better) — Objective reasons to prefer Linux to Windows.
+- [intjelic/remofile](https://github.com/intjelic/remofile) — Quick and easy-to-use alternative to FTP.
+- [pond3r/ggpo](https://github.com/pond3r/ggpo) — Good Game, Peace Out Rollback Network SDK
+- [TCM-Course-Resources/Linux-Privilege-Escalation-Resources](https://github.com/TCM-Course-Resources/Linux-Privilege-Escalation-Resources) — Compilation of Resources for TCM's Linux Privilege Escalation course
+- [abraunegg/onedrive](https://github.com/abraunegg/onedrive) — OneDrive Client for Linux
+- [mateosss/matter](https://github.com/mateosss/matter) — Customizable GRUB theme inspired by Material Design
+- [FreeRDP/Remmina](https://github.com/FreeRDP/Remmina) — Mirror of https://gitlab.com/Remmina/Remmina The GTK+ Remmina Remote Desktop Client
+- [DataDog/glommio](https://github.com/DataDog/glommio) — Glommio is a thread-per-core crate that makes writing highly parallel asynchronous applications in a thread-per-core architecture easier for rustaceans.
+- [KDE/kio-mtp](https://github.com/KDE/kio-mtp) — Provides KIO Access to MTP devices using the mtp:/// protocol.
+- [KDE/audiocd-kio](https://github.com/KDE/audiocd-kio) — KIO worker for accessing audio CDs
+- [KDE/kio-upnp-ms](https://github.com/KDE/kio-upnp-ms) — KIO slave for UPnP MediaServer devices.
+- [KDE/kio-gopher](https://github.com/KDE/kio-gopher) — Gopher KIO Slave
+- [KDE/kio-stash](https://github.com/KDE/kio-stash) — Virtual folder to simplify file selection in non-contiguous folder trees
+- [KDE/kio-fuse](https://github.com/KDE/kio-fuse) — FUSE Interface for KIO
+- [KDE/kio](https://github.com/KDE/kio) — KIO
+- [stephenh/mirror](https://github.com/stephenh/mirror) — A tool for real-time, two-way sync for remote (e.g. desktop/laptop) development
+- [Stuk/jszip](https://github.com/Stuk/jszip) — Create, read and edit .zip files with Javascript
+- [vtenfys/notion-linux](https://github.com/vtenfys/notion-linux) — Native Notion packages for Linux
+- [puneetsl/lotion](https://github.com/puneetsl/lotion) — Unofficial Notion.so app for Linux
+- [SerenityOS/serenity](https://github.com/SerenityOS/serenity) — The Serenity Operating System 🐞
+- [KDE/kio-gdrive](https://github.com/KDE/kio-gdrive) — KIO Worker to access Google Drive
+- [KilledByAPixel/OS13k](https://github.com/KilledByAPixel/OS13k) — A Tiny OS and Mini Game Engine
+- [pelikan/dhcpd](https://github.com/pelikan/dhcpd) — Dynamic Host Configuration Protocol (DHCP) daemon; main driving force behind this was OpenBSD's Google Summer of Code 2014.
+- [i3/i3](https://github.com/i3/i3) — A tiling window manager for X11
+- [leowhitehead/basilica-os](https://github.com/leowhitehead/basilica-os) — A minimalist Kernel/bootloader/operating system (sort of)
+- [torvalds/linux](https://github.com/torvalds/linux) — Linux kernel source tree
+- [MStadlmeier/drivesync](https://github.com/MStadlmeier/drivesync) — Google Drive synchronization for Linux
+- [chromium/chromium](https://github.com/chromium/chromium) — The official GitHub mirror of the Chromium source
+- [EliverLara/Sweet](https://github.com/EliverLara/Sweet) — A beautiful theme with neon vibes for GNOME
+- [marcelogumercinocosta/django-garb](https://github.com/marcelogumercinocosta/django-garb) — Modern theme for Django admin interface
+- [TheCruiser/Who-are-connected-to-my-WiFi-](https://github.com/TheCruiser/Who-are-connected-to-my-WiFi-) — Script to see which devices are connected to your WiFi
+
+## Desktop, Games, Media & AR/VR
+
+- [pewdiepie-archdaemon/odysseus](https://github.com/pewdiepie-archdaemon/odysseus) — Self-hosted AI workspace. 
+- [ramjke/Translumo](https://github.com/ramjke/Translumo) — Advanced real-time screen translator for games, hardcoded subtitles in videos, static text and etc.
+- [rhasspy/rhasspy](https://github.com/rhasspy/rhasspy) — Offline private voice assistant for many human languages
+- [olback/tray-item-rs](https://github.com/olback/tray-item-rs) — Multi-platform Tray Indicator
+- [Cobertos/md2notion](https://github.com/Cobertos/md2notion) — A better Notion.so Markdown importer
+- [AppFlowy-IO/AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) — Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative.
+- [outline/outline](https://github.com/outline/outline) — The fastest knowledge base for growing teams. Beautiful, realtime collaborative, feature packed, and markdown compatible.
+- [kokarare1212/librespot-python](https://github.com/kokarare1212/librespot-python) — Open Source Spotify Client
+- [KilledByAPixel/LittleJS](https://github.com/KilledByAPixel/LittleJS) — Tiny fast HTML5 game engine with many features and no dependencies.
+- [zoom/videosdk-web-sample](https://github.com/zoom/videosdk-web-sample) — Zoom Video SDK web sample
+- [googleworkspace/apps-script-samples](https://github.com/googleworkspace/apps-script-samples) — Apps Script samples for Google Workspace products.
+- [foreignmeloman/sudoku](https://github.com/foreignmeloman/sudoku) — A simple sudoku solver
+- [replit/kaboom](https://github.com/replit/kaboom) — 💥 JavaScript game library
+- [hiroppy/fusuma](https://github.com/hiroppy/fusuma) — ✍️ Fusuma makes slides with Markdown easily.
+- [eva-engine/eva.js](https://github.com/eva-engine/eva.js) — Eva.js is a front-end game engine specifically for creating interactive game projects.
+- [leoncvlt/loconotion](https://github.com/leoncvlt/loconotion) — 📄 Python tool to turn Notion.so pages into lightweight, customizable static websites
+- [Anish-M-code/Metadata-Remover](https://github.com/Anish-M-code/Metadata-Remover) — A simple Metadata Removal Tool for images and videos using exiftool and ffmpeg in C and Python3.
+- [pythonguis/pythonguis-examples](https://github.com/pythonguis/pythonguis-examples) — Build desktop apps built with Python. Examples for PyQt6, PySide6, Flet, DearPyGUI, Kivy, NiceGUI, Streamlit, Tkinter, PyQt5 & PySide2
+- [fengyuanchen/compressorjs](https://github.com/fengyuanchen/compressorjs) — JavaScript image compressor.
+- [qeesung/image2ascii](https://github.com/qeesung/image2ascii) — :foggy: Convert image to ASCII
+- [louisfb01/Best_AI_paper_2020](https://github.com/louisfb01/Best_AI_paper_2020) — A curated list of the latest breakthroughs in AI by release date with a clear video explanation, link to a more in-depth article, and code
+- [yewang/besogo](https://github.com/yewang/besogo) — Embeddable SGF editor/viewer for the game of Go (aka Weiqi, Baduk)
+- [emilyxxie/green_rain](https://github.com/emilyxxie/green_rain) — recreation of matrix digital rain
+- [emilyxxie/matrix_vision](https://github.com/emilyxxie/matrix_vision) — Matrix Cam: see yourself inside the Matrix!
+- [Yonet/ayAR](https://github.com/Yonet/ayAR) — Augmented Reality Demo
+- [marlon360/xr-graph](https://github.com/marlon360/xr-graph) — 📈🥽 View mathematical function graphs in Virtual Reality and Augmented Reality.
+- [pnprog/goreviewpartner](https://github.com/pnprog/goreviewpartner) — A tool to help analyse and review your game of go (weiqi, baduk) using strong bots.
+- [sofish/pen](https://github.com/sofish/pen) — enjoy live editing (+markdown)
+- [lyandeveloper/MeetApp](https://github.com/lyandeveloper/MeetApp) — MeetApp is a video conference made with NodeJS.
+- [coursera-dl/edx-dl](https://github.com/coursera-dl/edx-dl) — A simple tool to download video lectures from edx.org (and other openedx sites)
+- [notion-enhancer/notion-enhancer](https://github.com/notion-enhancer/notion-enhancer) — An enhancer/customiser for the all-in-one productivity workspace Notion
+- [gaganpreet/portable](https://github.com/gaganpreet/portable) — Migrate from YT Music to Spotify
+- [viromedia/virocore](https://github.com/viromedia/virocore) — ViroCore cross-platform AR/VR renderer
+- [viromedia/ViroDoclava](https://github.com/viromedia/ViroDoclava) — Doclava generator for Viro
+- [viromedia/viro-code-samples](https://github.com/viromedia/viro-code-samples) — Code samples for the Viro platform.
+- [relativty/Relativty](https://github.com/relativty/Relativty) — An open source VR headset with SteamVR supports for $200
+- [jj09/voiceCmdr](https://github.com/jj09/voiceCmdr) — Add voice commands to your website with easy and simple way
+- [brunos3d/I-made-minecraft-in-unity](https://github.com/brunos3d/I-made-minecraft-in-unity) — 🧱 UNITY - Just a clone of a not very well-known cube game.
+- [ErickWendel/timeline](https://github.com/ErickWendel/timeline) — 🇧🇷🤘🏻Activities of my life
+- [jakep84/fogCutter](https://github.com/jakep84/fogCutter) — Augmented reality aquatic navigation app to enhance situational awareness for offshore high-speed boat drivers.
+- [syntax-samurai/fsociety](https://github.com/syntax-samurai/fsociety) — mr. robot themed ascii art
+- [jonataslaw/VideoCompress](https://github.com/jonataslaw/VideoCompress) —  Compress videos, remove audio, manipulate thumbnails, and make your video compatible with all platforms through this lightweight and efficient library.
+- [hygradme/VuzixBladeAppWithUnity](https://github.com/hygradme/VuzixBladeAppWithUnity) — TrialApp for Vuzix Blade using Unity
+- [bigbluebutton/bigbluebutton](https://github.com/bigbluebutton/bigbluebutton) — A complete web conferencing system for virtual classes and more!
+- [egoist/eme](https://github.com/egoist/eme) — Elegant Markdown Editor.
+- [jwenjian/visitor-badge](https://github.com/jwenjian/visitor-badge) — [Service is DOWN now] A badge generator service to count visitors of your markdown file.
+- [Priler/dino3d](https://github.com/Priler/dino3d) — 🦖 Google Chrome T-Rex Run! in 3D (WebGL experiment)
+- [volker/sudoku_solver](https://github.com/volker/sudoku_solver) — Solves sudokus by applying pure bruteforce (backtracking algorithm).
+- [sarimurrab/Sarims-Academy-Project](https://github.com/sarimurrab/Sarims-Academy-Project) — Fully Functional Desktop App using Python tkinter and Sqlite3
+- [Viliami/agario](https://github.com/Viliami/agario) — Python clone of agar.io game, made with pygame.
+
+## Learning, Awesome Lists & Resources
+
+- [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) — Master programming by recreating your favorite technologies from scratch.
+- [alandefreitas/moderncpp](https://github.com/alandefreitas/moderncpp) — Modern C++: Snippets and Examples
+- [public-apis/public-apis](https://github.com/public-apis/public-apis) — A collective list of free APIs
+- [hakluke/hakip2host](https://github.com/hakluke/hakip2host) — hakip2host takes a list of IP addresses via stdin, then does a series of checks to return associated domain names.
+- [RunaCapital/awesome-oss-alternatives](https://github.com/RunaCapital/awesome-oss-alternatives) — Awesome list of open-source startup alternatives to well-known SaaS products 🚀
+- [islam-aymann/google-foobar](https://github.com/islam-aymann/google-foobar) — Google Foobar challenge solutions from my experience and other's on the web.
+- [kuchin/awesome-cto](https://github.com/kuchin/awesome-cto) — A curated and opinionated list of resources for Chief Technology Officers, with the emphasis on startups
+- [miladhashemzadeh/memoization_factorial](https://github.com/miladhashemzadeh/memoization_factorial) — simple learning of Dynamic Programming top-down approach memoization 
+- [kaushal02/interview-coding-problems](https://github.com/kaushal02/interview-coding-problems) — Popular programming problems previously asked in Online Campus placement Tests
+- [microsoft/rnx-kit](https://github.com/microsoft/rnx-kit) — Modern, scalable tools. Exceptional developer experience.
+- [fiatjaf/awesome-loginless](https://github.com/fiatjaf/awesome-loginless) — an awesome list of internet services that don't require logins or registrations
+- [ResearchCodeReviewCommunity/dev-review](https://github.com/ResearchCodeReviewCommunity/dev-review) — website with resources for researchers learning about code review during development
+- [ab-inbev-ze-company/ze-code-challenges](https://github.com/ab-inbev-ze-company/ze-code-challenges) — _No description_
+- [ryanmcdermott/code-review-tips](https://github.com/ryanmcdermott/code-review-tips) — :microscope: Common problems to look for in a code review
+- [jwasham/coding-interview-university](https://github.com/jwasham/coding-interview-university) — A complete computer science study plan to become a software engineer.
+- [ossu/computer-science](https://github.com/ossu/computer-science) — 🎓 Path to a free self-taught education in Computer Science!
+- [vermakhushboo/Interview-Prep-CPP](https://github.com/vermakhushboo/Interview-Prep-CPP) — _No description_
+- [leonardomso/33-js-concepts](https://github.com/leonardomso/33-js-concepts) — 📜 33 JavaScript concepts every developer should know.
+- [mhadidg/software-architecture-books](https://github.com/mhadidg/software-architecture-books) — A comprehensive list of books on Software Architecture.
+- [samgh/DynamicProgrammingEbook](https://github.com/samgh/DynamicProgrammingEbook) — Full code for Dynamic Programming for Interviews
+- [tristanguigue/dynamic-programming](https://github.com/tristanguigue/dynamic-programming) — A collection of interesting dynamic programming problems
+- [irpap/project-euler](https://github.com/irpap/project-euler) — My solutions to project euler
+- [trekhleb/javascript-algorithms](https://github.com/trekhleb/javascript-algorithms) — 📝 Algorithms and data structures implemented in JavaScript with explanations and links to further readings
+- [torfsen/python-systemd-tutorial](https://github.com/torfsen/python-systemd-tutorial) — A tutorial for writing a systemd service in Python
+- [robsonsilv4/mobile-challenges](https://github.com/robsonsilv4/mobile-challenges) — Uma grande lista de desafios mobile propostos por empresas durante seus processos seletivos para desenvolvedores mobile | A huge list of mobile challenges proposed by companies during their selection processes for mobile developers
+- [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer) — Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards.
+- [neerazz/FAANG](https://github.com/neerazz/FAANG) — Competitive programming questions.
+- [daviddao/awful-ai](https://github.com/daviddao/awful-ai) — 😈Awful AI is a curated list to track current scary usages of AI - hoping to raise awareness
+- [Developer-Y/Scalable-Software-Architecture](https://github.com/Developer-Y/Scalable-Software-Architecture) — Collection of tech talks, papers and web links on Distributed Systems, Scalability and System Design.
+- [inancgumus/learngo](https://github.com/inancgumus/learngo) — ❤️ 1000+ Hand-Crafted Go Examples, Exercises, and Quizzes. 🚀 Learn Go by fixing 1000+ tiny programs.
+- [shreyashankar/questions](https://github.com/shreyashankar/questions) — Questions I have that I would love to explore if I have time.
+- [fawazahmed0/the-solo-developers-manifesto](https://github.com/fawazahmed0/the-solo-developers-manifesto) — This guide will help solo developers achieve what could be achieved by teams by God's mercy
+- [you-dont-need/You-Dont-Need](https://github.com/you-dont-need/You-Dont-Need) — People choose popular projects, often not because it applies to their problems
+- [vadimg/js_bintrees](https://github.com/vadimg/js_bintrees) — Javascript implementation of binary search trees
+- [igorman/data-engineering](https://github.com/igorman/data-engineering) — Challenge for those applying to the Software Engineer, Big Data position
+- [adilkhash/Data-Engineering-HowTo](https://github.com/adilkhash/Data-Engineering-HowTo) — A list of useful resources to learn Data Engineering from scratch
+- [sudhakar3697/awesome-electron-alternatives](https://github.com/sudhakar3697/awesome-electron-alternatives) — A curated list of awesome Electron alternatives.
+- [getify/You-Dont-Know-JS](https://github.com/getify/You-Dont-Know-JS) — A book series (2 published editions) on the JS language.
+- [dastergon/awesome-sre](https://github.com/dastergon/awesome-sre) — A curated list of Site Reliability and Production Engineering resources.
+- [ksdrof500/mobile-for-begginers](https://github.com/ksdrof500/mobile-for-begginers) — Project example for class Livia Telles 
+- [pedroigorjs/uam-codes](https://github.com/pedroigorjs/uam-codes) — Codes developed in Computer Science course at Anhembi Morumbi University.
+- [bonzanini/Book-SocialMediaMiningPython](https://github.com/bonzanini/Book-SocialMediaMiningPython) — Companion code for the book "Mastering Social Media Mining with Python"
+- [mister0/How-to-prepare-for-google-interview-SWE-SRE](https://github.com/mister0/How-to-prepare-for-google-interview-SWE-SRE) — This repository includes resources which are more than sufficient to prepare for google interview if you are applying for a software engineer position or a site reliability engineer position
+- [yanirs/established-remote](https://github.com/yanirs/established-remote) — A list of established remote companies
+- [Xi-L/ParetoMTL](https://github.com/Xi-L/ParetoMTL) — Code for Neural Information Processing Systems (NeurIPS) 2019 paper: Pareto Multi-Task Learning
+- [Chalarangelo/30-seconds-of-code](https://github.com/Chalarangelo/30-seconds-of-code) — Coding articles to level up your development skills
+- [ghhernandes/ai-notebooks](https://github.com/ghhernandes/ai-notebooks) — IPython/Jupyter notebooks with AI algorithms.
+- [amitness/learning](https://github.com/amitness/learning) — A log of things I'm learning
+- [rochacbruno/rochacbruno](https://github.com/rochacbruno/rochacbruno) — My Profile
+- [harshitahluwalia7895/How-to-become-a-googler](https://github.com/harshitahluwalia7895/How-to-become-a-googler) — _No description_
+- [manfreddiaz/awesome-autonomous-vehicles](https://github.com/manfreddiaz/awesome-autonomous-vehicles) — Curated List of Self-Driving Cars and Autonomous Vehicles Resources
+- [emilwallner/Emil-Wallner-LinkedIn-Resume](https://github.com/emilwallner/Emil-Wallner-LinkedIn-Resume) — A quick overview of my background and past projects. 
+- [elletsai/linkedin_career_analysis](https://github.com/elletsai/linkedin_career_analysis) — Analysis keywords in LinkedIn profile
+- [projectdiscovery/public-bugbounty-programs](https://github.com/projectdiscovery/public-bugbounty-programs) — Community curated list of public bug bounty and responsible disclosure programs.  
+- [desireevl/awesome-quantum-computing](https://github.com/desireevl/awesome-quantum-computing) — A curated list of awesome quantum computing learning and developing resources.
+
+## Miscellaneous
+
+- [readytotouch/readytotouch](https://github.com/readytotouch/readytotouch) — A platform for simplifying job search
+- [ai/nanoid](https://github.com/ai/nanoid) — A tiny (118 bytes), secure, URL-friendly, unique string ID generator for JavaScript
+- [dyatko/arkit](https://github.com/dyatko/arkit) — JavaScript architecture diagrams and dependency graphs
+- [jamonholmgren/ArabCup](https://github.com/jamonholmgren/ArabCup) — _No description_
+- [yusufshakeel/mocha-chai-project](https://github.com/yusufshakeel/mocha-chai-project) — This is a sample Mocha Chai testing project.
+- [FezVrasta/ama](https://github.com/FezVrasta/ama) — Ask Me Anything
+- [EddieHubCommunity/BioDrop](https://github.com/EddieHubCommunity/BioDrop) — Connect to your audience with a single link. Showcase the content you create and your projects in one place. Make it easier for people to find, follow and subscribe.
+- [binwiederhier/ntfy](https://github.com/binwiederhier/ntfy) — Send push notifications to your phone or desktop using PUT/POST
+- [facebook/flipper](https://github.com/facebook/flipper) — A desktop debugging platform for mobile developers.
+- [githubnext/blocks](https://github.com/githubnext/blocks) — A set of files to use as input for Blocks.
+- [adoptoposs/adoptoposs](https://github.com/adoptoposs/adoptoposs) — Finding co-maintainers for your open source software project.
+- [ghostbsd/.github](https://github.com/ghostbsd/.github) — _No description_
+- [MikaelMayer/Editor](https://github.com/MikaelMayer/Editor) — Editor is an experimental HTTP/HTTPS server exposing webpages that can still be modified from the browser.
+- [Unleash/unleash](https://github.com/Unleash/unleash) — Open-source feature management platform
+- [project-chip/connectedhomeip](https://github.com/project-chip/connectedhomeip) — Matter (formerly Project CHIP) creates more connections between more objects, simplifying development for manufacturers and increasing compatibility for consumers, guided by the Connectivity Standards Alliance.
+- [janlelis/local_port](https://github.com/janlelis/local_port) — Returns the next free local port number to use for your shiny new service
+- [egoist/bget](https://github.com/egoist/bget) — Download and install binaries from GitHub Releases, interactively.
+- [marlonfurtado/HemoHeroes](https://github.com/marlonfurtado/HemoHeroes) — Aplicação para testes com PWA e Service worker a partir do HemoHeroes, uma plataforma de captação e doação de sangue 
+- [marlonfurtado/arbitrium-web](https://github.com/marlonfurtado/arbitrium-web) — Pesquisa do Programa de Pós-graduação da Psicologia da PUCRS com objetivo de entender como profissionais tomam decisões e fazem a gestão do tempo em seu cotidiano
+- [marlonfurtado/projects-graph](https://github.com/marlonfurtado/projects-graph) — Aplicação de apoio para gerar grafos a partir de uma entrada predefinida
+- [aceleradora-TW/conecta](https://github.com/aceleradora-TW/conecta) — CONECTA - Plataforma que fomenta parcerias em um ecossistema de inovação
+- [Rabixx/SimpleWebsiteBlocker](https://github.com/Rabixx/SimpleWebsiteBlocker) — SimpleWebsiteBlocker as it says is console app written in pure python to block websites really easy isnt that cool right?
+- [raryson/asiloPolitico](https://github.com/raryson/asiloPolitico) — Agregador de informações sobre asilo político
+- [eBay/firebase-remote-config-monitor](https://github.com/eBay/firebase-remote-config-monitor) — Monitors firebase remote config values, posting changes to slack
+- [gkovacs/habitlab-motivation-analysis](https://github.com/gkovacs/habitlab-motivation-analysis) — Analysis code for motivation analysis and user behavior prediction on HabitLab
+- [cloudflare/miniflare](https://github.com/cloudflare/miniflare) — 🔥 Fully-local simulator for Cloudflare Workers. For the latest version, see https://github.com/cloudflare/workers-sdk/tree/main/packages/miniflare.
+- [huseyinyildiz/SocketProgrammingTCP](https://github.com/huseyinyildiz/SocketProgrammingTCP) — _No description_
+- [vercel/og-image](https://github.com/vercel/og-image) — Open Graph Image as a Service - generate cards for Twitter, Facebook, Slack, etc
+- [livekit/livekit](https://github.com/livekit/livekit) — End-to-end realtime stack for connecting humans and AI
+- [Netflix/pollyjs](https://github.com/Netflix/pollyjs) — Record, Replay, and Stub HTTP Interactions.
+- [NagliNagli/Shockwave-OSS](https://github.com/NagliNagli/Shockwave-OSS) — _No description_
+- [nimiology/socket_massenger](https://github.com/nimiology/socket_massenger) — This scripts can send and give message on local or online area
+- [jagwar/container-for-ai-training](https://github.com/jagwar/container-for-ai-training) — This project can help user to build their own container for OVHcloud AI Training Platform
+- [rafgraph/spa-github-pages](https://github.com/rafgraph/spa-github-pages) — Host single page apps with GitHub Pages
+- [borzunov/cpmoptimize](https://github.com/borzunov/cpmoptimize) — 🚀 🐍   Optimizes Python bytecode calculating linear recurrences, reducing the time complexity from O(n) to O(log n)
+- [bytedance/lightseq](https://github.com/bytedance/lightseq) — LightSeq: A High Performance Library for Sequence Processing and Generation
+- [corbindavenport/peek](https://github.com/corbindavenport/peek) — Preview documents, videos, music, and more in your browser with a mouse hover.
+- [jomjol/AI-on-the-edge-device](https://github.com/jomjol/AI-on-the-edge-device) — Easy to use device for connecting "old" measuring units (water, power, gas, ...) to the digital world
+- [PaperMC/Paper](https://github.com/PaperMC/Paper) — The most widely used, high performance Minecraft server that aims to fix gameplay and mechanics inconsistencies
+- [anthonygauthier/axios-curlirize](https://github.com/anthonygauthier/axios-curlirize) — axios plugin converting requests to cURL commands, saving and logging them.
+- [Malfrats/xeuledoc](https://github.com/Malfrats/xeuledoc) — Fetch information about a public Google document.
+- [0xjas0/Edu-Mail-Generator](https://github.com/0xjas0/Edu-Mail-Generator) — Generate Free Edu Mail(s) within minutes
+- [navidrome/navidrome](https://github.com/navidrome/navidrome) — 🎧 Your Personal Streaming Service 
+- [SabujXi/LinkedIn-Bulk-Invitation-Withdraw-Script](https://github.com/SabujXi/LinkedIn-Bulk-Invitation-Withdraw-Script) — Withdraw All Your Linkedin Connect Invitation At Once With No Effort
+- [microsoft/malmo](https://github.com/microsoft/malmo) — Project Malmo is a platform for Artificial Intelligence experimentation and research built on top of Minecraft. We aim to inspire a new generation of research into challenging new problems presented by this unique environment. --- For installation instructions, scroll down to *Getting Started* below, or visit the project page for more information:
+- [Arthurap52/notion_widgets](https://github.com/Arthurap52/notion_widgets) — _No description_
+- [jdm-contrib/jdm](https://github.com/jdm-contrib/jdm) — A directory of direct links to delete your account from web services.
+- [facebookresearch/pyrobot](https://github.com/facebookresearch/pyrobot) — PyRobot: An Open Source Robotics Research Platform
+- [azerpas/nikeAPI-Py](https://github.com/azerpas/nikeAPI-Py) — Old script made to mass register accounts to Nike SNKRS draw (DAN), optimized for French SNKRS but can be easily adapted to UK,US, etc...
+- [objectiveSee/Uber-Alexa-Skill](https://github.com/objectiveSee/Uber-Alexa-Skill) — An Alexa skill for calling an Uber ride.
+- [unitygirl/1minuteMindfullnessSkill](https://github.com/unitygirl/1minuteMindfullnessSkill) — Skill code for Alexa Skill: 1 minute Mindfulness
+- [osama-afifi/Concurrency-Patterns](https://github.com/osama-afifi/Concurrency-Patterns) — Concurrency Patterns Implemented in Python
+- [Quitten/doser.go](https://github.com/Quitten/doser.go) — DoS tool for HTTP requests (inspired by hulk but has more functionalities)
+- [rspeer/langcodes](https://github.com/rspeer/langcodes) — A Python library for working with and comparing language codes.
+- [deniskrumko/django-migrations-diff](https://github.com/deniskrumko/django-migrations-diff) — Compare django migrations between snapshots
+- [florinpop17/10-projects-10-hours](https://github.com/florinpop17/10-projects-10-hours) — _No description_
+- [arthurk/django-disqus](https://github.com/arthurk/django-disqus) — Integrates DISQUS into Django
+- [isso-comments/isso](https://github.com/isso-comments/isso) — a Disqus alternative
+- [svenstaro/upload-release-action](https://github.com/svenstaro/upload-release-action) — Upload files to a GitHub release
+- [moses-palmer/pystray](https://github.com/moses-palmer/pystray) — _No description_
+- [p0lish/p0lish.github.io](https://github.com/p0lish/p0lish.github.io) — _No description_
+- [onelivesleft/PrettyErrors](https://github.com/onelivesleft/PrettyErrors) — Prettify Python exception output to make it legible.
+- [Dheerajmadhukar/Lilly](https://github.com/Dheerajmadhukar/Lilly) — Tool to find the real IP behind CDNs/WAFs like cloudflare using passive recon by retrieving the favicon hash. For the same hash value, all the possible IPs, PORTs and SSL/TLS Certs are searched to validate the target in-scope.
+- [Volmarg/personal-management-system](https://github.com/Volmarg/personal-management-system) — Your web application for managing personal data.  personal.management.system.inbox@gmail.com
+- [Soldy/AMA](https://github.com/Soldy/AMA) — Ask me anything! 
+- [polemicas-e-tretas-dev/polemicas-e-tretas-dev](https://github.com/polemicas-e-tretas-dev/polemicas-e-tretas-dev) — As polêmicas e tretas 🇧🇷 versionadas
+- [andrebradshaw/GitHub-Sourcing-Tools](https://github.com/andrebradshaw/GitHub-Sourcing-Tools) — _No description_
+- [sdushantha/soundcloud-dl](https://github.com/sdushantha/soundcloud-dl) — 🎵 Download SoundCloud music at 128kbps with album art and tags
+- [developit/workerize](https://github.com/developit/workerize) — 🏗️ Run a module in a Web Worker.
+- [soundcloud/project-dev-kpis](https://github.com/soundcloud/project-dev-kpis) — Key Performance Indicators of product development teams.
+- [ParaGroup/DAC](https://github.com/ParaGroup/DAC) — Divide-and-Conquer Parallel Pattern Implementation in FastFlow
+- [AbirHasan2005/instagram-dl](https://github.com/AbirHasan2005/instagram-dl) — This is Instagram Downloader Tool coded in Python3. Helps to download Instgram Pictures & Videos by Post Link.
+- [remisalmon/instagram-dl](https://github.com/remisalmon/instagram-dl) — Download images/videos from Instagram posts
+- [aubaypt/aubaypt.github.io](https://github.com/aubaypt/aubaypt.github.io) — Treinamentos - Aubay
+- [cloudflare/wrangler-legacy](https://github.com/cloudflare/wrangler-legacy) — 🤠  Home to Wrangler v1 (deprecated)
+- [cknd/stackprinter](https://github.com/cknd/stackprinter) — Debugging-friendly exceptions for Python
+- [lucioerlan/Watch-Folders](https://github.com/lucioerlan/Watch-Folders) — :poodle: A simple and effective script for everyday life. 
+- [bevry/native-promise-pool](https://github.com/bevry/native-promise-pool) —  Create a pool of a specified concurrency that accepts promises
+- [offen/offen](https://github.com/offen/offen) — Offen Fair Web Analytics
+- [FraMecca/torchat](https://github.com/FraMecca/torchat) — Torchat client using C and mongoose
+- [fregante/fregante](https://github.com/fregante/fregante) — _No description_
+- [Al0nnso/al0nnso.github.io](https://github.com/Al0nnso/al0nnso.github.io) — _No description_
+- [camillacleanne/Portugol](https://github.com/camillacleanne/Portugol) — Exercícios de logica de programação em portugol
+- [googleapis/google-cloudevents](https://github.com/googleapis/google-cloudevents) — Types for CloudEvents issued by Google
+- [veloxy/opening-hours](https://github.com/veloxy/opening-hours) — This is a small library that helps you do several checks on opening hours.
+- [santiael/americanas-go](https://github.com/santiael/americanas-go) — Projeto desenvolvido durante a 2ª edição do MegaHack da Shawee
+- [gabriel-beck-santos/ora-script-Jnerator](https://github.com/gabriel-beck-santos/ora-script-Jnerator) — _No description_
+- [tmlbl/nback](https://github.com/tmlbl/nback) — JavaScript Implementation of the PNAS Dual N-Back Psychological Study
+- [expfactory-experiments/nback-10min-animals](https://github.com/expfactory-experiments/nback-10min-animals) — A 10-minute version of the N-back task that uses animal objects.
+- [iRB-Lab/N-Back](https://github.com/iRB-Lab/N-Back) — A JavaScript Implementation of the N-Back Task
+- [sportnginlegacy/hubstats](https://github.com/sportnginlegacy/hubstats) — Gamification of Github
+- [loggly/timber-loggly](https://github.com/loggly/timber-loggly) — A Timber tree that posts to Loggly
+- [yash1200/BankGit](https://github.com/yash1200/BankGit) — BankGit helps you manage your account and transactions more efficiently by breaking your account into branches for various purposes and then making transactions directly from them.
+- [domitriusclark/use-cloudinary](https://github.com/domitriusclark/use-cloudinary) — Lightweight hooks for generating URLs of your cloudinary assets and adding transformations 
+- [leonextlevel/criptografia-dados-lgpd](https://github.com/leonextlevel/criptografia-dados-lgpd) — Aplicação com resolução de "problemas" que a LGPD trouxe.
+- [LibertarianTeam/libertarian-vision](https://github.com/LibertarianTeam/libertarian-vision) — Visão Libertária é um jornal colaborativo, este projeto é uma versão não oficial desenvolvida em NuxtJS.
+- [velrino/formalizacao-remota](https://github.com/velrino/formalizacao-remota) — _No description_
+- [TeraNovell/RateLimitingTest](https://github.com/TeraNovell/RateLimitingTest) — A simple tool to test the rate limit of a website.
+- [mkoderer/rate_limit_test](https://github.com/mkoderer/rate_limit_test) — _No description_
+- [rbanffy/pip-chill](https://github.com/rbanffy/pip-chill) — A more relaxed `pip freeze`
+- [ealexisaraujo/top-coders-mexico](https://github.com/ealexisaraujo/top-coders-mexico) — A simple Mexican developers ranking
+- [Git-Mediawiki/Git-Mediawiki](https://github.com/Git-Mediawiki/Git-Mediawiki) — Gate between Git and Mediawiki
+- [viromedia/virocore-oculus](https://github.com/viromedia/virocore-oculus) — An Oculus specific version of ViroCore
+- [viromedia/ViroFreetype](https://github.com/viromedia/ViroFreetype) — _No description_
+- [viromedia/ViroHarfbuzz](https://github.com/viromedia/ViroHarfbuzz) — _No description_
+- [viromedia/ViroBullet](https://github.com/viromedia/ViroBullet) — Repository for cross-compiling Bullet for supported platforms
+- [viromedia/viroreact-oculus](https://github.com/viromedia/viroreact-oculus) — _No description_
+- [PaulVTerry/WACC](https://github.com/PaulVTerry/WACC) — Calculates Weighted Average Cost of Capital
+- [kuitos/axios-extensions](https://github.com/kuitos/axios-extensions) — 🍱 axios extensions lib, including throttle, cache, retry features etc...
+- [zac-garby/web-graph](https://github.com/zac-garby/web-graph) — Generates a graph showing the links between websites.
+- [Djlavoy/fingBox](https://github.com/Djlavoy/fingBox) — A application that monitors a server and send a text message if a  threshold it passed
+- [carla-simulator/carla](https://github.com/carla-simulator/carla) — Open-source simulator for autonomous driving research.
+- [bartTC/pip-check](https://github.com/bartTC/pip-check) — pip-check gives you a quick overview of all installed packages and their update status.
+- [highboi/livestream-POC](https://github.com/highboi/livestream-POC) — _No description_
+- [felipefacundes/PS](https://github.com/felipefacundes/PS) — PlayOnGit scripts
+- [quantumcore/paradoxiaRAT](https://github.com/quantumcore/paradoxiaRAT) — ParadoxiaRat : Native Windows Remote access Tool.
+- [harryanon/social_mapper](https://github.com/harryanon/social_mapper) — _No description_
+- [dschopf/plasma-applet-qalculate](https://github.com/dschopf/plasma-applet-qalculate) — Qalculate applet for plasma desktop
+- [james-atkinson/speedcomplainer](https://github.com/james-atkinson/speedcomplainer) — A python app that will test your internet connection and then complain to your service provider (and log to a data store if you'd like)
+- [minecraft-dev/MinecraftDev](https://github.com/minecraft-dev/MinecraftDev) — Plugin for IntelliJ IDEA that gives special support for Minecraft modding projects.
+- [jython/jython3](https://github.com/jython/jython3) — A sandboxed attempt at v3 (not maintained)
+- [egoist/logbox](https://github.com/egoist/logbox) — View console logs and errors on any website without opening the devtools
+- [Swop4a/dev-logger](https://github.com/Swop4a/dev-logger) — Web blog for developers with EdgeRank ranking feature
+- [katmeister/tokyo-2019](https://github.com/katmeister/tokyo-2019) — Everything I ate and coffee I drank during my Tokyo 2019 trip 🍡☕🍛🍙🍱🍢🍜
+- [egoist/codepan](https://github.com/egoist/codepan) — Like codepen and jsbin but works offline.
+- [metaversedance/memory-palace](https://github.com/metaversedance/memory-palace) — WebVR Language Research Experiment
+- [ingjfranco/cesar](https://github.com/ingjfranco/cesar) — criptoanalisis de frecuencia
+- [gskinnerTeam/flokk](https://github.com/gskinnerTeam/flokk) — A fresh and modern Google Contacts manager that integrates with GitHub and Twitter.
+- [sindresorhus/p-cancelable](https://github.com/sindresorhus/p-cancelable) — Create a promise that can be canceled
+- [ancapsu/content](https://github.com/ancapsu/content) — Conteúdo dos projetos ANCAP.su
+- [ancapsu/libvw](https://github.com/ancapsu/libvw) — Código do site visaolibertaria
+- [amitt001/delegator.py](https://github.com/amitt001/delegator.py) — Subprocesses for Humans 2.0.
+- [vlang/gitly](https://github.com/vlang/gitly) — Light and fast GitHub/GitLab alternative written in V
+- [VitorLuizC/format-date](https://github.com/VitorLuizC/format-date) — :calendar: A small library (around 400 B when gziped & minified) to format JavaScript `Date` object using same tokens as moment.
+- [rumd3x/cptm-alerts](https://github.com/rumd3x/cptm-alerts) — Alerta sobre mudanças de status nas linhas dos trens e metrôs de São Paulo diretamente no canal do Slack
+- [jwadhams/json-logic-js](https://github.com/jwadhams/json-logic-js) — Build complex rules, serialize them as JSON, and execute them in JavaScript
+- [sindresorhus/on-change](https://github.com/sindresorhus/on-change) — Watch an object or array for changes
+- [openhumanoids/oh-distro](https://github.com/openhumanoids/oh-distro) — An integrated humanoid control, planning and perception system. Developed by MIT and the University of Edinburgh for the Boston Dynamics Atlas and the NASA Valkyrie humanoid robots
+- [divio/django-simple-sso](https://github.com/divio/django-simple-sso) — _No description_
+- [facebookarchive/xcbuild](https://github.com/facebookarchive/xcbuild) — Xcode-compatible build tool.

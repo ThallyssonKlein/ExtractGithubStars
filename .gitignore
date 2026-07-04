@@ -1,3 +1,5 @@
 .env
-stars.md
 extractgithubstars
+
+# notion-import runtime checkpoint
+notion-import/.notion_done.log
